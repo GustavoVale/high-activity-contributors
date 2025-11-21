@@ -1,0 +1,66 @@
+Project,Collaborator,Total_Files_All,Total_Files_Code,Num_Languages_All,Num_Languages_Code,Primary_Code_Language,Code_Language_Profile,Code_Language_Bundle
+Aliro,Dev1,4829.0,2171.0,28,7,JavaScript,multi-language,CSS + Docker + HTML + JavaScript + Python + Shell + TypeScript
+Aliro,Dev2,4192.0,2197.0,30,8,JavaScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + TypeScript
+BastionLab,Dev1,457.0,277.0,15,7,Python,multi-language,CSS + HTML + JavaScript + Jupyter + Python + Rust + Shell
+BastionLab,Dev2,905.0,549.0,16,7,Jupyter,multi-language,CSS + HTML + JavaScript + Jupyter + Python + Rust + Shell
+BastionLab,Dev3,1596.0,1089.0,20,8,Python,multi-language,CSS + Docker + HTML + Jupyter + Make + Python + Rust + Shell
+BastionLab,Dev4,2157.0,1514.0,19,8,Python,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Rust + Shell
+Colour,Dev1,1029.0,2.0,16,2,CSS,multi-language,CSS + Python
+Deepvariant,Dev1,146.0,142.0,4,2,Python,multi-language,Python + Shell
+Deepvariant,Dev2,217.0,138.0,13,5,Python,multi-language,C++ + CHeader + HTML + Python + Shell
+Deepvariant,Dev3,1122.0,608.0,17,5,Python,multi-language,C++ + CHeader + Jupyter + Python + Shell
+Deepvariant,Dev4,263.0,92.0,15,3,Python,multi-language,Jupyter + Python + Shell
+Gop,Dev1,709.0,558.0,7,1,Go,mono-language,Go
+Gop,Dev2,830.0,22.0,7,2,Shell,multi-language,Go + Shell
+Kedro,Dev1,1269.0,789.0,15,2,Python,multi-language,Jupyter + Python
+Kedro,Dev2,923.0,589.0,16,4,Python,multi-language,CSS + HTML + Jupyter + Python
+Kedro,Dev3,1058.0,480.0,21,5,Python,multi-language,CSS + HTML + Jupyter + Python + Shell
+Kedro,Dev4,472.0,222.0,18,5,Python,multi-language,CSS + Docker + HTML + Python + Shell
+Kedro,Dev5,1270.0,39.0,25,6,Shell,multi-language,CSS + Docker + HTML + Jupyter + Python + Shell
+Kedro,Dev6,918.0,506.0,19,6,Python,multi-language,CSS + Docker + HTML + Jupyter + Python + Shell
+Lale,Dev1,738.0,681.0,7,2,Python,multi-language,Jupyter + Python
+Lale,Dev2,515.0,478.0,9,2,Python,multi-language,Jupyter + Python
+Lale,Dev3,237.0,213.0,5,2,Python,multi-language,Jupyter + Python
+Lineapy,Dev1,1041.0,493.0,17,4,Python,multi-language,HTML + JavaScript + Jupyter + Python
+Lineapy,Dev2,583.0,63.0,15,3,Jupyter,multi-language,Jupyter + Python + Shell
+Lineapy,Dev3,1694.0,366.0,19,4,Jupyter,multi-language,JavaScript + Jupyter + Python + Shell
+Lineapy,Dev4,1077.0,125.0,15,2,Jupyter,multi-language,Jupyter + Python
+MLOS,Dev1,2015.0,1025.0,14,4,Python,multi-language,Jupyter + Python + SQL + Shell
+MLOS,Dev2,879.0,596.0,10,3,Python,multi-language,Jupyter + Python + Shell
+Metaflow,Dev1,84.0,76.0,5,1,Python,mono-language,Python
+Metaflow,Dev2,736.0,707.0,10,2,Python,multi-language,Python + Shell
+Metaflow,Dev3,112.0,101.0,9,3,Python,multi-language,CSS + JavaScript + Python
+Metaflow,Dev4,972.0,888.0,14,3,Python,multi-language,Jupyter + Python + Shell
+Nannyml,Dev1,714.0,245.0,12,2,Python,multi-language,Jupyter + Python
+Nannyml,Dev2,1635.0,459.0,18,4,Jupyter,multi-language,HTML + JavaScript + Jupyter + Python
+Nannyml,Dev3,1318.0,446.0,13,2,Python,multi-language,Jupyter + Python
+Nebari,Dev1,903.0,215.0,16,5,Python,multi-language,JavaScript + Jupyter + Nix + Python + Shell
+Nebari,Dev2,94.0,34.0,10,2,Python,multi-language,Python + Shell
+Nebari,Dev3,1121.0,387.0,16,5,Python,multi-language,JavaScript + Jupyter + Nix + Python + Shell
+Pysyft,Dev1,1515.0,501.0,23,6,Python,multi-language,CSS + Docker + Jupyter + Python + Shell + TypeScript
+Pysyft,Dev10,5605.0,1433.0,33,9,Svelte,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev2,4586.0,1465.0,30,9,TypeScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev3,1851.0,623.0,31,9,JavaScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev4,2114.0,746.0,29,9,Jupyter,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev5,1280.0,567.0,20,8,Jupyter,multi-language,CSS + Docker + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev6,1563.0,361.0,25,9,Svelte,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev7,6545.0,2607.0,35,9,TypeScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev8,4499.0,1210.0,32,9,TypeScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev9,6185.0,1158.0,34,9,Shell,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Python-aiplatform,Dev1,306.0,303.0,3,1,Python,mono-language,Python
+Python-aiplatform,Dev2,266.0,255.0,5,1,Python,mono-language,Python
+Python-aiplatform,Dev3,374.0,24.0,15,5,Shell,multi-language,CSS + Docker + HTML + Python + Shell
+Quadratic,Dev1,1331.0,748.0,24,8,Rust,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + TypeScript
+Quadratic,Dev2,2794.0,429.0,32,9,JavaScript,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + Shell + TypeScript
+Quadratic,Dev3,5459.0,1165.0,30,9,Rust,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + Shell + TypeScript
+Quadratic,Dev4,1118.0,1016.0,20,9,Rust,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + Shell + TypeScript
+Quadratic,Dev5,2448.0,921.0,30,9,Rust,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + Shell + TypeScript
+Systemds,Dev1,518.0,464.0,5,1,Java,mono-language,Java
+Systemds,Dev2,65.0,20.0,14,6,Python,multi-language,Docker + HTML + Java + JavaScript + Python + Shell
+Systemds,Dev3,955.0,790.0,12,2,Java,multi-language,Java + Python
+Systemds,Dev4,1297.0,736.0,27,9,Python,multi-language,CSS + Docker + HTML + Java + JavaScript + Python + R + Shell + TypeScript
+VerticaPy,Dev1,431.0,394.0,5,1,Python,mono-language,Python
+VerticaPy,Dev2,295.0,61.0,17,5,Jupyter,multi-language,CSS + HTML + Jupyter + Python + SQL
+VerticaPy,Dev3,1028.0,647.0,14,4,Python,multi-language,CSS + Jupyter + Python + Shell
+Visualpython,Dev1,3795.0,2443.0,21,5,CSS,multi-language,CSS + HTML + JavaScript + Python + Shell
+Visualpython,Dev2,1389.0,879.0,18,5,JavaScript,multi-language,CSS + HTML + JavaScript + Python + Shell

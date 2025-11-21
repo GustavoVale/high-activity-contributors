@@ -1,0 +1,959 @@
+README.md, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/client.py, docs/assets/bastionlab_torch.png, docs/docs/advanced/benchmarks/Torch/bench-amd-epyc-7763.md, docs/docs/advanced/benchmarks/Torch/bench-nvidia-a100-v100.md, docs/docs/advanced/contributing/code_of_conduct.md, docs/docs/advanced/contributing/contributing.md, docs/docs/concepts-guides/remote_data_science.md, docs/docs/getting-started/installation.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/index.md, docs/stylesheets/extra.css, protos/bastionlab.proto, server/Cargo.lock, server/Makefile, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/visitable.rs
+.github\workflows\test_notebook.yml
+README.md, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/client.py, docs/assets/BastionLab_Scheme.jpg, docs/assets/BastionLab_Workflow.png, docs/docs/advanced/benchmarks/polars_benchmarks.md, docs/docs/concepts-guides/confidential_computing.md, docs/docs/concepts-guides/remote_data_science.md, docs/docs/getting-started/installation.md, docs/docs/homepage/BastionLab, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/security/authenticated_sessions.md, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/index.md, docs/stylesheets/extra.css, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_polars.proto, server/Makefile, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/python-wheel/README.md, server/src/main.rs
+README.md, docs/assets/BastionLab_Docu_Threat_Model_Scheme.png, docs/assets/parties_involved.png, docs/docs/concept-guides/remote_data_science.md, docs/docs/concept-guides/threat_model.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/polars.md, docs/docs/tutorials/visualization.ipynb, docs/index.md, mkdocs.yml
+docs\assets\BastionLab_Scheme.jpg, docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\installation.md, docs\docs\use-cases\covid_use_case.ipynb
+docs\index.md
+docs\docs\concept-guides\remote_data_science.md
+docs\docs\reference-guides\benchmarks\benchmarks.md
+docs\docs\reference-guides\benchmarks\benchmarks.md
+docs\docs\concept-guides\remote_data_science.md
+README.md, docs\docs\advanced\benchmarks\polars_benchmarks.md, docs\docs\getting-started\installation.md, docs\docs\getting-started\quick-tour.ipynb, docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\security\threat_model_data_owner_owns_infrastructure.md, docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\visualization.ipynb, docs\index.md, mkdocs.yml
+docs\docs\reference-guides\benchmarks\benchmarks.md
+docs\docs\reference-guides\benchmarks\benchmarks.md
+docs\docs\reference-guides\benchmarks\benchmarks.md
+docs\docs\homepage\BastionLab
+docs\docs\concepts-guides\authenticated_sessions.md, docs\docs\concepts-guides\confidential_computing.md, docs\docs\concepts-guides\remote_data_science.md, docs\index.md, mkdocs.yml
+README.md, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\visualization.ipynb, docs\index.md, mkdocs.yml, server\python-wheel\README.md
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+docs\stylesheets\extra.css
+docs\stylesheets\extra.css
+README.md
+mkdocs.yml
+mkdocs.yml
+docs\docs\quick-tour\quick-tour.ipynb, docs\index.md
+docs\stylesheets\extra.css, mkdocs.yml
+mkdocs.yml
+docs\docs\tutorials\installation.md, mkdocs.yml
+mkdocs.yml
+docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\installation.md
+docs\docs\concept-guides\confidential_computing.md, docs\docs\reference-guides\benchmarks\benchmarks.md, docs\docs\tutorials\authentication.ipynb
+mkdocs.yml
+docs\index.md
+docs\index.md, mkdocs.yml
+docs\docs\concept-guides\threat_model.md, mkdocs.yml
+docs\docs\tutorials\data_cleaning.ipynb
+README.md, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\authentication.ipynb, docs\index.md, mkdocs.yml, server\python-wheel\README.md
+README.md
+docs\docs\tutorials\authentication.ipynb
+README.md, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, docs/assets/BastionLab_Scheme.jpg, docs/assets/BastionLab_Workflow.png, docs/docs/advanced/benchmarks/polars_benchmarks.md, docs/docs/concepts-guides/confidential_computing.md, docs/docs/concepts-guides/remote_data_science.md, docs/docs/getting-started/installation.md, docs/docs/homepage/BastionLab, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/security/authenticated_sessions.md, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/index.md, docs/stylesheets/extra.css, mkdocs.yml, protos/bastionlab_polars.proto, server/Makefile, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/python-wheel/README.md, server/src/main.rs
+docs\docs\tutorials\authentication.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\authentication.ipynb
+docs\docs\getting-started\installation.md, docs\docs\tutorials\authentication.ipynb
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\use-cases\covid_use_case.ipynb
+docs\docs\tutorials\authentication.ipynb
+docs\docs\concepts-guides\remote_data_science.md
+docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\use-cases\covid_use_case.ipynb
+README.md, docs\docs\quick-tour\quick-tour.ipynb, docs\index.md, mkdocs.yml
+docs\docs\getting-started\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+README.md, docs\docs\concept-guides\threat_model.md, mkdocs.yml
+README.md, client/src/bastionlab/version.py, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_learning/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_torch/Cargo.toml
+docs\docs\advanced\benchmarks\torch_benchmarks.md, mkdocs.yml
+docs\docs\use-cases\covid_use_case.ipynb
+docs\docs\tutorials\authentication.ipynb
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb
+README.md
+docs\docs\security\authenticated_sessions.md
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\security\threat_model_data_owner_owns_infrastructure.md
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\reference-guides\benchmarks\benchmarks.md
+docs\docs\reference-guides\benchmarks\benchmarks.md
+README.md, client/src/bastionlab/client.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/torch/client.py, docs/assets/BastionLab_Scheme.jpg, docs/assets/BastionLab_Workflow.png, docs/docs/advanced/benchmarks/polars_benchmarks.md, docs/docs/concepts-guides/confidential_computing.md, docs/docs/concepts-guides/remote_data_science.md, docs/docs/getting-started/installation.md, docs/docs/homepage/BastionLab, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/security/authenticated_sessions.md, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/policy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/index.md, docs/stylesheets/extra.css, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_polars.proto, server/Makefile, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/visitable.rs, server/python-wheel/README.md, server/src/main.rs
+README.md, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\policy.ipynb
+README.md
+docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\policy_privacy.ipynb
+docs\docs\tutorials\policy_privacy.ipynb
+README.md
+README.md
+docs\docs\tutorials\policy_privacy.ipynb, mkdocs.yml
+docs\docs\tutorials\defining_policy_privacy.ipynb, docs\stylesheets\extra.css
+docs\docs\tutorials\defining_policy_privacy.ipynb
+README.md
+README.md, docs/docs/concepts-guides/remote_data_science.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/stylesheets/extra.css, mkdocs.yml
+docs\docs\tutorials\policy_privacy.ipynb
+mkdocs.yml
+mkdocs.yml
+docs\docs\quick-tour\quick-tour.ipynb, docs\index.md
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\visualization.ipynb
+README.md, client/src/bastionlab/polars/remote_polars.py, docs/assets/BastionLab_Scheme.jpg, docs/assets/authentication-flow.png, docs/docs/concept-guides/authenticated_sessions.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb, docs/index.md, mkdocs.yml
+docs\docs\tutorials\authentication.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\authentication.ipynb
+docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\installation.md, docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+client/Makefile, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/__init__.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/psg/nn.py, client/src/bastionlab/torch/utils.py, docs/docs/quick-tour/quick-tour.ipynb, docs/index.md, examples/titanic.ipynb, protos/bastionlab.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/build.rs, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/config.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/prelude.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/lib.rs, server/bastionlab_learning/src/nn/mod.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/optim/adam.rs, server/bastionlab_learning/src/optim/mod.rs, server/bastionlab_learning/src/optim/optimizer.rs, server/bastionlab_learning/src/optim/sgd.rs, server/bastionlab_learning/src/procedures.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/build.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_polars/src/visitable.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/storage.rs, server/bastionlab_torch/src/utils.rs, server/build.rs, server/src/main.rs
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\tutorials\visualization.ipynb
+docs\docs\use-cases\covid_use_case.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+client\src\bastionlab\polars\client.py
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\advanced\benchmarks\polars_benchmarks.md, docs\docs\advanced\benchmarks\torch_benchmarks.md, docs\docs\advanced\contributing\code_of_conduct.md, docs\docs\advanced\contributing\contributing.md, docs\docs\security\authenticated_sessions.md
+docs\docs\tutorials\installation.md
+docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\visualization.ipynb
+docs\index.md
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+mkdocs.yml
+docs\index.md
+docs\docs\tutorials\authentication.ipynb
+docs\docs\reference-guides\benchmarks\polars.md
+docs\index.md
+README.md, client\src\bastionlab\__init__.py, client\src\bastionlab\client.py, client\src\bastionlab\keys.py, docs\assets\parties_involved.png, docs\docs\concept-guides\remote_data_science.md, docs\docs\concept-guides\threat_model.md, docs\docs\homepage\homepage.md, docs\docs\reference-guides\benchmarks\polars.md, docs\docs\tutorials\visualization.ipynb, docs\index.md, mkdocs.yml, server\src\authentication.rs, server\src\main.rs, server\tools\config.toml
+.pre-commit-config.yaml, README.md, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/keys.py, docs/assets/BastionLab_Docu_Threat_Model_Scheme.png, docs/assets/parties_involved.png, docs/docs/concept-guides/confidential_computing.md, docs/docs/concept-guides/remote_data_science.md, docs/docs/concept-guides/threat_model.md, docs/docs/homepage/BastionLab, docs/docs/homepage/homepage.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/polars.md, docs/docs/reference-guides/deployment/on_premise.md, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/index.md, mkdocs.yml, server/src/authentication.rs, server/src/main.rs, server/tools/config.toml
+README.md, client/src/bastionlab/polars/remote_polars.py, docs/assets/BastionLab_Scheme.jpg, docs/assets/authentication-flow.png, docs/docs/concept-guides/authenticated_sessions.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb, docs/index.md, mkdocs.yml
+docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\visualization.ipynb
+docs\index.md
+client/src/bastionlab/polars/remote_polars.py, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb
+docs\index.md
+docs\index.md
+docs\docs\tutorials\authentication.ipynb
+docs\index.md
+docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\visualization.ipynb, docs\docs\use-cases\covid_use_case.ipynb
+docs\docs\tutorials\authentication.ipynb
+README.md, docs\docs\homepage\homepage.md, docs\index.md
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\concept-guides\confidential_computing.md, docs\docs\concept-guides\remote_data_science.md, docs\docs\concept-guides\threat_model.md, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\reference-guides\deployment\on_premise.md, docs\docs\tutorials\installation.md, docs\docs\tutorials\visualization.ipynb, docs\index.md, mkdocs.yml
+README.md, docs\docs\homepage\homepage.md, docs\docs\tutorials\visualization.ipynb, docs\index.md
+README.md, docs\docs\concept-guides\confidential_computing.md, docs\docs\concept-guides\threat_model.md, docs\docs\homepage\BastionLab, docs\docs\homepage\homepage.md, docs\docs\quick-tour\quick-tour.ipynb, docs\index.md, mkdocs.yml
+README.md, docs\index.md
+docs\index.md
+docs\index.md, mkdocs.yml
+docs\index.md
+docs\docs\tutorials\authentication.ipynb
+docs/assets/BastionLab_Scheme.jpg, docs/assets/BastionLab_Workflow.png, docs/docs/concept-guides/remote_data_science.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb, docs/index.md, mkdocs.yml
+client/src/bastionlab/polars/remote_polars.py, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\use-cases\covid_use_case.ipynb
+mkdocs.yml
+docs\index.md, docs\stylesheets\extra.css
+docs\index.md
+README.md, docs\docs\homepage\homepage.md, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\visualization.ipynb, docs\index.md
+docs\assets\BastionLab_Scheme.jpg, docs\assets\BastionLab_Scheme.png, docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\combining_datasets.ipynb
+docs\assets\BastionLab_Scheme.png, docs\assets\BastionLab_Workflow.svg, docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+docs/assets/BastionLab_Scheme.jpg, docs/assets/BastionLab_Workflow.svg, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb
+docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\installation.md, docs\docs\tutorials\visualization.ipynb, docs\docs\use-cases\covid_use_case.ipynb
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\use-cases\covid_use_case.ipynb
+docs\assets\BastionLab_Workflow.png, docs\docs\concept-guides\remote_data_science.md, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\use-cases\covid_use_case.ipynb
+client/src/bastionlab/polars/remote_polars.py, docs/assets/BastionLab_Scheme.jpg, docs/assets/BastionLab_Workflow.png, docs/docs/concept-guides/remote_data_science.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb
+docs\docs\tutorials\authentication.ipynb
+docs\docs\tutorials\authentication.ipynb
+docs\index.md, mkdocs.yml
+docs\index.md
+docs\index.md
+docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\installation.md, docs\docs\tutorials\visualization.ipynb
+docs\docs\reference-guides\deployment\on_premise.md
+docs\docs\advanced\benchmarks\torch_benchmarks.md, docs\docs\how-to-guides\distilbert_example_notebook.ipynb, docs\docs\quick-tour\quick-tour.ipynb
+README.md
+docs\docs\how-to-guides\distilbert_example_notebook.ipynb
+docs\docs\security\threat_model_data_owner_owns_infrastructure.md
+client/src/bastionlab/polars/remote_polars.py, mkdocs.yml, server/bastionlab_common/src/session.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs
+.github/workflows/test_notebook.yml, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/test.txt, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/normalization.ipynb, docs/docs/tutorials/visualization.ipynb
+docs\docs\how-to-guides\distilbert_example_notebook.ipynb
+docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\authentication.ipynb
+mkdocs.yml
+docs\docs\tutorials\authentication.ipynb
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\visualization.ipynb
+.github/scripts/remove_cells.py, .github/workflows/formatting.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, .gitignore, bastionai/client/tests/SMSSpamCollection_LICENSE, bastionai/client/tests/requirements.txt, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, client/setup.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/version.py, docs/docs/gen_ref_pages.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference/bastionlab_client.md, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/generate_api_reference.sh, docs/index.md, examples/titanic.ipynb, mkdocs.yml, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/Cargo.toml, tests/__init__.py, tests/test_queries.py
+docs\docs\tutorials\SQL_queries.ipynb
+docs\docs\tutorials\SQL_queries.ipynb
+docs\docs\tutorials\SQL_queries.ipynb
+docs\docs\tutorials\SQL_queries.ipynb
+docs\docs\tutorials\SQL_queries.ipynb, mkdocs.yml
+client/src/bastionlab/polars/remote_polars.py, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, mkdocs.yml
+docs\docs\how-to-guides\distilbert_example_notebook.ipynb
+docs\docs\how-to-guides\distilbert_example_notebook.ipynb
+README.md, bastionai/examples/distilbert.py, client/src/bastionlab/torch/learner.py, docs/assets/benchmark_amd_epyc_7763.png, docs/assets/benchmark_amd_epyc_7763_2.png, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/index.md, docs/stylesheets/extra.css, mkdocs.yml, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/nn/parameters.rs
+README.md, bastionai/examples/distilbert.py, client/src/bastionlab/torch/learner.py, docs/assets/benchmark_amd_epyc_7763.png, docs/assets/benchmark_amd_epyc_7763_2.png, docs/docs/advanced/benchmarks/Torch/bench-amd-epyc-7763.md, docs/docs/advanced/benchmarks/Torch/bench-nvidia-a100-v100.md, docs/docs/advanced/benchmarks/polars_benchmarks.md, docs/docs/advanced/benchmarks/torch_benchmarks.md, docs/docs/advanced/contributing/code_of_conduct.md, docs/docs/advanced/contributing/contributing.md, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/security/authenticated_sessions.md, docs/index.md, docs/stylesheets/extra.css, mkdocs.yml, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/nn/parameters.rs
+docs\docs\tutorials\defining_policy_privacy.ipynb
+docs\docs\tutorials\defining_policy_privacy.ipynb
+README.md, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/learner.py, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/index.md, docs/stylesheets/extra.css, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs
+client/src/bastionlab/polars/remote_polars.py, docs/docs/test.txt, docs/docs/tutorials/normalization.ipynb
+docs\docs\tutorials\normalization.ipynb
+docs\docs\tutorials\normalization.ipynb
+docs\docs\tutorials\data_conversion.ipynb
+docs\docs\getting-started\installation.md
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\how-to-guides\distilbert_example_notebook.ipynb, docs\docs\how-to-guides\fraud_detection.ipynb, mkdocs.yml
+mkdocs.yml
+docs\assets\light.png, docs\assets\mithril_2.png, docs\assets\ocean.png, docs\assets\standard.png, docs\docs\tutorials\visualization.ipynb
+.github/workflows/release_bin.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, .gitignore, .readthedocs.yml, README.md, client/Makefile, client/setup.py, client/src/bastionlab/client.py, client/src/bastionlab/converter.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/torch/utils.py, client/src/bastionlab/version.py, docs/docs/gen_ref_pages.py, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/reference/bastionlab_client.md, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/fix_links.sh, docs/generate_api_reference.sh, docs/index.md, docs/javascripts/navbar.js, docs/material_theme_customization/main.html, docs/remove_cells_tags.sh, docs/stylesheets/extra.css, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_conversion.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/build.rs, server/bastionlab_conversion/src/converter.rs, server/bastionlab_conversion/src/lib.rs, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/utils.rs, server/src/main.rs, tests/test_conversion.py, tests/test_dtypes.py, tests/test_training.py
+.github/workflows/test_client.yml, .github/workflows/test_notebook.yml, client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, docs/docs/gen_ref_pages.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/fix_links.sh, docs/generate_api_reference.sh, docs/javascripts/navbar.js, docs/material_theme_customization/main.html, docs/stylesheets/extra.css, mkdocs.yml, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/session.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, tests/test_dtypes.py
+mkdocs.yml
+mkdocs.yml
+.github/workflows/release_bin.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, .gitignore, .readthedocs.yml, README.md, client/Makefile, client/setup.py, client/src/bastionlab/client.py, client/src/bastionlab/converter.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/torch/utils.py, client/src/bastionlab/version.py, docs/docs/gen_ref_pages.py, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/reference/bastionlab_client.md, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/generate_api_reference.sh, docs/index.md, docs/javascripts/navbar.js, docs/material_theme_customization/main.html, docs/remove_cells_tags.sh, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_conversion.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/build.rs, server/bastionlab_conversion/src/converter.rs, server/bastionlab_conversion/src/lib.rs, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/utils.rs, server/src/main.rs, tests/test_conversion.py, tests/test_dtypes.py, tests/test_training.py
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\authentication.ipynb
+.github/workflows/release_bin.yml, .github/workflows/test_notebook.yml, .gitignore, .readthedocs.yml, README.md, client/Makefile, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/version.py, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/tutorials/visualization.ipynb, docs/material_theme_customization/main.html, docs/remove_cells_tags.sh, mkdocs.yml, tests/test_dtypes.py
+docs\docs\how-to-guides\fraud_detection.ipynb
+README.md
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/remote_torch.py, docs/docs/tutorials/data_conversion.ipynb, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/storage.rs, tests/test_conversion.py, tests/test_training.py
+docs\docs\tutorials\data_conversion.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\tutorials\defining_policy_privacy.ipynb
+client/src/bastionlab/version.py, docs/docs/reference-guides/benchmarks/benchmarks.md, docs/docs/reference-guides/benchmarks/polars.md, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_learning/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_torch/Cargo.toml
+docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\defining_policy_privacy.ipynb, docs\docs\tutorials\saving_dataframes.ipynb, docs\docs\tutorials\visualization.ipynb
+README.md, docs\index.md
+docs\docs\reference-guides\benchmarks\benchmarks.md
+README.md
+docs\docs\tutorials\authentication.ipynb
+docs\docs\reference\bastionlab_client.md, mkdocs.yml
+docs\docs\reference\bastionlab_client.md
+docs\docs\reference\bastionlab_client.md
+docs\docs\gen_ref_pages.py, docs\docs\reference\bastionlab_client.md, mkdocs.yml
+README.md
+docs\index.md, docs\stylesheets\extra.css
+docs\index.md
+docs\material_theme_customization\main.html, docs\stylesheets\extra.css
+README.md, docs\index.md
+mkdocs.yml
+docs\docs\how-to-guides\distilbert_example_notebook.ipynb
+.github/workflows/test_client.yml, .readthedocs.yml, README.md, client/setup.py, client/src/bastionlab/client.py, client/src/bastionlab/converter.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/torch/utils.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/normalization.ipynb, docs/docs/tutorials/visualization.ipynb, docs/material_theme_customization/main.html, docs/remove_cells_tags.sh, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_conversion.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/build.rs, server/bastionlab_conversion/src/converter.rs, server/bastionlab_conversion/src/lib.rs, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/utils.rs, server/src/main.rs, tests/test_conversion.py, tests/test_dtypes.py, tests/test_training.py
+client\src\bastionlab\client.py
+README.md, docs/assets/BastionLab_Scheme.jpg, docs/assets/authentication-flow.png, docs/docs/concept-guides/authenticated_sessions.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/index.md, mkdocs.yml
+client\src\bastionlab\client.py
+.github/workflows/formatting.yml, .gitignore, .pre-commit-config.yaml, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/remote_polars.py, install_pre_commit_hook.sh, protos/bastionlab.proto, server/Cargo.lock, server/Cargo.toml, server/Makefile, server/src/access_control.rs, server/src/authentication.rs, server/src/composite_plan.rs, server/src/config.rs, server/src/main.rs, server/src/serialization.rs, server/src/utils.rs, server/src/visitable.rs, server/tools/config.toml
+server\src\authentication.rs
+.gitignore, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/policy.py, client/src/bastionlab/remote_polars.py, client/src/bastionlab/utils.py, protos/bastionlab.proto, server/Cargo.lock, server/Cargo.toml, server/Makefile, server/src/access_control.rs, server/src/authentication.rs, server/src/composite_plan.rs, server/src/config.rs, server/src/main.rs, server/src/serialization.rs, server/src/utils.rs, server/src/visitable.rs, server/tools/config.toml
+.github/workflows/test_client.yml, client/setup.py, client/src/bastionlab/client.py, client/src/bastionlab/converter.py, client/src/bastionlab/errors.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/torch/utils.py, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/material_theme_customization/main.html, protos/bastionlab.proto, protos/bastionlab_conversion.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/build.rs, server/bastionlab_conversion/src/converter.rs, server/bastionlab_conversion/src/lib.rs, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/utils.rs, server/src/main.rs, tests/test_conversion.py, tests/test_dtypes.py, tests/test_training.py
+examples\titanic.ipynb
+client\src\bastionlab\client.py, client\src\bastionlab\remote_polars.py, client\src\bastionlab\utils.py, examples\titanic.ipynb
+client\src\bastionlab\client.py, client\src\bastionlab\remote_polars.py, client\src\bastionlab\utils.py, examples\titanic.ipynb
+client\src\bastionlab\client.py, examples\titanic.ipynb
+README.md
+client\src\bastionlab\remote_polars.py
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+.github\workflows\docker.yml
+docs\getting-started\quick-start.md
+README.md
+README.md
+docs\docs\tutorials\data_cleaning.ipynb
+examples\distilbert_example_notebook.ipynb
+docs\getting-started\quick-start.md
+.gitignore, .readthedocs.yml, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/version.py, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb, docs/generate_api_reference.sh, docs/pdoc_template/config.mako, docs/pdoc_template/css.mako, docs/pdoc_template/head.mako, docs/pdoc_template/logo.mako, mkdocs.yml, protos/bastionlab.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_torch/Cargo.toml, server/python-wheel/create_wheel.sh, server/python-wheel/pyproject.toml, server/python-wheel/src/bastionlab_server/server.py, server/python-wheel/src/bastionlab_server/version.py
+docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+.github\workflows\test_notebook.yml
+.gitignore, .readthedocs.yml, README.md, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/version.py, docs/docs/concept-guides/threat_model.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/benchmarks.md, docs/docs/reference-guides/deployment/on_premise.md, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb, docs/generate_api_reference.sh, docs/index.md, docs/pdoc_template/config.mako, docs/pdoc_template/css.mako, docs/pdoc_template/head.mako, docs/pdoc_template/logo.mako, mkdocs.yml, server/Cargo.lock, server/Cargo.toml, server/Makefile, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/session.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/src/lib.rs, server/python-wheel/README.md, server/python-wheel/pyproject.toml, server/python-wheel/setup.py, server/python-wheel/src/bastionlab_server/__init__.py, server/python-wheel/src/bastionlab_server/server.py, server/python-wheel/src/bastionlab_server/version.py, server/src/main.rs, server/tools/config.toml
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+client\src\bastionlab\polars\remote_polars.py
+mkdocs.yml
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\remote_polars.py
+client/src/bastionlab/client.py, client/src/bastionlab/remote_polars.py, client/src/bastionlab/utils.py, examples/titanic.ipynb, protos/bastionlab.proto, server/Cargo.lock, server/Cargo.toml, server/src/composite_plan.rs, server/src/main.rs
+.github\workflows\test_notebook.yml
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb
+examples\titanic.ipynb
+.github\workflows\test_notebook.yml
+.env.vars, .github/workflows/docker.yml, .github/workflows/sync_versions.yml, .gitignore, Dockerfile, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/tokenizers/__init__.py, client/src/bastionlab/tokenizers/client.py, client/src/bastionlab/tokenizers/remote_tokenizers.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/version.py, docs/assets/light.png, docs/assets/mithril_2.png, docs/assets/ocean.png, docs/assets/standard.png, docs/docs/assets, docs/docs/gen_ref_pages.py, docs/docs/getting-started/installation.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference/bastionlab_client.md, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/fix_links.sh, docs/generate_api_reference.sh, docs/index.md, docs/javascripts/navbar.js, docs/material_theme_customization/main.html, docs/stylesheets/extra.css, mkdocs.yml, protos/bastionlab_conversion.proto, server/Cargo.lock, server/Dockerfile.gpu.sev, server/bastionlab_common/src/array_store.rs, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/session.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/src/converter.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/src/lib.rs, server/build.sh, server/src/main.rs, tests/test_conversion.py, tests/test_tokenizers.py, tests/test_training.py
+docs\docs\how-to-guides\fraud_detection.ipynb
+.github\workflows\test_notebook.yml
+client\src\bastionlab\polars\utils.py
+examples\titanic.ipynb
+README.md
+README.md, docs\index.md, mkdocs.yml
+docs\assets\BastionLab_Docu_Threat_Model_Scheme.png, docs\assets\parties_involved.png, docs\docs\concept-guides\threat_model.md, docs\docs\reference-guides\benchmarks\polars.md
+README.md, docs\docs\concept-guides\remote_data_science.md, docs\index.md
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\concept-guides\threat_model.md, mkdocs.yml
+client\src\bastionlab\client.py, server\Cargo.lock, server\Makefile, server\bastionlab_polars\src\access_control.rs
+docs\docs\tutorials\visualization.ipynb, mkdocs.yml
+.github\workflows\test_client.yml
+docs\docs\quick-tour\quick-tour.ipynb
+README.md, docs\index.md, mkdocs.yml
+client/setup.py, client/src/bastionlab/version.py, docs/docs/quick-tour/quick-tour.ipynb, server/Cargo.toml, server/src/access_control.rs
+docs\docs\tutorials\visualization.ipynb, mkdocs.yml
+docs\docs\tutorials\visualization.ipynb, mkdocs.yml
+docs\assets\BastionLab_Docu_Threat_Model_Scheme.png, docs\assets\parties_involved.png, docs\docs\concept-guides\threat_model.md, docs\docs\reference-guides\benchmarks\polars.md
+docs/docs/reference-guides/benchmarks/polars.md
+.github\workflows\test_notebook.yml
+mkdocs.yml
+README.md, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/utils.py, docs/assets/a100_exec_times_40GB.png, docs/assets/amd_epyc_exec_times.png, docs/assets/v100_exec_times_16GB.png, docs/docs/advanced/benchmarks/Torch/bench-amd-epyc-7763.md, docs/docs/advanced/benchmarks/Torch/bench-nvidia-a100-v100.md, docs/docs/advanced/contributing/contributing.md, docs/docs/getting-started/installation.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/index.md, protos/bastionlab.proto
+.github\workflows\test_client.yml
+docs\javascripts\navbar.js, mkdocs.yml
+.github/scripts/remove_cells.py, .github/workflows/formatting.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, .gitignore, bastionai/client/tests/SMSSpamCollection_LICENSE, bastionai/client/tests/requirements.txt, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, client/setup.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/version.py, docs/docs/gen_ref_pages.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference/bastionlab_client.md, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/generate_api_reference.sh, docs/index.md, docs/javascripts/navbar.js, docs/material_theme_customization/main.html, examples/titanic.ipynb, mkdocs.yml, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/Cargo.toml, tests/__init__.py, tests/test_queries.py
+client\src\bastionlab\client.py
+client\src\bastionlab\client.py
+docs\javascripts\navbar.js, mkdocs.yml
+mkdocs.yml
+docs\material_theme_customization\main.html
+.github/workflows/test_client.yml, .gitignore, client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, docs/docs/gen_ref_pages.py, docs/docs/reference/bastionlab_client.md, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/fix_links.sh, docs/generate_api_reference.sh, docs/index.md, docs/javascripts/navbar.js, docs/material_theme_customization/main.html, mkdocs.yml, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/session.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, tests/test_dtypes.py
+docs\javascripts\navbar.js, mkdocs.yml
+.github\workflows\test_notebook.yml
+docs\docs\gen_ref_pages.py, mkdocs.yml
+docs\material_theme_customization\main.html
+.github\workflows\test_notebook.yml
+.readthedocs.yml, docs\remove_cells_tags.sh
+docs\docs\tutorials\SQL_queries.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\saving_dataframes.ipynb, docs\docs\tutorials\visualization.ipynb, docs\material_theme_customization\main.html
+docs\docs\gen_ref_pages.py, mkdocs.yml
+mkdocs.yml
+docs\docs\gen_ref_pages.py, mkdocs.yml
+protos\bastionlab.proto
+docs\fix_links.sh, docs\generate_api_reference.sh
+.github\scripts\remove_cells.py, .github\workflows\test_notebook.yml
+docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\saving_dataframes.ipynb, docs\docs\tutorials\visualization.ipynb, docs\material_theme_customization\main.html
+.github\workflows\test_client.yml
+docs\generate_api_reference.sh
+docs\docs\quick-tour\quick-tour.ipynb
+.gitignore, docs\generate_api_reference.sh
+docs\docs\gen_ref_pages.py, mkdocs.yml
+docs\docs\tutorials\data_conversion.ipynb
+mkdocs.yml
+docs\docs\tutorials\saving_dataframes.ipynb, docs\docs\tutorials\visualization.ipynb
+mkdocs.yml
+mkdocs.yml
+docs\generate_api_reference.sh
+docs\docs\tutorials\defining_policy_privacy.ipynb, docs\docs\tutorials\saving_dataframes.ipynb, docs\docs\tutorials\visualization.ipynb
+docs\generate_api_reference.sh
+docs\docs\gen_ref_pages.py, docs\generate_api_reference.sh
+docs\javascripts\navbar.js
+docs\generate_api_reference.sh, mkdocs.yml
+docs\generate_api_reference.sh
+.github\workflows\test_client.yml
+tests\test_queries.py
+docs\docs\gen_ref_pages.py
+.github/scripts/remove_cells.py, .github/workflows/formatting.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, .gitignore, bastionai/client/tests/SMSSpamCollection_LICENSE, bastionai/client/tests/requirements.txt, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, client/setup.py, client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/version.py, docs/docs/gen_ref_pages.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference/bastionlab_client.md, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/generate_api_reference.sh, docs/index.md, docs/javascripts/navbar.js, docs/material_theme_customization/main.html, examples/titanic.ipynb, mkdocs.yml, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, tests/__init__.py, tests/test_dtypes.py, tests/test_queries.py
+docs\material_theme_customization\main.html
+.gitignore, README.md, bastionai/examples/distilbert.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/learner.py, docs/assets/benchmark_amd_epyc_7763.png, docs/assets/benchmark_amd_epyc_7763_2.png, docs/docs/advanced/benchmarks/Torch/bench-amd-epyc-7763.md, docs/docs/advanced/benchmarks/Torch/bench-nvidia-a100-v100.md, docs/docs/advanced/benchmarks/polars_benchmarks.md, docs/docs/advanced/benchmarks/torch_benchmarks.md, docs/docs/advanced/contributing/code_of_conduct.md, docs/docs/advanced/contributing/contributing.md, docs/docs/gen_ref_pages.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference/bastionlab_client.md, docs/docs/security/authenticated_sessions.md, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/generate_api_reference.sh, docs/index.md, docs/material_theme_customization/main.html, docs/stylesheets/extra.css, mkdocs.yml, server/bastionlab_common/src/session.rs, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/lib.rs
+.github\workflows\test_client.yml, .github\workflows\test_notebook.yml
+docs\material_theme_customization\main.html, docs\stylesheets\extra.css
+docs\docs\gen_ref_pages.py, mkdocs.yml
+docs\docs\gen_ref_pages.py, docs\generate_api_reference.sh
+mkdocs.yml
+docs\docs\gen_ref_pages.py, docs\generate_api_reference.sh
+docs\docs\gen_ref_pages.py
+docs\material_theme_customization\main.html
+docs\docs\gen_ref_pages.py, docs\generate_api_reference.sh, mkdocs.yml
+docs\generate_api_reference.sh
+docs\generate_api_reference.sh
+docs\generate_api_reference.sh
+docs\generate_api_reference.sh
+docs\generate_api_reference.sh
+docs\generate_api_reference.sh, mkdocs.yml
+mkdocs.yml
+mkdocs.yml
+docs\index.md
+docs\docs\gen_ref_pages.py, mkdocs.yml
+client\src\bastionlab\client.py, client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\utils.py
+docs\docs\tutorials\installation.md
+docs\docs\quick-tour\quick-tour.ipynb
+server\Dockerfile
+client\src\bastionlab\polars\client.py
+client\src\bastionlab\client.py, client\src\bastionlab\errors.py, client\src\bastionlab\keys.py
+.github\workflows\test_client.yml, .github\workflows\test_notebook.yml, tests\test-queries.py
+.github\workflows\test_client.yml
+docs\index.md
+README.md
+client\src\bastionlab\client.py
+.github\workflows\test_client.yml, .github\workflows\test_notebook.yml
+client\src\bastionlab\keys.py
+client\src\bastionlab\client.py, client\src\bastionlab\errors.py, client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\policy.py, client\src\bastionlab\polars\utils.py
+.github\workflows\main.yml, .github\workflows\test_client.yml, .github\workflows\test_notebook.yml
+client\src\bastionlab\client.py
+.github\workflows\test_client.yml, .github\workflows\test_notebook.yml
+client\src\bastionlab\errors.py
+client\src\bastionlab\client.py
+client\src\bastionlab\client.py
+.github\workflows\test_client.yml, tests\__init__.py, tests\server.py, tests\test_queries.py
+docs\docs\quick-tour\quick-tour.ipynb
+client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\policy.py, client\src\bastionlab\polars\utils.py
+.github\workflows\main.yml, .github\workflows\test_client.yml, .github\workflows\test_notebook.yml
+.github\workflows\test_client.yml
+server\Makefile
+.github/workflows/main.yml, tests/test_linear_regression.py
+README.md
+client\src\bastionlab\client.py, client\src\bastionlab\keys.py, client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\utils.py
+client\src\bastionlab\torch\client.py, client\src\bastionlab\torch\remote_torch.py, protos\bastionlab_torch.proto, server\bastionlab_torch\src\lib.rs, server\bastionlab_torch\src\storage.rs, server\bastionlab_torch\src\utils.rs, tests\test_conversion.py
+README.md, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/version.py, docs/docs/concept-guides/threat_model.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/benchmarks.md, docs/docs/reference-guides/deployment/on_premise.md, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/visualization.ipynb, docs/index.md, mkdocs.yml, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/session.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_torch/Cargo.toml, server/python-wheel/README.md, server/python-wheel/pyproject.toml, server/python-wheel/setup.py, server/python-wheel/src/bastionlab_server/__init__.py, server/python-wheel/src/bastionlab_server/server.py, server/python-wheel/src/bastionlab_server/version.py, server/tools/config.toml
+client\client.py, client\dummy.py, client\protos\remote_torch.proto, client\utils.py, server\bastionai_app\src\main.rs, server\bastionai_app\src\storage.rs, server\bastionai_app\src\utils.rs
+client\src\bastionlab\client.py, docs\pdoc_template\logo.mako, mkdocs.yml
+server\bastionai_app\src\main.rs, server\bastionai_app\src\utils.rs
+README.md
+README.md, assets\architecture.png
+README.md, assets\architecture.png
+README.md, assets\logo.png
+client\bastionai\utils.py, client\tests\private_module.py
+.gitignore, client\bastionai\pb\remote_torch_pb2.py, client\bastionai\pb\remote_torch_pb2_grpc.py, client\protos\remote_torch.proto, client\scripts\generate_protos.sh, client\tests\client-test.py, client\tests\lreg.py, client\tests\private_lreg.py
+client\bastionai\__init__.py, client\bastionai\client.py, client\bastionai\pb\__init__.py, client\bastionai\pb\remote_torch_pb2.py, client\bastionai\pb\remote_torch_pb2_grpc.py, client\bastionai\protos\remote_torch.proto, client\bastionai\psg\__init__.py, client\bastionai\psg\nn.py, client\bastionai\utils.py, client\old\dummy.py, client\scripts\generate_protos.sh, client\setup.py, client\tests\client-test.py
+server\bastionai_app\src\utils.rs
+server\Cargo.toml, server\Makefile
+docs\docs\tutorials\data_conversion.ipynb
+client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/remote_torch.py, docs/docs/tutorials/data_conversion.ipynb, protos/bastionlab_torch.proto, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/storage.rs, server/bastionlab_torch/src/utils.rs, tests/test_conversion.py
+README.md
+client\src\bastionlab\torch\remote_torch.py, tests\test_training.py
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\keys.py
+tests\test_linear_regression.py
+client\src\bastionlab\polars\remote_polars.py, tests\test_dtypes.py
+client\src\bastionlab\__init__.py, client\src\bastionlab\keys.py
+README.md
+README.md, client/Makefile, client/bastionai/client.py, client/bastionai/learner.py, client/bastionai/utils.py, client/bastionai/version.py, client/setup.py, client/tests/test_client.py, client/tests/test_utils.py, server/.dockerignore, server/Cargo.lock, server/Makefile, server/bastionai_app/Cargo.toml, server/bastionai_app/src/learning.rs, server/bastionai_app/src/main.rs, server/bastionai_app/src/serialization.rs, server/bastionai_app/src/storage.rs, server/bastionai_app/src/telemetry.rs, server/docker/build.dockerfile, server/docker/common-dev.sh, server/protos/remote_torch.proto
+.github\workflows\main.yml, server\docker\build.dockerfile, tests\server.py, tests\test_linear_regression.py
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\keys.py
+client\src\bastionlab\client.py, client\src\bastionlab\errors.py, client\src\bastionlab\keys.py, client\src\bastionlab\license.py, protos\bastionlab.proto, server\Cargo.lock, server\Cargo.toml, server\src\access_control.rs, server\src\main.rs
+docs\docs\tutorials\authentication.ipynb
+tests\test_conversion.py
+client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/remote_torch.py, docs/docs/tutorials/data_conversion.ipynb, protos/bastionlab_torch.proto, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/utils.rs, tests/test_conversion.py, tests/test_training.py
+client\src\bastionlab\torch\client.py, client\src\bastionlab\torch\remote_torch.py, protos\bastionlab_torch.proto, server\bastionlab_common\src\common_conversions.rs, server\bastionlab_learning\src\data\dataset.rs, server\bastionlab_learning\src\data\mod.rs, server\bastionlab_torch\src\lib.rs, server\bastionlab_torch\src\utils.rs, tests\test_conversion.py, tests\test_training.py
+.github\workflows\main.yml, .github\workflows\test_client.yaml, client\setup.py
+.github\workflows\main.yml, .github\workflows\test_client.yaml
+client\setup.py, tests\test_linear_regression.py
+client\bastionai\client.py, client\bastionai\utils.py
+client\bastionai\client.py, client\setup.py
+.github\workflows\main.yml, .github\workflows\test_client.yaml, client\setup.py, server\docker\build.dockerfile
+.github\workflows\main.yml
+.github\workflows\main.yml
+.github\workflows\main.yml, tests\test_linear_regression.py
+server\Cargo.lock, server\src\main.rs
+docs/docs/tutorials/data_conversion.ipynb
+README.md
+tests/test_linear_regression.py
+.github/workflows/main.yml, tests/test_linear_regression.py
+client\src\bastionlab\torch\client.py, client\src\bastionlab\torch\remote_torch.py, server\bastionlab_learning\src\nn\parameters.rs, server\bastionlab_torch\src\learning.rs, server\bastionlab_torch\src\lib.rs, server\bastionlab_torch\src\serialization.rs, server\bastionlab_torch\src\storage.rs, tests\test_conversion.py
+docs\docs\tutorials\data_conversion.ipynb
+client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/utils.py, docs/docs/quick-tour/quick-tour.ipynb, protos/bastionlab_polars.proto, server/Makefile, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/session.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_torch/src/lib.rs, server/src/main.rs, server/tools/config.toml
+docs\docs\tutorials\data_conversion.ipynb
+.github/workflows/main.yml, tests/test_linear_regression.py
+.github\workflows\main.yml, .github\workflows\publish.yml, tests\test_linear_regression.py
+.github\workflows\publish.yml, client\setup.py
+.gitignore, .readthedocs.yml, client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\utils.py, docs\generate_api_reference.sh, docs\pdoc_template\config.make, docs\pdoc_template\css.mako, docs\pdoc_template\head.mako, docs\pdoc_template\logo.mako, mkdocs.yml
+docs\pdoc_template\config.mako
+docs\docs\tutorials\authentication.ipynb
+.github/workflows/main.yml, client/setup.py, tests/test_linear_regression.py
+.github\workflows\publish.yml
+client\README.md
+docs\docs\tutorials\authentication.ipynb
+client\setup.py
+client\README.md, client\bastionai\version.py, client\setup.py
+docs\docs\tutorials\authentication.ipynb
+client/README.md, client/bastionai/version.py, client/setup.py
+client\README.md
+.github/workflows/main.yml, client/setup.py, tests/test_linear_regression.py
+.github\workflows\publish.yml
+.github\workflows\main.yml, .gitignore, client\bastionai\pb\__init__.py, client\setup.py, tests\test_linear_regression.py
+docs\docs\tutorials\authentication.ipynb
+docs\docs\tutorials\authentication.ipynb
+.github\workflows\main.yml, .github\workflows\test_client.yaml, tests\test_linear_regression.py
+.github\workflows\test_client.yaml
+.github\workflows\publish.yml
+.github\workflows\publish.yml
+tests\test_dtypes.py
+.github\workflows\publish.yml
+.github\workflows\publish.yml
+docs\docs\tutorials\authentication.ipynb
+tests\test_linear_regression.py
+client\src\bastionlab\polars\remote_polars.py
+docs\docs\tutorials\authentication.ipynb
+.github\workflows\main.yml, .github\workflows\test_client.yaml, client\setup.py, tests\test_linear_regression.py
+.github\workflows\main.yml, .github\workflows\test_client.yaml, client\setup.py
+client\README.md
+client\README.md
+server\Makefile, server\docker\build.dockerfile
+examples\distilbert_example_notebook.ipynb
+tests\server.py, tests\test_linear_regression.py
+client/src/bastionlab/client.py, docs/pdoc_template/logo.mako
+docs\pdoc_template\logo.mako
+server\bastionai_app\src\data_store.rs, server\bastionai_app\src\main.rs, server\protos\remote_torch.proto
+client\src\bastionlab\client.py, client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\torch\learner.py, client\src\bastionlab\torch\remote_torch.py, docs\docs\tutorials\data_conversion.ipynb
+docs\docs\tutorials\data_conversion.ipynb
+server\bastionai_app\src\data_store.rs, server\bastionai_app\src\main.rs, server\protos\remote_torch.proto
+docs\docs\tutorials\data_conversion.ipynb
+docs\docs\tutorials\data_conversion.ipynb
+client/private_module.py, private_learning/Cargo.lock, private_learning/Cargo.toml, private_learning/src/lib.rs, remote_torch/src/main.rs, server/bastionai_app/src/data_store.rs, server/bastionai_app/src/lib.rs, server/bastionai_app/src/main.rs, server/protos/remote_torch.proto
+client\src\bastionlab\client.py, client\src\bastionlab\keys.py, client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\utils.py
+client\src\bastionlab\client.py, client\src\bastionlab\keys.py, client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\policy.py, client\src\bastionlab\polars\utils.py, mkdocs.yml
+server\private_learning\Cargo.lock, server\private_learning\Cargo.toml, server\private_learning\src\lib.rs
+client\client.py, client\pb\__init__.py, client\pb\remote_torch_pb2.py, client\pb\remote_torch_pb2_grpc.py, client\protos\remote_torch.proto, client\scripts\generate_protos.sh, client\utils.py
+client\client.py, client\dummy.py, server\bastionai_app\src\main.rs
+.github/workflows/main.yml, .github/workflows/publish.yml, .github/workflows/test_client.yaml, .gitignore, client/README.md, client/bastionai/client.py, client/bastionai/learner.py, client/bastionai/pb/__init__.py, client/bastionai/utils.py, client/bastionai/version.py, client/protos/remote_torch.proto, client/setup.py, client/tests/test_client.py, client/tests/test_utils.py, docs/pdoc_template/css.mako, examples/distilbert_example_notebook.ipynb, examples/dp_sgd_linear_regression.py, server/Makefile, server/bastionai_app/src/learning.rs, server/bastionai_app/src/main.rs, server/bastionai_app/src/serialization.rs, server/bastionai_app/src/storage.rs, server/bastionai_learning/src/data.rs, server/bastionai_learning/src/data/dataset.rs, server/bastionai_learning/src/data/mod.rs, server/bastionai_learning/src/data/privacy_guard.rs, server/bastionai_learning/src/lib.rs, server/bastionai_learning/src/nn/mod.rs, server/bastionai_learning/src/nn/module.rs, server/bastionai_learning/src/nn/parameters.rs, server/bastionai_learning/src/optim/adam.rs, server/bastionai_learning/src/optim/sgd.rs, server/bastionai_learning/src/procedures.rs, server/docker/build.dockerfile, server/protos/remote_torch.proto, tests/server.py, tests/test_linear_regression.py
+client\client.py, client\utils.py, server\bastionai_app\src\main.rs
+client\src\bastionlab\__init__.py, client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, client\src\bastionlab\tokenizers\__init__.py, client\src\bastionlab\tokenizers\remote_tokenizers.py, protos\bastionlab_polars.proto, server\bastionlab_common\src\common_conversions.rs, server\bastionlab_polars\src\composite_plan.rs, server\bastionlab_polars\src\lib.rs, server\bastionlab_polars\src\serialization.rs, tests\test_tokenizers.py
+client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/torch/utils.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/visualization.ipynb, docs/material_theme_customization/main.html, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/Cargo.toml, tests/test_conversion.py, tests/test_dtypes.py, tests/test_training.py
+server\Cargo.lock
+CODE_OF_CONDUCT.md, LICENSE, README.md, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, docs/docs/concept-guides/confidential_computing.md, docs/docs/concept-guides/remote_data_science.md, docs/docs/concept-guides/threat_model.md, docs/docs/homepage/BastionLab, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/polars.md, docs/docs/reference-guides/deployment/on_premise.md, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/index.md, mkdocs.yml, server/Makefile, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/session.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/src/lib.rs, server/src/main.rs, server/tools/config.toml
+examples\distilbert_example_notebook.ipynb
+docs\docs\tutorials\authentication.ipynb
+client\bastionai\client.py, client\bastionai\learner.py, client\protos\remote_torch.proto, docs\pdoc_template\css.mako
+.github\workflows\test_client.yml, client\setup.py, client\src\bastionlab\client.py, client\src\bastionlab\converter.py, client\src\bastionlab\polars\__init__.py, client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\torch\client.py, client\src\bastionlab\torch\learner.py, client\src\bastionlab\torch\remote_torch.py, client\src\bastionlab\torch\utils.py, protos\bastionlab.proto, protos\bastionlab_conversion.proto, protos\bastionlab_polars.proto, protos\bastionlab_torch.proto, server\Cargo.lock, server\Cargo.toml, server\bastionlab_common\Cargo.toml, server\bastionlab_common\src\common_conversions.rs, server\bastionlab_common\src\lib.rs, server\bastionlab_conversion\Cargo.toml, server\bastionlab_conversion\build.rs, server\bastionlab_conversion\src\converter.rs, server\bastionlab_conversion\src\lib.rs, server\bastionlab_learning\src\data\dataset.rs, server\bastionlab_learning\src\serialization.rs, server\bastionlab_polars\src\composite_plan.rs, server\bastionlab_polars\src\lib.rs, server\bastionlab_polars\src\utils.rs, server\bastionlab_torch\build.rs, server\bastionlab_torch\src\lib.rs, server\bastionlab_torch\src\utils.rs, server\src\main.rs, tests\test_conversion.py, tests\test_training.py
+server\bastionai_app\Cargo.toml, server\bastionai_app\build.rs, server\bastionai_app\src\lib.rs, server\bastionai_app\src\main.rs, server\protos\remote_torch.proto
+server\bastionai_app\Cargo.lock, server\bastionai_app\Cargo.toml, server\bastionai_app\src\lib.rs, server\bastionai_app\src\main.rs, server\protos\remote_torch.proto
+.gitignore, server\bastionai_app\Cargo.lock, server\bastionai_app\Cargo.toml, server\bastionai_app\src\data_store.rs, server\bastionai_app\src\main.rs
+.github/workflows/main.yml, tests/test_linear_regression.py
+client\src\bastionlab\polars\policy.py
+client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py
+server\bastionai_app\src\data_store.rs, server\bastionai_app\src\main.rs, server\protos\remote_torch.proto
+docs\pdoc_template\logo.mako
+client\src\bastionlab\torch\remote_torch.py, client\src\bastionlab\torch\utils.py, docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\visualization.ipynb, tests\test_conversion.py, tests\test_training.py
+client\src\bastionlab\torch\remote_torch.py, server\Cargo.lock
+client/src/bastionlab/client.py
+client\src\bastionlab\client.py, client\src\bastionlab\torch\client.py, docs\assets\bastionlab_torch.png, docs\docs\advanced\benchmarks\Torch\bench-amd-epyc-7763.md, docs\docs\advanced\benchmarks\Torch\bench-nvidia-a100-v100.md, docs\docs\advanced\contributing\code_of_conduct.md, docs\docs\advanced\contributing\contributing.md, docs\docs\how-to-guides\distilbert_example_notebook.ipynb, mkdocs.yml
+examples\dp_sgd_linear_regression.py
+.github\workflows\main.yml
+server\bastionai_app\src\main.rs, server\bastionai_app\src\telemetry.rs, server\bastionai_app\src\utils.rs
+server\src\main.rs
+server\bastionai_app\src\main.rs, server\bastionai_app\src\telemetry.rs, server\bastionai_app\src\utils.rs
+server\bastionai_app\src\main.rs, server\bastionai_app\src\utils.rs
+client\src\bastionlab\client.py, client\src\bastionlab\remote_polars.py, protos\bastionlab.proto, server\src\main.rs
+.github\workflows\main.yml
+bastionai\examples\distilbert.py, server\bastionlab_learning\src\procedures.rs
+client\setup.py
+server\bastionlab_learning\src\data\dataset.rs
+bastionai\examples\distilbert.py
+server\Makefile, server\docker\build.dockerfile, server\docker\common-dev.sh
+README.md, client\bastionai\client.py, client\bastionai\utils\utils.py, server\.dockerignore, server\Cargo.lock, server\Makefile, server\bastionai_app\Cargo.toml, server\docker\build.dockerfile, server\private_learning\Cargo.lock, server\private_learning\Cargo.toml, server\private_learning\src\lib.rs, tests\test_linear_regression.py
+server\src\serialization.rs
+client\bastionai\client.py
+server\src\authentication.rs
+client\src\bastionlab\client.py, server\Cargo.lock, server\Cargo.toml, server\src\main.rs
+.gitignore
+client\src\bastionlab\client.py
+server\Makefile
+client\src\bastionlab\client.py, examples\titanic.ipynb, server\Cargo.lock, server\Cargo.toml, server\Makefile, server\src\authentication.rs, server\src\config.rs, server\src\main.rs, server\tools\config.toml
+server\src\main.rs
+client\bastionai\utils.py, server\bastionai_app\src\utils.rs, server\protos\remote_torch.proto
+.gitignore, client\bastionai\client.py, client\bastionai\utils\__init__.py, client\bastionai\utils\errors.py, client\bastionai\utils\utils.py, client\tests\client-test.py, docs\generate_api_reference.sh, server\Cargo.lock, server\Makefile, server\bastionai_app\Cargo.toml, server\bastionai_app\src\main.rs, server\tools\config.toml, server\tools\create_tls_config.sh
+docs\assets\AMD_SEV_Architecture.png, docs\assets\Architecture.png, docs\assets\barplot.png, docs\assets\benchmark_amd_epyc_7763.png, docs\assets\benchmark_amd_epyc_7763_2.png, docs\assets\current_solution.jpeg, docs\assets\current_solution.png, docs\assets\curveplot.png, docs\assets\logo.png, docs\assets\parties_involved.png, docs\assets\proposed_solution.jpeg, docs\assets\proposed_solution.png, docs\assets\scatterplot.png, docs\docs\concept-guides\confidential_computing.md, docs\docs\concept-guides\remote_data_science.md, docs\docs\concept-guides\threat_model.md, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\reference-guides\benchmarks\polars.md, docs\docs\reference-guides\deployment\on_premise.md, docs\docs\tutorials\visualization.ipynb, docs\index.md, docs\material_theme_customization\main.html, docs\requirements.in, docs\requirements.txt, docs\stylesheets\extra.css, mkdocs.yml
+client\bastionai\utils.py, client\tests\client-test.py, server\Cargo.lock, server\Cargo.toml, server\Makefile, server\bastionai_app\Cargo.toml, server\bastionai_app\logo.txt, server\bastionai_app\src\main.rs, server\bastionai_app\src\utils.rs, server\bastionai_common\Cargo.toml, server\bastionai_common\src\lib.rs, server\tools\config.toml
+client\src\bastionlab\client.py, server\src\authentication.rs, server\src\config.rs, server\src\main.rs, server\tools\config.toml
+.github\workflows\publish.yml
+server/src/main.rs
+client\bastionai\learner.py, client\bastionai\utils.py, server\Cargo.lock, server\bastionai_app\Cargo.toml, server\bastionai_app\src\main.rs, server\bastionai_app\src\telemetry.rs, server\bastionai_app\src\utils.rs, server\protos\remote_torch.proto
+client\requirements.in, client\requirements.txt, client\setup.py, examples\SampleTraining.ipynb
+.readthedocs.yml
+server\bastionlab_learning\src\data\dataset.rs, server\bastionlab_learning\src\data\privacy_guard.rs, server\bastionlab_learning\src\nn\parameters.rs, server\bastionlab_learning\src\procedures.rs, server\bastionlab_torch\src\learning.rs
+.gitignore, LICENSE, README.md, client/Makefile, client/README.md, client/bastionai/__init__.py, client/bastionai/client.py, client/bastionai/errors.py, client/bastionai/learner.py, client/bastionai/optimizer_config.py, client/bastionai/pb/__init__.py, client/bastionai/psg/__init__.py, client/bastionai/psg/convert.py, client/bastionai/psg/nn.py, client/bastionai/utils.py, client/bastionai/utils/__init__.py, client/old/dummy.py, client/old/psg.nn.py, client/protos/remote_torch.proto, client/psg_benchmark/benchmark_psg_methods.py, client/psg_benchmark/opacus_utils.py, client/psg_benchmark/private_module.py, client/pyproject.toml, client/requirements.in, client/requirements.txt, client/scripts/buildLinuxWheels.sh, client/setup.py, docs/generate_api_reference.sh, examples/SampleTraining.ipynb, examples/distilbert.py, examples/distilbert_example_notebook.ipynb, examples/dp_sgd_linear_regression.py, private_learning/src/lib.rs, server/Cargo.lock, server/Cargo.toml, server/Makefile, server/bastionai_app/Cargo.toml, server/bastionai_app/logo.txt, server/bastionai_app/src/main.rs, server/bastionai_app/src/storage.rs, server/bastionai_app/src/utils.rs, server/bastionai_common/Cargo.toml, server/bastionai_common/src/lib.rs, server/tools/config.toml, server/tools/create_tls_config.sh
+server\bastionai_app\src\main.rs
+.gitignore, LICENSE, README.md, client/Makefile, client/README.md, client/bastionai/__init__.py, client/bastionai/client.py, client/bastionai/errors.py, client/bastionai/learner.py, client/bastionai/optimizer_config.py, client/bastionai/pb/__init__.py, client/bastionai/psg/__init__.py, client/bastionai/psg/convert.py, client/bastionai/psg/nn.py, client/bastionai/utils.py, client/bastionai/utils/__init__.py, client/old/dummy.py, client/old/psg.nn.py, client/protos/remote_torch.proto, client/psg_benchmark/benchmark_psg_methods.py, client/psg_benchmark/opacus_utils.py, client/psg_benchmark/private_module.py, client/pyproject.toml, client/setup.py, examples/distilbert.py, examples/distilbert_example_notebook.ipynb, examples/dp_sgd_linear_regression.py, private_learning/src/lib.rs, server/.dockerignore, server/Cargo.lock, server/Makefile, server/bastionai_app/Cargo.toml, server/bastionai_app/src/storage.rs, server/bastionai_app/src/utils.rs, server/docker/build.dockerfile, server/docker/common-dev.sh, server/private_learning/Cargo.lock, server/private_learning/Cargo.toml, server/private_learning/src/lib.rs, tests/test_linear_regression.py
+client\bastionai\learner.py, client\protos\remote_torch.proto, examples\dp_sgd_linear_regression.py, server\bastionai_app\src\learning.rs, server\bastionai_app\src\main.rs, server\bastionai_learning\src\procedures.rs, server\protos\remote_torch.proto
+client\setup.py
+server\bastionai_app\src\learning.rs, server\bastionai_app\src\main.rs, server\bastionai_learning\src\lib.rs, server\bastionai_learning\src\nn\module.rs, server\bastionai_learning\src\nn\parameters.rs, server\bastionai_learning\src\optim\adam.rs, server\bastionai_learning\src\optim\mod.rs, server\bastionai_learning\src\optim\optimizer.rs, server\bastionai_learning\src\optim\sgd.rs, server\bastionai_learning\src\procedures.rs
+examples\dp_sgd_linear_regression.py, server\bastionai_learning\src\nn\module.rs, server\bastionai_learning\src\nn\parameters.rs, server\bastionai_learning\src\optim\adam.rs, server\bastionai_learning\src\optim\mod.rs, server\bastionai_learning\src\optim\optimizer.rs, server\bastionai_learning\src\optim\sgd.rs, server\bastionai_learning\src\procedures.rs
+server\bastionai_app\src\learning.rs, server\bastionai_app\src\main.rs, server\bastionai_app\src\storage.rs, server\bastionai_learning\src\lib.rs, server\bastionai_learning\src\nn\module.rs, server\bastionai_learning\src\nn\parameters.rs, server\bastionai_learning\src\optim\adam.rs, server\bastionai_learning\src\optim\mod.rs, server\bastionai_learning\src\optim\optimizer.rs, server\bastionai_learning\src\optim\sgd.rs, server\bastionai_learning\src\procedures.rs, server\bastionai_learning\src\serialization.rs
+client\bastionai\learner.py, client\protos\remote_torch.proto, server\bastionai_app\src\learning.rs, server\bastionai_app\src\main.rs, server\bastionai_learning\src\nn\module.rs, server\bastionai_learning\src\nn\parameters.rs, server\bastionai_learning\src\optim\adam.rs, server\bastionai_learning\src\optim\mod.rs, server\bastionai_learning\src\optim\optimizer.rs, server\bastionai_learning\src\optim\sgd.rs, server\protos\remote_torch.proto
+server\Cargo.lock, server\bastionai_app\src\learning.rs, server\bastionai_app\src\main.rs, server\bastionai_learning\src\nn\mod.rs, server\bastionai_learning\src\nn\module.rs, server\bastionai_learning\src\procedures.rs, server\bastionai_learning\src\serialization.rs
+server\bastionlab_common\src\array_store.rs, server\bastionlab_common\src\common_conversions.rs, server\bastionlab_common\src\lib.rs, server\bastionlab_conversion\src\converter.rs, server\bastionlab_polars\src\lib.rs, tests\test_conversion.py
+client\bastionai\learner.py, client\protos\remote_torch.proto, server\bastionai_app\src\learning.rs, server\bastionai_learning\src\nn\module.rs, server\bastionai_learning\src\optim\adam.rs, server\bastionai_learning\src\optim\optimizer.rs, server\bastionai_learning\src\optim\sgd.rs, server\bastionai_learning\src\procedures.rs, server\protos\remote_torch.proto
+client\src\bastionlab\client.py, client\src\bastionlab\keys.py, client\src\bastionlab\remote_polars.py
+server\bastionlab_conversion\src\converter.rs, server\bastionlab_polars\src\lib.rs, tests\test_conversion.py
+client\src\bastionlab\client.py, client\src\bastionlab\remote_polars.py, examples\titanic.ipynb, examples\titanic_train.csv, protos\bastionlab.proto, server\Cargo.lock, server\Cargo.toml, server\src\main.rs, server\src\operations.rs, server\src\trainer.rs
+.github\workflows\docker.yml, .github\workflows\main.yml, .gitignore, server\Dockerfile
+.github\workflows\publish.yml, examples\titanic.ipynb
+server\bastionlab_learning\src\data\privacy_guard.rs, server\bastionlab_learning\src\procedures.rs, server\bastionlab_torch\src\learning.rs
+client\setup.py
+client\README.md, client\bastionai\client.py, client\src\bastionai\pb\remote_torch_pb2_grpc.py
+client\README.md, client\pyproject.toml, client\requirements.in, client\requirements.txt, client\scripts\buildLinuxWheels.sh, client\setup.py, examples\SampleTraining.ipynb
+client\bastionai\client.py, client\bastionai\learner.py, client\bastionai\utils.py, client\bastionai\version.py, client\setup.py, examples\dp_sgd_linear_regression.py, server\Cargo.lock, server\bastionai_app\Cargo.toml, server\bastionai_app\src\main.rs, server\bastionai_app\src\storage.rs, server\bastionai_app\src\telemetry.rs, server\bastionai_app\src\utils.rs, server\protos\remote_torch.proto, server\tools\config.toml
+.gitignore, README.md, client/bastionai/client.py, client/bastionai/utils.py, client/requirements.in, client/requirements.txt, client/setup.py, examples/distilbert_example_notebook.ipynb, server/.dockerignore, server/Cargo.lock, server/Makefile, server/bastionai_app/Cargo.toml, server/docker/build.dockerfile, server/docker/common-dev.sh, server/private_learning/Cargo.lock, server/private_learning/Cargo.toml, server/private_learning/src/lib.rs, server/tools/config.toml, tests/test_linear_regression.py
+client\src\bastionlab\client.py, client\src\bastionlab\keys.py
+.pre-commit-config.yaml, bastionai/.github/workflows/docker.yml, bastionai/.github/workflows/main.yml, bastionai/.github/workflows/publish.yml, bastionai/.github/workflows/test_client.yaml, bastionai/.gitignore, bastionai/.readthedocs.yaml, bastionai/LICENSE, bastionai/README.md, bastionai/assets/logo.png, bastionai/assets/workflow_bastionai.png, bastionai/client/Makefile, bastionai/client/README.md, bastionai/client/bastionai/__init__.py, bastionai/client/bastionai/client.py, bastionai/client/bastionai/errors.py, bastionai/client/bastionai/learner.py, bastionai/client/bastionai/optimizer_config.py, bastionai/client/bastionai/psg/__init__.py, bastionai/client/bastionai/psg/convert.py, bastionai/client/bastionai/psg/nn.py, bastionai/client/bastionai/utils.py, bastionai/client/bastionai/version.py, bastionai/client/mypy.ini, bastionai/client/protos/remote_torch.proto, bastionai/client/psg_benchmark/benchmark_psg_methods.py, bastionai/client/psg_benchmark/opacus_utils.py, bastionai/client/psg_benchmark/private_module.py, bastionai/client/pyproject.toml, bastionai/client/scripts/buildLinuxWheels.sh, bastionai/client/setup.py, bastionai/client/tests/SMSSpamCollection_LICENSE, bastionai/client/tests/requirements.txt, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/docs/assets/logo.png, bastionai/docs/generate_api_reference.sh, bastionai/docs/getting-started/quick-start.md, bastionai/docs/index.md, bastionai/docs/material_theme_customization/main.html, bastionai/docs/pdoc_template/config.mako, bastionai/docs/pdoc_template/css.mako, bastionai/docs/pdoc_template/head.mako, bastionai/docs/pdoc_template/logo.mako, bastionai/docs/requirements.in, bastionai/docs/requirements.txt, bastionai/docs/stylesheets/extra.css, bastionai/examples/distilbert.py, bastionai/examples/distilbert_example_notebook.ipynb, bastionai/examples/dp_sgd_linear_regression.py, bastionai/examples/effnet.py, bastionai/examples/resnet.py, bastionai/examples/resnet_example_notebook.ipynb, bastionai/mkdocs.yml, bastionai/server/.dockerignore, bastionai/server/Cargo.lock, bastionai/server/Cargo.toml, bastionai/server/Dockerfile, bastionai/server/Dockerfile.gpu.sev, bastionai/server/Makefile, bastionai/server/bastionai_app/Cargo.lock, bastionai/server/bastionai_app/Cargo.toml, bastionai/server/bastionai_app/build.rs, bastionai/server/bastionai_app/logo.txt, bastionai/server/bastionai_app/src/learning.rs, bastionai/server/bastionai_app/src/main.rs, bastionai/server/bastionai_app/src/serialization.rs, bastionai/server/bastionai_app/src/storage.rs, bastionai/server/bastionai_app/src/telemetry.rs, bastionai/server/bastionai_app/src/utils.rs, bastionai/server/bastionai_common/Cargo.toml, bastionai/server/bastionai_common/src/auth.rs, bastionai/server/bastionai_common/src/lib.rs, bastionai/server/bastionai_learning/Cargo.toml, bastionai/server/bastionai_learning/src/data/dataset.rs, bastionai/server/bastionai_learning/src/data/mod.rs, bastionai/server/bastionai_learning/src/data/privacy_guard.rs, bastionai/server/bastionai_learning/src/lib.rs, bastionai/server/bastionai_learning/src/nn/mod.rs, bastionai/server/bastionai_learning/src/nn/module.rs, bastionai/server/bastionai_learning/src/nn/parameters.rs, bastionai/server/bastionai_learning/src/optim/adam.rs, bastionai/server/bastionai_learning/src/optim/mod.rs, bastionai/server/bastionai_learning/src/optim/optimizer.rs, bastionai/server/bastionai_learning/src/optim/sgd.rs, bastionai/server/bastionai_learning/src/procedures.rs, bastionai/server/bastionai_learning/src/serialization.rs, bastionai/server/docker/build.dockerfile, bastionai/server/docker/common-dev.sh, bastionai/server/protos/remote_torch.proto, bastionai/server/tools/config.toml, bastionai/server/tools/create_tls_config.sh, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, client/setup.py
+client\setup.py
+.github\workflows\main.yml
+server\docker\build.dockerfile
+.gitignore
+client/bastionai/client.py, client/bastionai/utils.py, client/tests/client-test.py, examples/SampleTraining.ipynb, server/Makefile, tests/__init__.py, tests/server.py, tests/test_linear_regression.py
+.gitignore, client/bastionai/client.py, client/bastionai/utils.py, client/protos/remote_torch.proto, client/tests/client-test.py, examples/SampleTraining.ipynb, server/Makefile, server/bastionai_app/src/main.rs, server/bastionai_app/src/storage.rs, server/protos/remote_torch.proto, tests/__init__.py, tests/server.py, tests/test_linear_regression.py
+client\src\bastionlab\client.py, client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, client\src\bastionlab\tokenizers\__init__.py, client\src\bastionlab\tokenizers\client.py, client\src\bastionlab\tokenizers\remote_tokenizers.py, client\src\bastionlab\torch\optimizer_config.py, client\src\bastionlab\torch\psg\convert.py, protos\bastionlab_conversion.proto, server\Cargo.lock, server\bastionlab_common\src\common_conversions.rs, server\bastionlab_conversion\Cargo.toml, server\bastionlab_conversion\src\converter.rs, server\bastionlab_polars\Cargo.toml, server\bastionlab_polars\src\composite_plan.rs, server\bastionlab_polars\src\lib.rs, tests\test_conversion.py, tests\test_dtypes.py, tests\test_tokenizers.py, tests\test_training.py
+examples\SampleTraining.ipynb
+README.md, assets/architecture.png, assets/logo.png, client/bastionai/client.py, client/bastionai/pb/remote_torch_pb2.py, client/bastionai/pb/remote_torch_pb2_grpc.py, client/bastionai/utils.py, client/tests/client-test.py, private_learning/src/lib.rs, server/Cargo.lock, server/bastionai_app/Cargo.toml, server/bastionai_app/src/main.rs, server/bastionai_app/src/storage.rs, server/bastionai_app/src/utils.rs, server/protos/remote_torch.proto
+server/bastionai_app/src/main.rs
+client\README.md
+server\src\access_control.rs
+server\Cargo.lock, server\bastionai_app\Cargo.toml, server\bastionai_app\src\main.rs, server\bastionai_app\src\telemetry.rs, server\bastionai_app\src\utils.rs
+.gitignore, client\src\bastionlab\client.py, server\Cargo.lock, server\Cargo.toml, server\src\access_control.rs, server\src\main.rs
+client\src\bastionlab\client.py, server\src\authentication.rs, server\src\main.rs
+server\tools\config.toml
+docs\docs\how-to-guides\distilbert_example_notebook.ipynb
+server\bastionai_app\src\learning.rs, server\bastionai_app\src\main.rs
+.github/workflows/test_client.yaml, .gitignore, .readthedocs.yaml, client/Makefile, client/bastionai/client.py, client/bastionai/errors.py, client/bastionai/learner.py, client/bastionai/optimizer_config.py, client/bastionai/psg/convert.py, client/bastionai/psg/nn.py, client/bastionai/utils.py, client/bastionai/version.py, client/mypy.ini, client/requirements.in, client/requirements.txt, client/setup.py, client/tests/SMSSpamCollection_LICENSE, client/tests/attention_masks.pt, client/tests/labels.pt, client/tests/requirements.txt, client/tests/test_client.py, client/tests/test_utils.py, client/tests/token_id.pt, docs/assets/logo.png, docs/generate_api_reference.sh, docs/material_theme_customization/main.html, docs/pdoc_template/config.mako, docs/pdoc_template/css.mako, docs/pdoc_template/head.mako, docs/pdoc_template/logo.mako, docs/requirements.in, docs/requirements.txt, docs/stylesheets/extra.css, examples/distilbert.py, examples/distilbert_example_notebook.ipynb, examples/dp_sgd_linear_regression.py, mkdocs.yml, private_learning/Cargo.lock, private_learning/src/lib.rs, server/Cargo.lock, server/Cargo.toml, server/bastionai_app/Cargo.toml, server/bastionai_app/src/learning.rs, server/bastionai_app/src/main.rs, server/bastionai_app/src/serialization.rs, server/bastionai_app/src/storage.rs, server/bastionai_app/src/telemetry.rs, server/bastionai_app/src/utils.rs, server/bastionai_learning/Cargo.toml, server/bastionai_learning/src/data.rs, server/bastionai_learning/src/lib.rs, server/bastionai_learning/src/nn/mod.rs, server/bastionai_learning/src/nn/module.rs, server/bastionai_learning/src/nn/parameters.rs, server/bastionai_learning/src/optim/adam.rs, server/bastionai_learning/src/optim/mod.rs, server/bastionai_learning/src/optim/optimizer.rs, server/bastionai_learning/src/optim/sgd.rs, server/bastionai_learning/src/procedures.rs, server/bastionai_learning/src/serialization.rs, server/protos/remote_torch.proto
+docs\docs\how-to-guides\distilbert_example_notebook.ipynb
+client\src\bastionlab\polars\remote_polars.py, server\bastionlab_polars\src\lib.rs, tests\test_conversion.py
+server\src\access_control.rs
+client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/tokenizers/__init__.py, client/src/bastionlab/tokenizers/client.py, client/src/bastionlab/tokenizers/remote_tokenizers.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/normalization.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, mkdocs.yml, protos/bastionlab_conversion.proto, server/Cargo.lock, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/src/converter.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/src/lib.rs, tests/test_conversion.py, tests/test_tokenizers.py, tests/test_training.py
+examples\titanic-with-access-control.ipynb
+client\bastionai\utils.py, client\tests\test_client.py, client\tests\test_utils.py
+client\bastionai\client.py, client\bastionai\learner.py, client\bastionai\utils.py, client\tests\test_client.py, client\tests\test_utils.py, examples\dp_sgd_linear_regression.py
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\torch\client.py, client\src\bastionlab\torch\learner.py, client\src\bastionlab\torch\remote_torch.py, client\src\bastionlab\torch\utils.py, protos\bastionlab_torch.proto, server\bastionlab_conversion\src\converter.rs, server\bastionlab_learning\src\serialization.rs, server\bastionlab_torch\src\lib.rs, server\bastionlab_torch\src\utils.rs, tests\test_conversion.py, tests\test_training.py
+client\setup.py
+client\Makefile, client\bastionai\utils.py, examples\dp_sgd_linear_regression.py, server\bastionai_app\src\main.rs, server\bastionai_app\src\serialization.rs, server\protos\remote_torch.proto
+server\bastionai_app\src\learning.rs, server\bastionai_app\src\main.rs
+.github/workflows/test_client.yaml, .readthedocs.yaml, README.md, client/Makefile, client/bastionai/client.py, client/bastionai/errors.py, client/bastionai/learner.py, client/bastionai/optimizer_config.py, client/bastionai/psg/convert.py, client/bastionai/psg/nn.py, client/bastionai/utils.py, client/bastionai/version.py, client/mypy.ini, client/setup.py, client/tests/SMSSpamCollection_LICENSE, client/tests/attention_masks.pt, client/tests/labels.pt, client/tests/requirements.txt, client/tests/test_client.py, client/tests/test_utils.py, client/tests/token_id.pt, docs/assets/logo.png, docs/generate_api_reference.sh, docs/material_theme_customization/main.html, docs/pdoc_template/config.mako, docs/pdoc_template/css.mako, docs/pdoc_template/head.mako, docs/pdoc_template/logo.mako, docs/requirements.in, docs/requirements.txt, docs/stylesheets/extra.css, examples/distilbert.py, examples/distilbert_example_notebook.ipynb, examples/dp_sgd_linear_regression.py, mkdocs.yml, private_learning/Cargo.lock, private_learning/src/lib.rs, server/.dockerignore, server/Cargo.lock, server/Cargo.toml, server/Makefile, server/bastionai_app/Cargo.toml, server/bastionai_app/src/learning.rs, server/bastionai_app/src/main.rs, server/bastionai_app/src/serialization.rs, server/bastionai_app/src/storage.rs, server/bastionai_app/src/telemetry.rs, server/bastionai_app/src/utils.rs, server/bastionai_learning/Cargo.toml, server/bastionai_learning/src/data.rs, server/bastionai_learning/src/lib.rs, server/bastionai_learning/src/nn/mod.rs, server/bastionai_learning/src/nn/module.rs, server/bastionai_learning/src/nn/parameters.rs, server/bastionai_learning/src/optim/adam.rs, server/bastionai_learning/src/optim/mod.rs, server/bastionai_learning/src/optim/optimizer.rs, server/bastionai_learning/src/optim/sgd.rs, server/bastionai_learning/src/procedures.rs, server/bastionai_learning/src/serialization.rs, server/docker/build.dockerfile, server/docker/common-dev.sh, server/private_learning/Cargo.lock, server/private_learning/Cargo.toml, server/private_learning/src/lib.rs, server/protos/remote_torch.proto, tests/test_linear_regression.py
+client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\utils.py, protos\bastionlab_polars.proto, server\bastionlab_polars\src\lib.rs, server\bastionlab_polars\src\serialization.rs
+.readthedocs.yaml, client\protos\remote_torch.proto, client\requirements.in, client\requirements.txt, docs\generate_api_references.sh, docs\getting-started\quick-start.md, docs\index.md, docs\requirements.in, docs\requirements.txt, docs\resources\bastionai\client.html, docs\resources\bastionai\index.html, docs\resources\bastionai\pb\index.html, docs\resources\bastionai\pb\remote_torch_pb2.html, docs\resources\bastionai\pb\remote_torch_pb2_grpc.html, docs\resources\bastionai\psg\index.html, docs\resources\bastionai\psg\nn.html, docs\resources\bastionai\utils.html, mkdocs.yml, server\protos\remote_torch.proto
+client\src\bastionlab\client.py, client\src\bastionlab\keys.py
+client\src\bastionlab\client.py, client\src\bastionlab\remote_polars.py, protos\bastionlab.proto, server\Cargo.toml, server\src\access_control.rs, server\src\main.rs
+client\src\bastionlab\tokenizers\client.py, client\src\bastionlab\tokenizers\remote_tokenizers.py, docs\docs\tutorials\data_conversion.ipynb, protos\bastionlab_conversion.proto, server\bastionlab_common\src\common_conversions.rs, server\bastionlab_conversion\src\converter.rs, server\bastionlab_polars\src\lib.rs, server\bastionlab_torch\src\lib.rs, tests\test_tokenizers.py
+client\bastionai\utils.py, client\tests\client-test.py, examples\SampleTraining.ipynb
+client\bastionai\client.py, client\tests\client-test.py, server\Makefile, tests\__init__.py, tests\server.py, tests\test_linear_regression.py
+README.md, examples/dp_sgd_linear_regression.py, server/.dockerignore, server/Cargo.lock, server/Makefile, server/bastionai_app/Cargo.toml, server/bastionai_app/src/learning.rs, server/bastionai_app/src/main.rs, server/docker/build.dockerfile, server/docker/common-dev.sh, server/private_learning/Cargo.lock, server/private_learning/Cargo.toml, server/private_learning/src/lib.rs, tests/test_linear_regression.py
+client\bastionai\client.py, client\bastionai\utils.py, client\protos\remote_torch.proto, client\tests\client-test.py, server\bastionai_app\src\main.rs, server\bastionai_app\src\storage.rs, server\protos\remote_torch.proto
+client\src\bastionlab\__init__.py, client\src\bastionlab\client.py, client\src\bastionlab\remote_polars.py, server\Cargo.lock, server\Cargo.toml, server\keys\owners\data_owner.pem, server\keys\users\data_scientist.pem, server\src\access_control.rs, server\src\main.rs, server\src\storage.rs
+.github/workflows/test_client.yml, .github/workflows/test_notebook.yml, client/setup.py, client/src/bastionlab/client.py, client/src/bastionlab/converter.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/torch/utils.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/normalization.ipynb, docs/docs/tutorials/visualization.ipynb, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_conversion.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/build.rs, server/bastionlab_conversion/src/converter.rs, server/bastionlab_conversion/src/lib.rs, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/utils.rs, server/src/main.rs, tests/test_conversion.py, tests/test_linfa_linear_regression.py, tests/test_training.py
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+client\src\bastionlab\utils.py
+client\bastionai\utils.py, client\tests\client-test.py
+README.md
+tests\test_linfa_linear_regression.py
+client\requirements.in, client\requirements.txt
+.github/workflows/docker.yml, .github/workflows/main.yml, .github/workflows/publish.yml, .gitignore, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/license.py, client/src/bastionlab/remote_polars.py, client/src/bastionlab/utils.py, examples/titanic.ipynb, protos/bastionlab.proto, server/Cargo.lock, server/Cargo.toml, server/Dockerfile, server/keys/owners/data_owner.pem, server/keys/users/data_scientist.pem, server/src/access_control.rs, server/src/composite_plan.rs, server/src/main.rs, server/src/serialization.rs, server/src/storage.rs
+client\requirements.in, client\requirements.txt
+examples\SampleTraining.ipynb
+client\bastionai\client.py, client\bastionai\utils.py, client\protos\remote_torch.proto, client\setup.py
+client\bastionai\client.py, client\bastionai\utils.py, client\protos\remote_torch.proto, client\setup.py
+client\src\bastionlab\utils.py
+server\src\access_control.rs
+server\src\main.rs, server\src\serialization.rs
+.readthedocs.yaml, README.md, client/bastionai/client.py, client/bastionai/pb/remote_torch_pb2.py, client/bastionai/pb/remote_torch_pb2_grpc.py, client/bastionai/utils.py, client/protos/remote_torch.proto, client/requirements.in, client/requirements.txt, client/setup.py, client/tests/client-test.py, docs/generate_api_reference.sh, docs/getting-started/quick-start.md, docs/index.md, docs/requirements.in, docs/requirements.txt, docs/resources/bastionai/client.html, docs/resources/bastionai/index.html, docs/resources/bastionai/pb/index.html, docs/resources/bastionai/pb/remote_torch_pb2.html, docs/resources/bastionai/pb/remote_torch_pb2_grpc.html, docs/resources/bastionai/psg/index.html, docs/resources/bastionai/psg/nn.html, docs/resources/bastionai/utils.html, examples/SampleTraining.ipynb, mkdocs.yml, private_learning/src/lib.rs, server/Cargo.lock, server/bastionai_app/Cargo.toml, server/bastionai_app/src/main.rs, server/bastionai_app/src/storage.rs, server/bastionai_app/src/utils.rs, server/protos/remote_torch.proto
+README.md, client\README.md, client\bastionai\client.py
+docs\generate_api_reference.sh, mkdocs.yml
+docs\assets\a100_exec_times_40GB.png, docs\assets\amd_epyc_exec_times.png, docs\assets\v100_exec_times_16GB.png, docs\docs\advanced\benchmarks\Torch\bench-amd-epyc-7763.md, docs\docs\advanced\benchmarks\Torch\bench-nvidia-a100-v100.md, docs\docs\advanced\contributing\contributing.md
+docs\docs\how-to-guides\distilbert_example_notebook.ipynb
+docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\fraud_detection.ipynb
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, docs\docs\tutorials\visualization.ipynb
+server\bastionlab_polars\src\composite_plan.rs
+client\src\bastionlab\polars\frame.py
+docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, docs\docs\tutorials\visualization.ipynb
+client/setup.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, docs/assets/light.PNG, docs/assets/mithril_2.PNG, docs/assets/ocean.PNG, docs/assets/standard.PNG, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/normalization.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, mkdocs.yml, server/bastionlab_polars/src/composite_plan.rs
+.github/workflows/test_client.yml, client/src/bastionlab/errors.py, client/src/bastionlab/polars/remote_polars.py, docs/docs/test.txt, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/material_theme_customization/main.html
+client\src\bastionlab\polars\frame.py, docs\docs\advanced\contributing\contributing.md, docs\docs\how-to-guides\fraud_detection.ipynb, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\SQL_queries.ipynb, docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\defining_policy_privacy.ipynb
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py
+client\src\bastionlab\polars\remote_polars.py
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\how-to-guides\fraud_detection.ipynb, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\SQL_queries.ipynb, docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\data_conversion.ipynb, docs\docs\tutorials\defining_policy_privacy.ipynb, docs\docs\tutorials\saving_dataframes.ipynb, docs\docs\tutorials\visualization.ipynb
+client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/test.txt, docs/docs/tutorials/visualization.ipynb, docs/material_theme_customization/main.html, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/Cargo.toml, tests/test_dtypes.py
+client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/normalization.ipynb, docs/material_theme_customization/main.html, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/Cargo.toml, tests/test_dtypes.py
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\normalization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+client/src/bastionlab/polars/frame.py, docs/docs/tutorials/visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\quick-tour\quick-tour.ipynb, server\bastionlab_polars\src\lib.rs
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, docs\docs\tutorials\visualization.ipynb
+docs\docs\assets
+client\src\bastionlab\polars\client.py, client\src\bastionlab\polars\remote_polars.py, protos\bastionlab_polars.proto, server\bastionlab_polars\src\access_control.rs, server\bastionlab_polars\src\composite_plan.rs, server\bastionlab_polars\src\lib.rs
+.github/workflows/release_bin.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, .gitignore, .readthedocs.yml, README.md, client/Makefile, client/setup.py, client/src/bastionlab/client.py, client/src/bastionlab/converter.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/torch/utils.py, client/src/bastionlab/version.py, docs/assets/light.png, docs/assets/mithril_2.png, docs/assets/ocean.png, docs/assets/standard.png, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/normalization.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/material_theme_customization/main.html, docs/remove_cells_tags.sh, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_conversion.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/build.rs, server/bastionlab_conversion/src/converter.rs, server/bastionlab_conversion/src/lib.rs, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/utils.rs, server/src/main.rs, tests/test_conversion.py, tests/test_dtypes.py, tests/test_training.py
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, server\bastionlab_polars\Cargo.toml, server\bastionlab_polars\src\composite_plan.rs
+.github\workflows\test_notebook.yml, docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\normalization.ipynb
+.github/workflows/release_bin.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, .gitignore, .readthedocs.yml, README.md, client/Makefile, client/setup.py, client/src/bastionlab/client.py, client/src/bastionlab/converter.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/torch/utils.py, client/src/bastionlab/version.py, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/normalization.ipynb, docs/material_theme_customization/main.html, docs/remove_cells_tags.sh, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_conversion.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/build.rs, server/bastionlab_conversion/src/converter.rs, server/bastionlab_conversion/src/lib.rs, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/utils.rs, server/src/main.rs, tests/test_conversion.py, tests/test_dtypes.py, tests/test_training.py
+client\src\bastionlab\polars\remote_polars.py, docs\docs\how-to-guides\diabetes_exploration.ipynb
+docs\docs\how-to-guides\diabetes_exploration.ipynb
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, server\bastionlab_polars\src\composite_plan.rs
+docs\docs\how-to-guides\fraud_detection.ipynb
+.github/workflows/test_notebook.yml, .readthedocs.yml, docs/docs/how-to-guides/fraud_detection.ipynb, docs/remove_cells_tags.sh
+docs\docs\quick-tour\quick-tour.ipynb
+mkdocs.yml
+client\src\bastionlab\polars\remote_polars.py
+.github/workflows/test_notebook.yml, README.md, client/src/bastionlab/polars/remote_polars.py, docs/docs/how-to-guides/fraud_detection.ipynb, docs/material_theme_customization/main.html, mkdocs.yml
+client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, docs/docs/quick-tour/quick-tour.ipynb, mkdocs.yml, protos/bastionlab_polars.proto, server/Cargo.lock, server/bastionlab_common/src/session.rs, server/bastionlab_conversion/src/converter.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/src/lib.rs, server/src/main.rs
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\quick-tour\quick-tour.ipynb, protos\bastionlab_polars.proto, server\bastionlab_polars\Cargo.toml, server\bastionlab_polars\src\access_control.rs, server\bastionlab_polars\src\lib.rs
+docs\docs\how-to-guides\fraud_detection.ipynb
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+client\src\bastionlab\polars\client.py
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, docs\assets\light.PNG, docs\assets\mithril_2.PNG, docs\assets\ocean.PNG, docs\assets\standard.PNG, docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, docs\docs\tutorials\normalization.ipynb, server\bastionlab_polars\src\composite_plan.rs
+docs\docs\how-to-guides\fraud_detection.ipynb
+client\src\bastionlab\polars\remote_polars.py
+client/src/bastionlab/polars/remote_polars.py, docs/docs/tutorials/visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py
+docs\docs\tutorials\fraud_detection.ipynb
+docs\docs\tutorials\fraud_detection.ipynb
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+.github/scripts/remove_cells.py, .github/scripts/test_notebooks.sh, .github/workflows/test_notebook.yml, .gitignore, README.md, client/src/bastionlab/__init__.py, client/src/bastionlab/_converter.py, client/src/bastionlab/_utils.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/_utils.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/frame.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/tokenizers/__init__.py, client/src/bastionlab/tokenizers/client.py, client/src/bastionlab/tokenizers/remote_tokenizers.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/_utils.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/data.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer.py, client/src/bastionlab/torch/psg/__init__.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/psg/nn.py, client/src/bastionlab/torch/utils.py, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/visualization.ipynb, docs/generate_api_reference.sh, tests/test_training.py
+.github/scripts/remove_cells.py, .github/scripts/test_notebooks.sh, .github/workflows/test_notebook.yml, .gitignore, README.md, client/src/bastionlab/__init__.py, client/src/bastionlab/_converter.py, client/src/bastionlab/_utils.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/_utils.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/frame.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/tokenizers/__init__.py, client/src/bastionlab/tokenizers/client.py, client/src/bastionlab/tokenizers/remote_tokenizers.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/_utils.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/data.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer.py, client/src/bastionlab/torch/psg/__init__.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/psg/nn.py, client/src/bastionlab/torch/utils.py, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/visualization.ipynb, docs/generate_api_reference.sh, tests/test_training.py
+.github/scripts/remove_cells.py, .github/scripts/test_notebooks.sh, .github/workflows/test_notebook.yml, .gitignore, README.md, client/src/bastionlab/__init__.py, client/src/bastionlab/_converter.py, client/src/bastionlab/_utils.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/_utils.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/frame.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/tokenizers/__init__.py, client/src/bastionlab/tokenizers/client.py, client/src/bastionlab/tokenizers/remote_tokenizers.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/_utils.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/data.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer.py, client/src/bastionlab/torch/psg/__init__.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/psg/nn.py, client/src/bastionlab/torch/utils.py, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/visualization.ipynb, docs/generate_api_reference.sh, tests/test_training.py
+client\src\bastionlab\polars\frame.py
+client/src/bastionlab/polars/frame.py, docs/docs/tutorials/visualization.ipynb
+client/src/bastionlab/polars/remote_polars.py, docs/docs/tutorials/visualization.ipynb
+mkdocs.yml
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, docs\docs\tutorials\visualization.ipynb
+.env.vars, .github/workflows/docker.yml, .github/workflows/sync_versions.yml, .gitignore, Dockerfile, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/tokenizers/__init__.py, client/src/bastionlab/tokenizers/client.py, client/src/bastionlab/tokenizers/remote_tokenizers.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/version.py, docs/assets/light.png, docs/assets/mithril_2.png, docs/assets/ocean.png, docs/assets/standard.png, docs/docs/assets, docs/docs/gen_ref_pages.py, docs/docs/getting-started/installation.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/how-to-guides/fraud_detection.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference/bastionlab_client.md, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/fix_links.sh, docs/generate_api_reference.sh, docs/index.md, docs/javascripts/navbar.js, docs/material_theme_customization/main.html, docs/stylesheets/extra.css, mkdocs.yml, protos/bastionlab_conversion.proto, server/Cargo.lock, server/Dockerfile.gpu.sev, server/bastionlab_common/src/array_store.rs, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/session.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/src/converter.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/src/lib.rs, server/build.sh, server/src/main.rs, tests/test_conversion.py, tests/test_tokenizers.py, tests/test_training.py
+docs\docs\how-to-guides\fraud_detection.ipynb
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py
+server\bastionlab_polars\Cargo.toml
+client\src\bastionlab\client.py, client\src\bastionlab\polars\client.py, client\src\bastionlab\torch\optimizer_config.py, client\src\bastionlab\torch\psg\convert.py, tests\test_conversion.py, tests\test_dtypes.py, tests\test_training.py
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+client/src/bastionlab/client.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/convert.py, docs/docs/tutorials/normalization.ipynb, mkdocs.yml, server/bastionlab_polars/src/composite_plan.rs, tests/test_conversion.py, tests/test_dtypes.py, tests/test_training.py
+client\setup.py, client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, docs\docs\tutorials\visualization.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\how-to-guides\fraud_detection.ipynb
+docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\utils.py
+.github/workflows/test_client.yml, client/setup.py, client/src/bastionlab/client.py, client/src/bastionlab/converter.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/remote_torch.py, client/src/bastionlab/torch/utils.py, docs/docs/tutorials/data_conversion.ipynb, docs/docs/tutorials/visualization.ipynb, protos/bastionlab.proto, protos/bastionlab_conversion.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/common_conversions.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_conversion/Cargo.toml, server/bastionlab_conversion/build.rs, server/bastionlab_conversion/src/converter.rs, server/bastionlab_conversion/src/lib.rs, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/utils.rs, server/src/main.rs, tests/test_conversion.py, tests/test_dtypes.py, tests/test_training.py
+docs\docs\tutorials\visualization.ipynb
+.github\workflows\test_notebook.yml
+.github/workflows/test_client.yml, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/normalization.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/material_theme_customization/main.html, server/bastionlab_polars/src/composite_plan.rs
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb
+.github\workflows\formatting.yml, .pre-commit-config.yaml, install_pre_commit_hook.sh
+client\setup.py, client\src\bastionlab\client.py, client\src\bastionlab\remote_polars.py, server\src\access.rs, server\src\main.rs, server\src\serialization.rs, server\src\visitable.rs
+.github/workflows/formatting.yml, .pre-commit-config.yaml, client/setup.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/policy.py, client/src/bastionlab/remote_polars.py, client/src/bastionlab/utils.py, install_pre_commit_hook.sh, protos/bastionlab.proto, server/src/access.rs, server/src/access_control.rs, server/src/composite_plan.rs, server/src/main.rs, server/src/serialization.rs, server/src/utils.rs, server/src/visitable.rs
+client\src\bastionlab\client.py, client\src\bastionlab\errors.py, server\src\access_control.rs, server\src\composite_plan.rs, server\src\main.rs, server\src\serialization.rs, server\src\utils.rs
+.github\workflows\formatting.yml
+.github\workflows\formatting.yml
+client\setup.py
+.pre-commit-config.yaml
+test.txt
+install_pre_commit_hook.sh
+docs\docs\tutorials\visualization.ipynb
+client\setup.py, client\src\bastionlab\remote_polars.py
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\combining_datasets.ipynb
+client\src\bastionlab\polars\remote_polars.py, server\bastionlab_polars\Cargo.toml
+docs/docs/tutorials/combining_datasets.ipynb, mkdocs.yml
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+client/src/bastionlab/polars/remote_polars.py, docs/docs/tutorials/combining_datasets.ipynb
+docs\docs\security\threat_model.md, docs\docs\tutorials\data_cleaning.ipynb, mkdocs.yml
+docs\docs\tutorials\data_cleaning.ipynb
+client\src\bastionlab\polars\remote_polars.py
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\combining_datasets.ipynb
+.pre-commit-config.yaml
+docs\docs\use-cases\covid_use_case.ipynb
+docs\docs\tutorials\normalization.ipynb
+.github\workflows\test_notebook.yml
+docs\docs\quick-tour\quick-tour.ipynb
+.github/scripts/remove_cells.py, .github/workflows/docker.yml, .github/workflows/formatting.yml, .github/workflows/main.yml, .github/workflows/publish.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, .gitignore, .pre-commit-config.yaml, .readthedocs.yml, Dockerfile, LICENSE, README.md, bastionai/examples/distilbert_example_notebook.ipynb, bastionai/examples/resnet_example_notebook.ipynb, client/Makefile, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/pb/__init__.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/policy.py, client/src/bastionlab/remote_polars.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/__init__.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/psg/nn.py, client/src/bastionlab/torch/utils.py, client/src/bastionlab/utils.py, client/src/bastionlab/version.py, docs/assets/BastionLab_Docu_Threat_Model_Scheme.png, docs/assets/BastionLab_Workflow.png, docs/assets/a100_exec_times_40GB.png, docs/assets/amd_epyc_exec_times.png, docs/assets/authentication-flow.png, docs/assets/bastionlab_torch.png, docs/assets/parties_involved.png, docs/assets/v100_exec_times_16GB.png, docs/docs/advanced/benchmarks/Torch/bench-amd-epyc-7763.md, docs/docs/advanced/benchmarks/Torch/bench-nvidia-a100-v100.md, docs/docs/advanced/benchmarks/polars_benchmarks.md, docs/docs/advanced/contributing/code_of_conduct.md, docs/docs/advanced/contributing/contributing.md, docs/docs/concept-guides/threat_model.md, docs/docs/concepts-guides/confidential_computing.md, docs/docs/concepts-guides/remote_data_science.md, docs/docs/getting-started/installation.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/polars.md, docs/docs/reference-guides/deployment/on_premise.md, docs/docs/security/authenticated_sessions.md, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/generate_api_reference.sh, docs/index.md, docs/pdoc_template/config.mako, docs/pdoc_template/css.mako, docs/pdoc_template/head.mako, docs/pdoc_template/logo.mako, docs/stylesheets/extra.css, examples/titanic.ipynb, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/Dockerfile, server/Makefile, server/bastionlab_common/Cargo.toml, server/bastionlab_common/build.rs, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/config.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/prelude.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/lib.rs, server/bastionlab_learning/src/nn/mod.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/optim/adam.rs, server/bastionlab_learning/src/optim/mod.rs, server/bastionlab_learning/src/optim/optimizer.rs, server/bastionlab_learning/src/optim/sgd.rs, server/bastionlab_learning/src/procedures.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/build.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_polars/src/visitable.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/storage.rs, server/bastionlab_torch/src/utils.rs, server/build.rs, server/python-wheel/README.md, server/python-wheel/create_wheel.sh, server/python-wheel/pyproject.toml, server/python-wheel/setup.py, server/python-wheel/src/bastionlab_server/__init__.py, server/python-wheel/src/bastionlab_server/server.py, server/python-wheel/src/bastionlab_server/version.py, server/src/access_control.rs, server/src/composite_plan.rs, server/src/main.rs, server/src/visitable.rs, server/tools/config.toml, tests/__init__.py, tests/server.py, tests/test-queries.py
+.github\workflows\test_notebook.yml, docs\docs\quick-tour\quick-tour.ipynb
+.github\workflows\test_notebook.yml
+.github\workflows\formatting.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+docs\docs\use-cases\covid_use_case.ipynb
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+.github\workflows\formatting.yml, .github\workflows\test_client.yml, .github\workflows\test_notebook.yml
+.github\workflows\formatting.yml, .github\workflows\test_client.yml, docs\docs\quick-tour\quick-tour.ipynb
+.github\workflows\test_notebook.yml
+docs\docs\quick-tour\quick-tour.ipynb
+.github\workflows\test_notebook.yml
+bastionai\examples\distilbert_example_notebook.ipynb, bastionai\examples\resnet_example_notebook.ipynb
+client\src\bastionlab\polars\remote_polars.py
+docs\docs\tutorials\SQL_queries.ipynb, mkdocs.yml
+.github\workflows\test_notebook.yml, docs\docs\quick-tour\quick-tour.ipynb
+.github\workflows\test_notebook.yml
+.pre-commit-config.yaml
+docs\docs\tutorials\combining_datasets.ipynb
+docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+docs\docs\use-cases\covid_use_case.ipynb, mkdocs.yml
+client/src/bastionlab/polars/remote_polars.py, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/covid_demo.ipynb, docs/docs/tutorials/visualization.ipynb, mkdocs.yml
+docs\docs\tutorials\covid_demo.ipynb
+CODE_OF_CONDUCT.md, LICENSE, README.md, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/version.py, docs/docs/concept-guides/confidential_computing.md, docs/docs/concept-guides/remote_data_science.md, docs/docs/concept-guides/threat_model.md, docs/docs/homepage/BastionLab, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/benchmarks.md, docs/docs/reference-guides/benchmarks/polars.md, docs/docs/reference-guides/deployment/on_premise.md, docs/docs/tutorials/covid_demo.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/index.md, mkdocs.yml, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/Makefile, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/session.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/src/lib.rs, server/python-wheel/README.md, server/python-wheel/pyproject.toml, server/python-wheel/setup.py, server/python-wheel/src/bastionlab_server/__init__.py, server/python-wheel/src/bastionlab_server/server.py, server/python-wheel/src/bastionlab_server/version.py, server/src/main.rs, server/tools/config.toml
+README.md, client/src/bastionlab/polars/remote_polars.py, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/visualization.ipynb, server/Cargo.lock, server/python-wheel/README.md, server/python-wheel/pyproject.toml, server/python-wheel/setup.py, server/python-wheel/src/bastionlab_server/__init__.py, server/python-wheel/src/bastionlab_server/server.py, server/python-wheel/src/bastionlab_server/version.py
+docs\docs\quick-tour\quick-tour.ipynb
+README.md, client/src/bastionlab/polars/remote_polars.py, docs/docs/concept-guides/threat_model.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/benchmarks.md, docs/docs/reference-guides/deployment/on_premise.md, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/visualization.ipynb, docs/index.md, mkdocs.yml, server/Makefile, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/session.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/src/lib.rs, server/src/main.rs, server/tools/config.toml
+docs\docs\quick-tour\quick-tour.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py
+README.md, client/src/bastionlab/polars/remote_polars.py, docs/docs/concept-guides/confidential_computing.md, docs/docs/concept-guides/remote_data_science.md, docs/docs/concept-guides/threat_model.md, docs/docs/homepage/BastionLab, docs/docs/reference-guides/benchmarks/polars.md, docs/docs/reference-guides/deployment/on_premise.md, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/index.md, mkdocs.yml
+docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, docs/pdoc_template/logo.mako
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py
+docs\docs\tutorials\vstack_demo.ipynb, mkdocs.yml
+CODE_OF_CONDUCT.md, LICENSE, client/src/bastionlab/polars/remote_polars.py, docs/docs/tutorials/visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py
+client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/remote_polars.py
+client\src\bastionlab\polars\remote_polars.py
+client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/version.py, docs/docs/tutorials/visualization.ipynb, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_learning/Cargo.toml, server/bastionlab_polars/Cargo.toml, server/bastionlab_torch/Cargo.toml
+docs\docs\tutorials\combining_datasets.ipynb, mkdocs.yml
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+docs\docs\use-cases\covid_use_case.ipynb
+client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/index.md, mkdocs.yml, protos/bastionlab_polars.proto, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/src/main.rs
+client\src\bastionlab\polars\client.py, docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\use-cases\covid_use_case.ipynb
+docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\combining_datasets.ipynb
+README.md, client/src/bastionlab/polars/remote_polars.py, docs/assets/BastionLab_Scheme.jpg, docs/assets/authentication-flow.png, docs/docs/concept-guides/authenticated_sessions.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/installation.md, docs/docs/tutorials/visualization.ipynb, docs/docs/use-cases/covid_use_case.ipynb, docs/index.md, mkdocs.yml
+docs\docs\use-cases\covid_use_case.ipynb
+.github/workflows/docker.yml, .github/workflows/main.yml, .github/workflows/publish.yml, .pre-commit-config.yaml, .readthedocs.yml, Dockerfile, README.md, client/Makefile, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/keys.py, client/src/bastionlab/pb/__init__.py, client/src/bastionlab/remote_polars.py, client/src/bastionlab/utils.py, client/src/bastionlab/version.py, docs/assets/AMD_SEV_Architecture.png, docs/assets/Architecture.png, docs/assets/BastionLab_Docu_Threat_Model_Scheme.png, docs/assets/barplot.png, docs/assets/benchmark_amd_epyc_7763.png, docs/assets/benchmark_amd_epyc_7763_2.png, docs/assets/current_solution.jpeg, docs/assets/current_solution.png, docs/assets/curveplot.png, docs/assets/logo.png, docs/assets/proposed_solution.jpeg, docs/assets/proposed_solution.png, docs/assets/scatterplot.png, docs/docs/concept-guides/confidential_computing.md, docs/docs/concept-guides/remote_data_science.md, docs/docs/concept-guides/threat_model.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/polars.md, docs/docs/reference-guides/deployment/on_premise.md, docs/docs/tutorials/visualization.ipynb, docs/index.md, docs/material_theme_customization/main.html, docs/requirements.in, docs/requirements.txt, docs/stylesheets/extra.css, mkdocs.yml, server/Cargo.lock, server/Cargo.toml, server/Dockerfile, server/src/access_control.rs, server/src/authentication.rs, server/src/composite_plan.rs, server/src/main.rs, server/src/serialization.rs, server/src/utils.rs, server/tools/config.toml
+client\setup.py
+.pre-commit-config.yaml, README.md, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/keys.py, client/src/bastionlab/version.py, docs/assets/BastionLab_Docu_Threat_Model_Scheme.png, docs/assets/parties_involved.png, docs/docs/concept-guides/remote_data_science.md, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/reference-guides/benchmarks/polars.md, docs/docs/security/threat_model.md, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/visualization.ipynb, docs/index.md, mkdocs.yml, server/Cargo.lock, server/Cargo.toml, server/src/access_control.rs, server/src/authentication.rs, server/src/composite_plan.rs, server/src/main.rs, server/src/serialization.rs, server/src/utils.rs, server/tools/config.toml
+mkdocs.yml
+docs\docs\concept-guides\threat_model.md
+client\src\bastionlab\remote_polars.py, server\src\composite_plan.rs
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\use-cases\covid_use_case.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb, docs\docs\use-cases\covid_use_case.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb, docs\docs\use-cases\covid_use_case.ipynb
+docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+client/Makefile, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/__init__.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/psg/nn.py, client/src/bastionlab/torch/utils.py, examples/titanic.ipynb, protos/bastionlab.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/build.rs, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/config.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/prelude.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/lib.rs, server/bastionlab_learning/src/nn/mod.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/optim/adam.rs, server/bastionlab_learning/src/optim/mod.rs, server/bastionlab_learning/src/optim/optimizer.rs, server/bastionlab_learning/src/optim/sgd.rs, server/bastionlab_learning/src/procedures.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/build.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_polars/src/visitable.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/storage.rs, server/bastionlab_torch/src/utils.rs, server/build.rs, server/src/main.rs
+client/Makefile, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/__init__.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/psg/nn.py, client/src/bastionlab/torch/utils.py, docs/docs/tutorials/data_cleaning.ipynb, examples/titanic.ipynb, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/build.rs, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/config.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/prelude.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/lib.rs, server/bastionlab_learning/src/nn/mod.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/optim/adam.rs, server/bastionlab_learning/src/optim/mod.rs, server/bastionlab_learning/src/optim/optimizer.rs, server/bastionlab_learning/src/optim/sgd.rs, server/bastionlab_learning/src/procedures.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/build.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_polars/src/visitable.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/storage.rs, server/bastionlab_torch/src/utils.rs, server/build.rs, server/src/main.rs
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\tutorials\data_cleaning.ipynb
+.pre-commit-config.yaml, README.md, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/keys.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/__init__.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/psg/nn.py, client/src/bastionlab/torch/utils.py, examples/titanic.ipynb, protos/bastionlab.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/build.rs, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/config.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/prelude.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/lib.rs, server/bastionlab_learning/src/nn/mod.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/optim/adam.rs, server/bastionlab_learning/src/optim/mod.rs, server/bastionlab_learning/src/optim/optimizer.rs, server/bastionlab_learning/src/optim/sgd.rs, server/bastionlab_learning/src/procedures.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/build.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_polars/src/visitable.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/storage.rs, server/bastionlab_torch/src/utils.rs, server/build.rs, server/src/main.rs
+docs\docs\tutorials\covid_demo.ipynb, mkdocs.yml
+client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/utils.py, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/data_cleaning.ipynb, mkdocs.yml, protos/bastionlab_polars.proto, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/src/main.rs
+docs\docs\tutorials\data_cleaning.ipynb
+docs\docs\use-cases\covid_use_case.ipynb
+.github\workflows\test_notebook.yml
+.gitignore, Dockerfile, README.md, client/src/bastionlab/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/version.py, docs/assets/a100_exec_times_40GB.png, docs/assets/amd_epyc_exec_times.png, docs/assets/bastionlab_torch.png, docs/assets/v100_exec_times_16GB.png, docs/docs/advanced/benchmarks/Torch/bench-amd-epyc-7763.md, docs/docs/advanced/benchmarks/Torch/bench-nvidia-a100-v100.md, docs/docs/advanced/contributing/code_of_conduct.md, docs/docs/advanced/contributing/contributing.md, docs/docs/concepts-guides/remote_data_science.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/stylesheets/extra.css, mkdocs.yml, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_learning/Cargo.toml, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/visitable.rs, server/bastionlab_torch/Cargo.toml, server/python-wheel/src/bastionlab_server/server.py, server/python-wheel/src/bastionlab_server/version.py
+.github\workflows\test_notebook.yml
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\defining_policy_privacy.ipynb, docs\docs\tutorials\saving_dataframes.ipynb, tests\test_queries.py
+docs\docs\tutorials\saving_dataframes.ipynb
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\defining_policy_privacy.ipynb, docs\docs\tutorials\saving_dataframes.ipynb, docs\docs\tutorials\visualization.ipynb
+.github/scripts/remove_cells.py, .github/workflows/formatting.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/examples/distilbert_example_notebook.ipynb, bastionai/examples/resnet_example_notebook.ipynb, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, examples/titanic.ipynb, tests/__init__.py, tests/server.py, tests/test_queries.py
+.github/scripts/remove_cells.py, .github/workflows/formatting.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/examples/distilbert_example_notebook.ipynb, bastionai/examples/resnet_example_notebook.ipynb, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, examples/titanic.ipynb, mkdocs.yml, tests/__init__.py, tests/server.py, tests/test_queries.py
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\quick-tour\quick-tour.ipynb, docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\defining_policy_privacy.ipynb, docs\docs\tutorials\saving_dataframes.ipynb, docs\docs\tutorials\visualization.ipynb
+.github\workflows\test_client.yml
+.github\workflows\test_client.yml, .github\workflows\test_notebook.yml
+.github/scripts/remove_cells.py, .github/workflows/docker.yml, .github/workflows/formatting.yml, .github/workflows/main.yml, .github/workflows/publish.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, .gitignore, .pre-commit-config.yaml, .readthedocs.yml, Dockerfile, LICENSE, README.md, bastionai/.github/workflows/docker.yml, bastionai/.github/workflows/main.yml, bastionai/.github/workflows/publish.yml, bastionai/.github/workflows/test_client.yaml, bastionai/.gitignore, bastionai/.readthedocs.yaml, bastionai/LICENSE, bastionai/README.md, bastionai/assets/logo.png, bastionai/assets/workflow_bastionai.png, bastionai/client/Makefile, bastionai/client/README.md, bastionai/client/bastionai/__init__.py, bastionai/client/bastionai/client.py, bastionai/client/bastionai/errors.py, bastionai/client/bastionai/learner.py, bastionai/client/bastionai/optimizer_config.py, bastionai/client/bastionai/psg/__init__.py, bastionai/client/bastionai/psg/convert.py, bastionai/client/bastionai/psg/nn.py, bastionai/client/bastionai/utils.py, bastionai/client/bastionai/version.py, bastionai/client/mypy.ini, bastionai/client/protos/remote_torch.proto, bastionai/client/psg_benchmark/benchmark_psg_methods.py, bastionai/client/psg_benchmark/opacus_utils.py, bastionai/client/psg_benchmark/private_module.py, bastionai/client/pyproject.toml, bastionai/client/scripts/buildLinuxWheels.sh, bastionai/client/setup.py, bastionai/client/tests/SMSSpamCollection_LICENSE, bastionai/client/tests/requirements.txt, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/docs/assets/logo.png, bastionai/docs/generate_api_reference.sh, bastionai/docs/getting-started/quick-start.md, bastionai/docs/index.md, bastionai/docs/material_theme_customization/main.html, bastionai/docs/pdoc_template/config.mako, bastionai/docs/pdoc_template/css.mako, bastionai/docs/pdoc_template/head.mako, bastionai/docs/pdoc_template/logo.mako, bastionai/docs/requirements.in, bastionai/docs/requirements.txt, bastionai/docs/stylesheets/extra.css, bastionai/examples/distilbert.py, bastionai/examples/distilbert_example_notebook.ipynb, bastionai/examples/dp_sgd_linear_regression.py, bastionai/examples/effnet.py, bastionai/examples/resnet.py, bastionai/examples/resnet_example_notebook.ipynb, bastionai/mkdocs.yml, bastionai/server/.dockerignore, bastionai/server/Cargo.lock, bastionai/server/Cargo.toml, bastionai/server/Dockerfile, bastionai/server/Dockerfile.gpu.sev, bastionai/server/Makefile, bastionai/server/bastionai_app/Cargo.lock, bastionai/server/bastionai_app/Cargo.toml, bastionai/server/bastionai_app/build.rs, bastionai/server/bastionai_app/logo.txt, bastionai/server/bastionai_app/src/learning.rs, bastionai/server/bastionai_app/src/main.rs, bastionai/server/bastionai_app/src/serialization.rs, bastionai/server/bastionai_app/src/storage.rs, bastionai/server/bastionai_app/src/telemetry.rs, bastionai/server/bastionai_app/src/utils.rs, bastionai/server/bastionai_common/Cargo.toml, bastionai/server/bastionai_common/src/auth.rs, bastionai/server/bastionai_common/src/lib.rs, bastionai/server/bastionai_learning/Cargo.toml, bastionai/server/bastionai_learning/src/data/dataset.rs, bastionai/server/bastionai_learning/src/data/mod.rs, bastionai/server/bastionai_learning/src/data/privacy_guard.rs, bastionai/server/bastionai_learning/src/lib.rs, bastionai/server/bastionai_learning/src/nn/mod.rs, bastionai/server/bastionai_learning/src/nn/module.rs, bastionai/server/bastionai_learning/src/nn/parameters.rs, bastionai/server/bastionai_learning/src/optim/adam.rs, bastionai/server/bastionai_learning/src/optim/mod.rs, bastionai/server/bastionai_learning/src/optim/optimizer.rs, bastionai/server/bastionai_learning/src/optim/sgd.rs, bastionai/server/bastionai_learning/src/procedures.rs, bastionai/server/bastionai_learning/src/serialization.rs, bastionai/server/docker/build.dockerfile, bastionai/server/docker/common-dev.sh, bastionai/server/protos/remote_torch.proto, bastionai/server/tools/config.toml, bastionai/server/tools/create_tls_config.sh, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, client/Makefile, client/README.md, client/pyproject.toml, client/setup.py, client/src/bastionlab/__init__.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/keys.py, client/src/bastionlab/pb/__init__.py, client/src/bastionlab/polars/__init__.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/__init__.py, client/src/bastionlab/torch/client.py, client/src/bastionlab/torch/learner.py, client/src/bastionlab/torch/optimizer_config.py, client/src/bastionlab/torch/psg/__init__.py, client/src/bastionlab/torch/psg/convert.py, client/src/bastionlab/torch/psg/nn.py, client/src/bastionlab/torch/utils.py, client/src/bastionlab/version.py, docs/assets/AMD_SEV_Architecture.png, docs/assets/Architecture.png, docs/assets/BastionLab_Docu_Threat_Model_Scheme.png, docs/assets/BastionLab_Workflow.png, docs/assets/a100_exec_times_40GB.png, docs/assets/amd_epyc_exec_times.png, docs/assets/authentication-flow.png, docs/assets/barplot.png, docs/assets/bastionlab_torch.png, docs/assets/benchmark_amd_epyc_7763.png, docs/assets/benchmark_amd_epyc_7763_2.png, docs/assets/current_solution.jpeg, docs/assets/current_solution.png, docs/assets/curveplot.png, docs/assets/logo.png, docs/assets/proposed_solution.jpeg, docs/assets/proposed_solution.png, docs/assets/scatterplot.png, docs/assets/v100_exec_times_16GB.png, docs/docs/advanced/benchmarks/polars_benchmarks.md, docs/docs/advanced/benchmarks/torch_benchmarks.md, docs/docs/advanced/contributing/code_of_conduct.md, docs/docs/advanced/contributing/contributing.md, docs/docs/concepts-guides/confidential_computing.md, docs/docs/concepts-guides/remote_data_science.md, docs/docs/getting-started/installation.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/security/authenticated_sessions.md, docs/docs/security/threat_model_data_owner_owns_infrastructure.md, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/generate_api_reference.sh, docs/index.md, docs/material_theme_customization/main.html, docs/pdoc_template/config.mako, docs/pdoc_template/css.mako, docs/pdoc_template/head.mako, docs/pdoc_template/logo.mako, docs/requirements.in, docs/requirements.txt, docs/stylesheets/extra.css, examples/titanic.ipynb, install_pre_commit_hook.sh, mkdocs.yml, protos/bastionlab.proto, protos/bastionlab_polars.proto, protos/bastionlab_torch.proto, server/Cargo.lock, server/Cargo.toml, server/Makefile, server/bastionlab_common/Cargo.toml, server/bastionlab_common/build.rs, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/config.rs, server/bastionlab_common/src/lib.rs, server/bastionlab_common/src/prelude.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_learning/src/data/dataset.rs, server/bastionlab_learning/src/data/mod.rs, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/lib.rs, server/bastionlab_learning/src/nn/mod.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/optim/adam.rs, server/bastionlab_learning/src/optim/mod.rs, server/bastionlab_learning/src/optim/optimizer.rs, server/bastionlab_learning/src/optim/sgd.rs, server/bastionlab_learning/src/procedures.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/build.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_polars/src/serialization.rs, server/bastionlab_polars/src/utils.rs, server/bastionlab_polars/src/visitable.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/build.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, server/bastionlab_torch/src/serialization.rs, server/bastionlab_torch/src/storage.rs, server/bastionlab_torch/src/utils.rs, server/python-wheel/README.md, server/python-wheel/create_wheel.sh, server/python-wheel/pyproject.toml, server/python-wheel/setup.py, server/python-wheel/src/bastionlab_server/__init__.py, server/python-wheel/src/bastionlab_server/server.py, server/python-wheel/src/bastionlab_server/version.py, server/src/main.rs, server/tools/config.toml, tests/__init__.py, tests/server.py, tests/test_queries.py
+.github/workflows/test_notebook.yml, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb
+.github\workflows\test_notebook.yml
+docs\docs\tutorials\SQL_queries.ipynb
+docs\docs\tutorials\SQL_queries.ipynb
+bastionai\examples\distilbert_example_notebook.ipynb, bastionai\examples\resnet_example_notebook.ipynb
+README.md, bastionai/examples/distilbert.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/learner.py, docs/assets/benchmark_amd_epyc_7763.png, docs/assets/benchmark_amd_epyc_7763_2.png, docs/docs/advanced/benchmarks/Torch/bench-amd-epyc-7763.md, docs/docs/advanced/benchmarks/Torch/bench-nvidia-a100-v100.md, docs/docs/advanced/benchmarks/polars_benchmarks.md, docs/docs/advanced/benchmarks/torch_benchmarks.md, docs/docs/advanced/contributing/code_of_conduct.md, docs/docs/advanced/contributing/contributing.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/security/authenticated_sessions.md, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/index.md, docs/material_theme_customization/main.html, docs/stylesheets/extra.css, mkdocs.yml, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/lib.rs
+.github\workflows\test_client.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_client.yml
+.github\workflows\test_notebook.yml
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+.github\workflows\test_client.yml, docs\docs\quick-tour\quick-tour.ipynb
+docs\docs\tutorials\authentication.ipynb, tests\test_queries.py
+docs\docs\tutorials\authentication.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb, docs\docs\tutorials\saving_dataframes.ipynb, docs\docs\tutorials\visualization.ipynb, examples\titanic.ipynb, tests\test_queries.py
+docs\docs\tutorials\defining_policy_privacy.ipynb
+docs\docs\quick-tour\quick-tour.ipynb
+.github/scripts/remove_cells.py, .github/workflows/formatting.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, README.md, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/examples/distilbert.py, bastionai/examples/distilbert_example_notebook.ipynb, bastionai/examples/resnet_example_notebook.ipynb, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, client/src/bastionlab/client.py, client/src/bastionlab/errors.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/policy.py, client/src/bastionlab/polars/utils.py, client/src/bastionlab/torch/learner.py, docs/assets/benchmark_amd_epyc_7763.png, docs/assets/benchmark_amd_epyc_7763_2.png, docs/docs/advanced/benchmarks/Torch/bench-amd-epyc-7763.md, docs/docs/advanced/benchmarks/Torch/bench-nvidia-a100-v100.md, docs/docs/advanced/benchmarks/polars_benchmarks.md, docs/docs/advanced/benchmarks/torch_benchmarks.md, docs/docs/advanced/contributing/code_of_conduct.md, docs/docs/advanced/contributing/contributing.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/how-to-guides/distilbert_example_notebook.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/security/authenticated_sessions.md, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/index.md, docs/stylesheets/extra.css, examples/titanic.ipynb, mkdocs.yml, server/bastionlab_learning/src/data/privacy_guard.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_polars/src/access_control.rs, server/bastionlab_polars/src/lib.rs, tests/__init__.py, tests/server.py, tests/test_queries.py
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+bastionai\client\tests\SMSSpamCollection_LICENSE, bastionai\client\tests\requirements.txt, bastionai\client\tests\test_client.py, bastionai\client\tests\test_utils.py, bastionai\tests\__init__.py, bastionai\tests\server.py, bastionai\tests\test_linear_regression.py
+docs\docs\tutorials\visualization.ipynb
+docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\normalization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\normalization.ipynb, server\bastionlab_polars\src\composite_plan.rs
+client\src\bastionlab\polars\remote_polars.py, server\bastionlab_polars\src\composite_plan.rs
+docs\docs\tutorials\normalization.ipynb
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\errors.py
+client\src\bastionlab\errors.py, client\src\bastionlab\polars\remote_polars.py
+.github/scripts/remove_cells.py, .github/workflows/formatting.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, bastionai/client/tests/SMSSpamCollection_LICENSE, bastionai/client/tests/requirements.txt, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, client/setup.py, client/src/bastionlab/polars/client.py, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/version.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/test.txt, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, examples/titanic.ipynb, mkdocs.yml, protos/bastionlab_polars.proto, server/Cargo.lock, server/Cargo.toml, server/bastionlab_common/Cargo.toml, server/bastionlab_common/src/auth.rs, server/bastionlab_common/src/session.rs, server/bastionlab_common/src/telemetry.rs, server/bastionlab_learning/Cargo.toml, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/Cargo.toml, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/Cargo.toml, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs, tests/__init__.py, tests/test_queries.py
+.github/workflows/test_notebook.yml, client/src/bastionlab/polars/remote_polars.py, client/src/bastionlab/polars/utils.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/normalization.ipynb, docs/docs/tutorials/visualization.ipynb, mkdocs.yml, server/bastionlab_common/src/session.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs
+.github/workflows/test_notebook.yml, client/src/bastionlab/polars/remote_polars.py, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/test.txt, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/visualization.ipynb, mkdocs.yml, server/bastionlab_common/src/session.rs, server/bastionlab_learning/src/nn/module.rs, server/bastionlab_learning/src/nn/parameters.rs, server/bastionlab_learning/src/serialization.rs, server/bastionlab_polars/src/composite_plan.rs, server/bastionlab_polars/src/lib.rs, server/bastionlab_torch/src/learning.rs, server/bastionlab_torch/src/lib.rs
+client\src\bastionlab\polars\remote_polars.py
+docs\docs\tutorials\saving_dataframes.ipynb
+client\src\bastionlab\polars\remote_polars.py, server\bastionlab_polars\src\composite_plan.rs
+client\src\bastionlab\polars\remote_polars.py, client\src\bastionlab\polars\utils.py, docs\docs\tutorials\normalization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\normalization.ipynb
+client\src\bastionlab\polars\remote_polars.py
+.github\workflows\test_notebook.yml, docs\docs\tutorials\authentication.ipynb
+docs\docs\tutorials\authentication.ipynb
+client\src\bastionlab\test.txt, docs\docs\tutorials\test.txt, test.txt
+docs\docs\tutorials\authentication.ipynb
+client\src\bastionlab\test.txt, docs\docs\tutorials\test.txt
+test.txt
+docs\docs\test.txt
+client\src\bastionlab\polars\remote_polars.py
+client\src\bastionlab\polars\remote_polars.py
+.github\workflows\test_client.yml
+.github/scripts/remove_cells.py, .github/workflows/formatting.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, bastionai/client/tests/SMSSpamCollection_LICENSE, bastionai/client/tests/requirements.txt, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, client/src/bastionlab/polars/remote_polars.py, docs/assets/benchmark_amd_epyc_7763.png, docs/assets/benchmark_amd_epyc_7763_2.png, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/tutorials/SQL_queries.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, examples/titanic.ipynb, mkdocs.yml, server/bastionlab_common/src/session.rs, tests/__init__.py, tests/test_queries.py
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\normalization.ipynb
+client\src\bastionlab\polars\remote_polars.py, docs\docs\tutorials\visualization.ipynb
+.github/scripts/remove_cells.py, .github/workflows/formatting.yml, .github/workflows/test_client.yml, .github/workflows/test_notebook.yml, bastionai/client/tests/test_client.py, bastionai/client/tests/test_utils.py, bastionai/examples/distilbert_example_notebook.ipynb, bastionai/examples/resnet_example_notebook.ipynb, bastionai/tests/__init__.py, bastionai/tests/server.py, bastionai/tests/test_linear_regression.py, docs/docs/advanced/benchmarks/torch_benchmarks.md, docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/quick-tour/quick-tour.ipynb, docs/docs/tutorials/authentication.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/data_cleaning.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb, docs/material_theme_customization/main.html, docs/stylesheets/extra.css, examples/titanic.ipynb, mkdocs.yml, tests/__init__.py, tests/server.py, tests/test_queries.py
+.github\workflows\test_client.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_client.yml
+.github\workflows\test_client.yml
+.github\workflows\formatting.yml, .github\workflows\test_notebook.yml, examples\titanic.ipynb
+.github/workflows/test_client.yml, tests/server.py, tests/test-queries.py
+.github\workflows\test_notebook.yml
+docs\docs\how-to-guides\covid_cleaning_exploration.ipynb, docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\defining_policy_privacy.ipynb
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_client.yml
+docs/docs/how-to-guides/covid_cleaning_exploration.ipynb, docs/docs/tutorials/combining_datasets.ipynb, docs/docs/tutorials/defining_policy_privacy.ipynb, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb
+.github\workflows\test_client.yml, tests\test_queries.py
+tests\test_queries.py
+.github\workflows\test_client.yml, docs\docs\tutorials\data_cleaning.ipynb
+.github\workflows\test_client.yml
+.github\workflows\test_client.yml
+tests\test-queries.py
+.github\workflows\test_client.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_client.yml, tests\server.py, tests\test-queries.py
+.github\workflows\test_notebook.yml, docs\docs\tutorials\saving_dataframes.ipynb
+.github\workflows\test_client.yml, tests\server.py, tests\test_queries.py
+.github\workflows\test_client.yml, tests\test_queries.py
+docs\docs\tutorials\combining_datasets.ipynb, docs\docs\tutorials\data_cleaning.ipynb
+.github\workflows\test_client.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_client.yml
+.github\workflows\test_notebook.yml
+.github\workflows\test_client.yml
+tests\server.py
+.github/workflows/test_client.yml, docs/docs/tutorials/saving_dataframes.ipynb, docs/docs/tutorials/visualization.ipynb
+.github\workflows\test_client.yml
+.github\workflows\test_client.yml, bastionai\client\tests\test_client.py, bastionai\client\tests\test_utils.py, bastionai\tests\__init__.py, bastionai\tests\server.py, bastionai\tests\test_linear_regression.py

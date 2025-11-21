@@ -1,0 +1,1173 @@
+cl\compile.go
+parser\parser.go, parser\parser_test.go
+parser\parser.go, parser\parser_test.go
+parser\parser_test.go
+parser\_instance\instance5\cmd.gop, parser\_instance\instance5\parser.expect, parser\parser.go
+parser\_instance\instance5\cmd.gop
+parser\parser.go
+parser\parser.go
+parser\_testdata\cmdlinestyle6\cmd.gop, parser\_testdata\cmdlinestyle6\parser.expect
+cmd\internal\gengo\go.go, gengo.go, imp.go, tidy.go
+cl\compile_test.go, cl\outline\cl\compile_test.go
+go.mod, go.sum
+.github\workflows\release-build.yml
+parser\_testdata\goxtest\bar.gox, parser\_testdata\goxtest\parser.expect
+cl\compile_test.go, cl\outline\cl\compile_test.go
+cl\compile_test.go, cl\outline\cl\compile_test.go
+cl\outline\cl\compile.go, cl\outline\cl\stmt.go
+cl/compile.go, cl/stmt.go, go.mod, go.sum
+parser\parser.go
+parser\parser.go
+cmd\internal\gengo\go.go, gengo.go, tidy.go
+cl\stmt.go
+cmd\internal\gengo\go.go, gengo.go, tidy.go
+cl\compile.go, cl\stmt.go
+parser\parser.go
+cl\compile.go, cl\compile_test.go, cl\error_msg_test.go, cmd\gopfmt\gopfmt.go, cmd\internal\gopfmt\fmt.go, parser\parser_gop.go, parser\parser_test.go, printer\gop_test.go
+parser\parser.go, parser\parser_test.go
+cl\expr.go
+.gitattributes
+cl\classfile.go, cl\compile.go, cl\compile_spx_test.go
+cl\compile_test.go, go.mod, go.sum
+cl\compile.go, cl\compile_test.go
+cl\compile.go, cl\compile_test.go, cl\expr.go
+go.mod, go.sum
+parser\parser.go
+parser\parser_test.go
+x\typesutil\check.go
+cl\compile.go
+cl\expr.go
+cl\error_msg_test.go
+cl\compile_test.go
+cl\stmt.go
+cl\stmt.go
+cl\expr.go
+cl\expr.go
+cl\expr.go
+cl\compile_test.go, cl\internal\overload\foo\foo.go
+parser\parser.go
+parser\parser_test.go
+parser\parser.go
+.github/workflows/release-build.yml, cl/compile.go, cl/compile_test.go, cl/expr.go, cl/func_type_and_var.go, cl/outline/cl/_walk/walk.go, cl/outline/cl/builtin.go, cl/outline/cl/builtin_test.go, cl/outline/cl/c.go, cl/outline/cl/classfile.go, cl/outline/cl/compile.go, cl/outline/cl/compile_c2go_test.go, cl/outline/cl/compile_spx_test.go, cl/outline/cl/compile_test.go, cl/outline/cl/error_msg_test.go, cl/outline/cl/expr.go, cl/outline/cl/func_type_and_var.go, cl/outline/cl/stmt.go, cl/outline/cl/typeparams_test.go, cl/outline/cl/types_go117.go, cl/outline/cl/types_go118.go, cl/stmt.go, go.mod, go.sum, parser/_instance/instance5/cmd.gop, parser/_instance/instance5/parser.expect, parser/parser.go, parser/parser_test.go, x/typesutil/check.go, x/typesutil/internal/typesutil/types.go
+go.mod, go.sum
+.gitattributes
+cl\expr.go
+cl\error_msg_test.go
+cl\classfile.go
+parser\parser.go
+x\build\build.go, x\build\build_test.go
+parser/parser_gop.go, x/build/_testdata/hello/hello.expect, x/build/_testdata/hello/main.gop, x/build/_testdata/multi/Rect.gox, x/build/_testdata/multi/main.gop, x/build/_testdata/multi/multi.expect, x/build/build.go, x/build/build_test.go, x/build/fs.go
+cl\outline\cl\classfile.go
+parser/parser_gop.go, x/build/build_test.go
+x\build\_testdata\pkg\pkg.expect, x\build\_testdata\pkg\pkg.gop
+x\build\_testdata\hello\hello.expect, x\build\_testdata\multi\multi.expect, x\build\_testdata\pkg\pkg.expect, x\build\build_test.go
+cl\compile_c2go_test.go, cl\compile_spx_test.go, cl\compile_test.go, cl\outline\cl\compile_spx_test.go, cl\outline\cl\compile_test.go, cl\outline\cl\typeparams_test.go, cl\typeparams_test.go, go.mod, go.sum
+x\build\build_test.go
+cl\compile_spx_test.go, cl\internal\spx\sprite.go, go.mod, go.sum
+x\build\build_test.go
+cl\compile_spx_test.go, cl\internal\spx\game.go, cl\internal\spx2\spx2.go
+parser\_instance\instance5\cmd.gop, parser\_instance\instance5\parser.expect
+x\build\build_test.go
+cl\outline\cl\compile_spx_test.go
+parser\parser.go, parser\parser_test.go
+parser\parser_test.go
+go.mod, go.sum
+cl\compile_spx_test.go, cl\internal\spx\game.go, cl\internal\spx\pkg\pkg.go, cl\internal\spx\sprite.go, cl\outline\cl\compile_spx_test.go
+cl\expr.go
+cl\compile_test.go
+ast\ast_gop.go, cl\stmt.go, parser\parser.go
+ast\walk.go
+cl\compile.go, go.mod, go.sum
+cl\error_msg_test.go, go.mod, go.sum
+cl\error_msg_test.go, cl\outline\cl\error_msg_test.go, go.mod, go.sum
+cl/error_msg_test.go, cl/outline/cl/error_msg_test.go, go.mod, go.sum, load.go, x/typesutil/check.go
+x\build\build_test.go
+cl\compile_test.go
+build\build.go, parser\parser_gop.go
+x\build\_testdata\hello\hello.expect, x\build\_testdata\hello\main.gop, x\build\build_test.go
+cl/error_msg_test.go, cl/expr.go, cmd/internal/gengo/go.go, gengo.go, tidy.go
+cl\classfile.go, cl\compile.go, parser\parser_gop.go
+gengo.go
+cl\compile_spx_test.go
+cmd\internal\test\test.go, cmd\internal\test\testflag.go
+cl\classfile.go, cl\compile.go, parser\parser_gop.go
+cmd\internal\base\pass.go, cmd\internal\build\build.go, cmd\internal\install\install.go, cmd\internal\run\run.go, cmd\internal\test\test.go
+parser\parserdir_test.go
+cmd\internal\install\install.go, cmd\internal\run\run.go, cmd\internal\test\test.go
+build_install_run.go
+cmd\internal\base\pass.go, cmd\internal\build\build.go
+build\build.go, build\build_test.go
+.gitattributes, .github/workflows/go.yml, .github/workflows/release-build.yml, .gitignore, README.md, VERSION, ast/ast.go, ast/ast_gop.go, ast/filter.go, ast/fromgo/gopast.go, ast/fromgo/typeparams/typeparams_go117.go, ast/fromgo/typeparams/typeparams_go118.go, ast/fromgo/typeparams_test.go, build/build.go, build/build_test.go, builtin/iox/enum.go, builtin/ng/int128.go, builtin/ng/uint128.go, cl/builtin.go, cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/expr.go, cl/func_type_and_var.go, cl/internal/overload/foo/foo.go, cl/internal/spx/game.go, cl/internal/spx2/spx2.go, cl/typeparams_test.go, cl/types_go117.go, cl/types_go118.go, cmd/gopfmt/gopfmt.go, cmd/internal/base/pass.go, cmd/internal/build/build.go, cmd/internal/gopfmt/fmt.go, cmd/internal/gopget/get.go, cmd/internal/install/install.go, cmd/internal/run/run.go, cmd/internal/test/test.go, cmd/internal/test/testflag.go, cmd/make.go, doc/docs.md, doc/goplus-vs-go.md, format/format.go, format/internal.go, gendeps.go, go.mod, go.sum, load.go, parser/_instance/instance1/cmd.gop, parser/_instance/instance1/parser.expect, parser/_instance/instance2/cmd.gop, parser/_instance/instance2/parser.expect, parser/_instance/instance3/cmd.gop, parser/_instance/instance3/parser.expect, parser/_instance/instance4/cmd.gop, parser/_instance/instance4/parser.expect, parser/_nofmt/cmdlinestyle1/cmd.gop, parser/_nofmt/cmdlinestyle1/parser.expect, parser/_nofmt/cmdlinestyle2/cmd2.gop, parser/_nofmt/cmdlinestyle2/parser.expect, parser/_nofmt/cmdlinestyle3/cmd.gop, parser/_nofmt/cmdlinestyle3/parser.expect, parser/_testdata/cmdlinestyle1/cmd.gop, parser/_testdata/cmdlinestyle1/parser.expect, parser/_testdata/cmdlinestyle3/cmd3.gop, parser/_testdata/cmdlinestyle3/parser.expect, parser/_testdata/goxtest/bar.gox, parser/_testdata/goxtest/parser.expect, parser/interface.go, parser/parser.go, parser/parser_gop.go, parser/parser_test.go, parser/parserdir_go118_test.go, parser/parserdir_test.go, printer/gop_test.go, printer/nodes.go, printer/printer.go, testdata/helloc2go/README.md, testdata/mixgo/README.md
+cl\expr.go
+build\build.go, build\fs.go
+build\build_test.go
+build/build.go, build/build_test.go, build/fs.go, cl/classfile.go
+build\build_test.go
+x\build\build.go, x\build\build_test.go, x\build\fs.go
+gengo.go, go.mod, go.sum
+x\build\_testdata\hello\hello.out, x\build\_testdata\hello\main.gop, x\build\_testdata\multi\Rect.gox, x\build\_testdata\multi\main.gop, x\build\_testdata\multi\multi.out, x\build\build_test.go
+cl\error_msg_test.go, cl\outline\cl\error_msg_test.go
+cl\compile.go, cl\outline\cl\compile.go
+printer\gop_test.go
+cl\func_type_and_var.go, cl\outline\cl\func_type_and_var.go
+x\build\_testdata\hello\hello.expect, x\build\_testdata\multi\multi.expect, x\build\build_test.go
+cl\typeparams_test.go, go.mod, go.sum
+x\build\build_test.go
+cmd\internal\gengo\go.go, gengo.go, imp.go, tidy.go
+cl\func_type_and_var.go
+parser\parser.go
+parser\_testdata\gopxtest\bar.gopx, parser\_testdata\gopxtest\parser.expect
+gengo.go
+cl\types_go118.go
+cl\compile.go, cl\func_type_and_var.go, cl\types_go117.go, cl\types_go118.go
+cl\internal\typesutil\api.go, cl\internal\typesutil\api_test.go, cl\recorder.go, go.mod, x\typesutil\info_test.go
+cl\types_go118.go
+cl\stmt.go, x\typesutil\info_test.go
+cl\stmt.go, x\typesutil\info_test.go
+ast\ast.go, printer\nodes.go
+cl\compile_test.go
+go.mod, go.sum
+cl\compile.go, cl\compile_spx_test.go, cl\compile_test.go, cl\error_msg_test.go
+x\typesutil\info_test.go
+cl\expr.go, cl\recorder.go, x\typesutil\info_test.go
+parser\_testdata\gopxtest\bar.gopx, parser\_testdata\gopxtest\parser.expect, parser\parser.go, parser\parser_test.go
+.github/workflows/go.yml, ast/ast.go, ast/fromgo/gopast.go, ast/fromgo/typeparams/typeparams_go117.go, ast/fromgo/typeparams/typeparams_go118.go, cl/compile.go, cl/expr.go, cl/func_type_and_var.go, cl/types_go117.go, cl/types_go118.go, go.mod, go.sum, parser/_instance/instance1/cmd.gop, parser/_instance/instance1/parser.expect, parser/_instance/instance2/cmd.gop, parser/_instance/instance2/parser.expect, parser/_instance/instance3/cmd.gop, parser/_instance/instance3/parser.expect, parser/_instance/instance4/cmd.gop, parser/_instance/instance4/parser.expect, parser/parser.go, parser/parserdir_go118_test.go, printer/nodes.go
+cl\func_type_and_var.go
+cl\recorder.go, x\typesutil\info_test.go
+cl\compile.go, cl\recorder.go
+cmd\gopfmt\gopfmt.go, cmd\internal\gopfmt\fmt.go, load.go
+load.go
+cl\expr.go, cl\types_go117.go, cl\types_go118.go, go.mod, go.sum
+cl/compile_test.go, cl/expr.go, cl/internal/typesutil/api.go, cl/internal/typesutil/api_test.go, cl/stmt.go, load.go, x/fakenet/conn.go, x/jsonrpc2/jsonrpc2test/jsonrpc2_test.go, x/jsonrpc2/jsonrpc2test/pipe.go, x/jsonrpc2/stdio/jsonrpc2_test.go, x/jsonrpc2/stdio/server.go, x/jsonrpc2/stdio/stdio.go, x/jsonrpc2/stdio/stdio_test.go, x/typesutil/info_test.go
+x\typesutil\info_test.go
+parser\parser.go
+printer\nodes.go
+cl\compile.go, cl\expr.go, x\typesutil\info_test.go
+cl\expr.go, cl\recorder.go, cl\stmt.go
+cl\expr.go
+cl\compile.go
+cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/internal/spx/game.go, cl/internal/spx2/spx2.go, cmd/internal/gopget/get.go, go.mod, go.sum
+parser\_instance\instance1\cmd.gop, parser\_instance\instance2\cmd.gop, parser\_instance\instance3\cmd.gop, parser\_instance\instance4\cmd.gop, parser\_instance\instance4\parser.expect
+cl/compile.go, cl/compile_test.go, cl/expr.go, cl/internal/typesutil/api.go, cl/internal/typesutil/api_test.go, go.mod, x/typesutil/info_test.go
+cl\compile.go, cl\expr.go, cl\func_type_and_var.go, cl\internal\typesutil\api.go, cl\recorder.go, x\typesutil\info_test.go
+cl\internal\typesutil\api_test.go
+cl\expr.go
+cl\compile_test.go
+cl\compile.go, cl\compile_spx_test.go, cl\compile_test.go, cl\error_msg_test.go, cl\func_type_and_var.go, parser\_testdata\gopxtest\bar.gopx, parser\_testdata\gopxtest\parser.expect, parser\interface.go, parser\parser.go, parser\parser_gop.go, parser\parser_test.go
+cl\compile_test.go
+cl\compile.go, cl\compile_spx_test.go
+cl\classfile.go, cl\compile.go, cl\compile_spx_test.go
+cl\compile_spx_test.go
+cl\compile_test.go
+cl\compile_test.go
+cl\expr.go
+go.mod, go.sum
+cl\expr.go
+parser\_testdata\cmdlinestyle3\cmd3.gop, parser\_testdata\cmdlinestyle3\parser.expect
+cl\compile_spx_test.go, cl\compile_test.go, cl\expr.go, cl\internal\overload\foo\foo.go, cl\internal\spx\sprite.go
+cl\compile.go
+cl\compile.go, cl\compile_spx_test.go
+cl\expr.go
+cl\recorder.go, go.mod, go.sum, x\typesutil\info_test.go
+cl\compile_test.go, cl\expr.go
+parser\_testdata\cmdlinestyle3\cmd3.gop
+cl\compile_test.go
+cl\expr.go
+cl\expr.go, cl\internal\typesutil\api.go, cl\internal\typesutil\api_test.go, x\typesutil\info_test.go
+parser\parser.go
+go.mod, go.sum
+cl\error_msg_test.go
+cl\typeparams_test.go
+cmd\gopfmt\gopfmt.go, cmd\internal\gopfmt\fmt.go
+cmd\internal\gopfmt\fmt.go
+ast\fromgo\typeparams_test.go
+x\typesutil\info_test.go
+cl\stmt.go, x\typesutil\info_test.go
+cl\compile.go
+cl\expr.go, x\typesutil\info_test.go
+x\typesutil\info_test.go
+builtin\ng\int128.go, builtin\ng\uint128.go, cl\error_msg_test.go
+cl\typeparams_test.go
+cl\typeparams_test.go
+cl\compile_test.go
+cl\compile_test.go
+cl\expr.go, x\typesutil\info_test.go
+cl\error_msg_test.go
+.github\workflows\go.yml
+cl\compile.go, cl\compile_test.go
+parser\_instance\instance1\cmd.gop, parser\_instance\instance1\parser.expect, parser\_instance\instance2\cmd.gop, parser\_instance\instance2\parser.expect, parser\_instance\instance3\cmd.gop, parser\_instance\instance3\parser.expect, parser\parserdir_go118_test.go
+cmd\internal\run\run.go, x\gopproj\gopproj.go
+x\gopproj\gopproj.go
+x\typesutil\check_test.go, x\typesutil\exprstring_test.go, x\typesutil\info_test.go
+cl\func_type_and_var.go, cl\types_go117.go, cl\types_go118.go
+cl\compile.go, cl\func_type_and_var.go, cl\types_go117.go, cl\types_go118.go
+cl\compile.go, cl\func_type_and_var.go, cl\types_go117.go, cl\types_go118.go
+cl\func_type_and_var.go
+cl\error_msg_test.go
+cl\func_type_and_var.go
+cl\error_msg_test.go
+cl\error_msg_test.go
+ast\ast.go, ast\fromgo\gopast.go, ast\fromgo\typeparams\typeparams_go117.go, ast\fromgo\typeparams\typeparams_go118.go, cl\compile.go, cl\func_type_and_var.go, cl\types_go118.go
+parser\parser.go
+parser\_testdata\cmdlinestyle4\cmd4.gop, parser\_testdata\cmdlinestyle4\parser.expect
+cmd\internal\run\run.go, x\gopproj\gopproj.go
+cl/error_msg_test.go, cl/func_type_and_var.go, parser/_testdata/cmdlinestyle4/cmd4.gop, parser/_testdata/cmdlinestyle4/parser.expect, parser/parser.go
+cl\compile.go
+cl\compile_spx_test.go, cl\compile_test.go
+cl\expr.go
+cl\func_type_and_var.go, cl\types_go117.go, cl\types_go118.go
+ast\fromgo\typeparams\typeparams_go117.go
+ast\fromgo\gopast.go
+ast\ast.go
+ast\fromgo\typeparams\typeparams_go117.go, ast\fromgo\typeparams\typeparams_go118.go
+parser\parser.go
+cl\builtin_test.go, cl\compile.go, cl\compile_spx_test.go, go.mod, go.sum
+cl\builtin_test.go, cl\classfile.go, cl\compile.go, cl\compile_spx_test.go, cmd\internal\gopget\get.go, go.mod, go.sum
+parser\parser.go
+ast\ast.go, cl\compile.go, parser\parser.go
+printer\nodes.go
+cl\compile.go, cl\func_type_and_var.go, cl\types_go117.go, cl\types_go118.go
+x\typesutil\check_test.go, x\typesutil\imp_test.go
+cl\expr.go
+x\typesutil\imp_test.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/func_type_and_var.go, cmd/gopfmt/gopfmt.go, cmd/internal/gopfmt/fmt.go, load.go, parser/_testdata/gopxtest/bar.gopx, parser/_testdata/gopxtest/parser.expect, parser/interface.go, parser/parser.go, parser/parser_gop.go, parser/parser_test.go
+cmd\internal\run\run.go
+cmd\gopfmt\gopfmt.go, cmd\internal\gopfmt\fmt.go, format\format.go, format\internal.go, load.go, printer\gop_test.go
+cl\compile.go, cl\compile_test.go, cl\stmt.go, load.go
+cl\types_go118.go
+cl\types_go118.go
+cl\func_type_and_var.go
+cl\types_go117.go, cl\types_go118.go
+cl\types_go118.go
+cl\compile_spx_test.go
+cl\compile_spx_test.go, cl\expr.go, cl\internal\spx\pkg\pkg.go, cl\internal\spx\sprite.go
+cl\types_go118.go
+parser\parser.go
+cl\compile_test.go
+x\gopproj\gopproj.go
+cl\stmt.go
+cl\func_type_and_var.go, cl\types_go117.go, cl\types_go118.go
+cl\compile.go, cl\expr.go, cl\func_type_and_var.go, cl\internal\typesutil\api.go, cl\internal\typesutil\api_test.go, x\typesutil\info_test.go
+cl\compile.go, cl\expr.go, cl\func_type_and_var.go, cl\types_go117.go, cl\types_go118.go
+parser\parser.go
+cl\builtin.go, cl\compile_test.go
+x\typesutil\info_test.go
+cl\compile_test.go, cl\stmt.go
+parser\parser.go
+x\gopproj\gopfiles.go
+cmd\internal\run\run.go
+cl\compile_test.go, cl\error_msg_test.go
+cl\outline\outline.go, cmd\internal\doc\doc.go
+cl\outline\outline.go, cmd\internal\doc\doc.go
+doc/docs.md, gengo.go, imp.go, load.go, outline.go
+cl/builtin_test.go, cl/compile.go, cl/compile_test.go, cl/error_msg_test.go
+cl\outline\outline.go, cmd\internal\doc\doc.go
+cl/outline/outline.go, cmd/internal/doc/doc.go, doc/docs.md, go.mod, go.sum
+cl/outline/outline.go, cmd/internal/doc/doc.go, doc/docs.md
+cl\outline\outline.go, go.mod
+cl\error_msg_test.go
+go.mod, go.sum
+cl\outline\outline.go, cmd\internal\doc\doc.go
+cl\compile_test.go
+load.go, outline.go
+outline.go
+doc\docs.md
+ast/ast.go, ast/fromgo/gopast.go, cl/compile.go, cl/compile_test.go, cl/outline/outline.go, cmd/gop/main.go, cmd/internal/doc/doc.go, cmd/internal/env/env.go, cmd/internal/version/ver.go, cmd/internal/watch/watch.go, go.mod, go.sum, load.go, outline.go, parser/interface.go
+go.mod, go.sum
+go.mod, go.sum
+cl\outline\outline.go, cmd\internal\doc\doc.go
+ast/ast.go, ast/fromgo/gopast.go, cl/compile.go, cl/compile_test.go, cl/internal/dummy/dummy.go, cl/outline/outline.go, cmd/gop/main.go, cmd/internal/doc/doc.go, cmd/internal/env/env.go, cmd/internal/version/ver.go, cmd/internal/watch/watch.go, go.mod, go.sum, load.go, outline.go, parser/interface.go
+ast\fromgo\gopast.go, cmd\internal\doc\doc.go, parser\interface.go
+cmd\internal\doc\doc.go
+cmd\internal\doc\doc.go, outline.go
+doc\docs.md
+imp.go
+go.mod, go.sum
+ast\ast.go, ast\fromgo\gopast.go, cl\outline\outline.go, cmd\internal\doc\doc.go
+gengo.go, imp.go, load.go, outline.go
+cl\compile.go, cl\compile_test.go
+cmd\gop\main.go, cmd\internal\doc\doc.go, cmd\internal\env\env.go, cmd\internal\version\ver.go, outline.go
+cl\outline\outline.go, cmd\internal\doc\doc.go, cmd\internal\watch\watch.go, outline.go
+cl/error_msg_test.go
+doc/docs.md
+load.go, outline.go
+cmd\internal\doc\doc.go
+ast/goptest/gopq.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/run_test.go, cl/typeparams_test.go, parser/fsx/fsys.go, parser/fsx/memfs/fs.go, parser/fsx/memfs/memfs.go, parser/parser_gop.go, parser/parserdir_test.go, x/build/build.go, x/build/build_test.go
+cl\builtin_test.go
+parser\fsx\fsys.go, parser\parser_gop.go, parser\parsertest\memfs.go
+cl/compile_test.go, cl/expr.go
+parser/parser.go, parser/parser_test.go
+README.md
+x/build/build_test.go
+x/build/_testdata/pkg/pkg.expect, x/build/_testdata/pkg/pkg.gop, x/build/build_test.go
+parser/parser_gop.go, x/build/build.go
+x/build/_testdata/hello/hello.expect, x/build/_testdata/hello/main.gop, x/build/_testdata/multi/Rect.gox, x/build/_testdata/multi/main.gop, x/build/_testdata/multi/multi.expect, x/build/build.go, x/build/build_test.go, x/build/fs.go
+build/build.go, build/build_test.go, build/fs.go
+cl/classfile.go
+cl\classfile.go
+.gitignore, ast/ast.go, ast/filter.go, cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/expr.go, cl/func_type_and_var.go, cl/types_go118.go, cmd/gopfmt/gopfmt.go, cmd/internal/gopfmt/fmt.go, cmd/internal/gopget/get.go, gendeps.go, go.mod, go.sum, load.go, parser/parser.go, parser/parser_gop.go, parser/parser_test.go
+.gitignore, go.sum
+ast\goptest\gopq.go, cl\compile_spx_test.go, cl\compile_test.go, cl\error_msg_test.go, cl\run_test.go, cl\typeparams_test.go, parser\fsx\memfs\fs.go, parser\fsx\memfs\memfs.go, parser\parserdir_test.go, x\build\build.go, x\build\build_test.go
+ast\ast.go, ast\filter.go, cl\builtin_test.go, cl\classfile.go, cl\compile.go, cl\compile_spx_test.go, cl\expr.go, cl\func_type_and_var.go, cl\types_go118.go, cmd\gopfmt\gopfmt.go, cmd\internal\gopfmt\fmt.go, cmd\internal\gopget\get.go, gendeps.go, go.mod, load.go, parser\parser.go, parser\parser_gop.go, parser\parser_test.go
+cl\outline\outline.go, cmd\internal\doc\doc.go
+cl/compile_test.go, cl/expr.go, cl/internal/overload/foo/foo.go, go.mod, go.sum
+cl/expr.go, cmd/make.go, parser/parser.go, parser/parser_test.go
+cmd/make.go
+cmd/make.go, parser/parser.go, parser/parser_test.go
+parser/parser.go, parser/parser_test.go
+.github/workflows/go.yml, .github/workflows/release-build.yml, cmd/make.go
+.github/workflows/go.yml, .github/workflows/release-build.yml, ast/ast.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cmd/make.go, parser/_testdata/gopxtest/bar.gopx, parser/_testdata/gopxtest/parser.expect, parser/parser.go, parser/parser_test.go, printer/nodes.go
+.github/workflows/go.yml, .github/workflows/release-build.yml, ast/ast.go, builtin/ng/int128.go, builtin/ng/uint128.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cmd/make.go, parser/_testdata/gopxtest/bar.gopx, parser/_testdata/gopxtest/parser.expect, parser/parser.go, parser/parser_test.go, printer/nodes.go
+cl/builtin_test.go, cl/compile.go, cl/compile_spx_test.go, go.mod, go.sum
+cl/compile_test.go, go.mod, go.sum
+parser/parser.go
+.gitattributes, ast/ast.go, cl/compile.go, cl/compile_test.go, parser/_testdata/gopxtest/bar.gopx, parser/_testdata/gopxtest/parser.expect, parser/parser.go, printer/gop_test.go, printer/nodes.go
+.gitattributes, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cmd/gopfmt/gopfmt.go, cmd/internal/gopfmt/fmt.go, parser/_testdata/goxtest/bar.gox, parser/_testdata/goxtest/parser.expect, parser/parser_gop.go, parser/parser_test.go, parser/parserdir_test.go, printer/gop_test.go
+parser\fsx\memfs\fs.go
+parser/fsx/memfs/fs.go
+cl\classfile.go, cl\compile.go
+cl\compile.go
+cl\builtin_test.go, cl\compile.go
+cmd/gop/main.go
+cmd\gop\main.go
+cl/compile.go, cl/error_msg_test.go, cl/expr.go, go.mod, go.sum
+cl\compile.go, cl\error_msg_test.go, cl\expr.go, go.mod, go.sum
+cl/builtin_test.go, cl/classfile.go, cl/error_msg_test.go, cl/typeparams_test.go
+cl\builtin_test.go
+cl\error_msg_test.go, cl\typeparams_test.go
+cl\classfile.go
+cl\builtin_test.go, cl\classfile.go
+cmd/internal/watch/watch.go, watcher/changes.go
+cmd\internal\watch\watch.go, watcher\changes.go
+README.md
+README.md
+.github/workflows/go.yml, README.md, cmd/gop/main.go, cmd/internal/bug/bug.go, cmd/internal/watch/watch.go, doc/docs.md, go.mod, go.sum, parser/fsx/fsys.go, watcher/changes.go, watcher/watch.go, x/fsnotify/fsnotify.go
+cmd\internal\watch\watch.go, watcher\changes.go, watcher\watch.go
+.github\workflows\go.yml, README.md, doc\docs.md, go.mod
+watcher\changes.go
+cmd\gop\main.go, cmd\internal\watch\watch.go, go.mod, go.sum, watcher\changes.go, watcher\watch.go, x\fsnotify\fsnotify.go
+cmd/internal/bug/bug.go, go.mod, go.sum, parser/fsx/fsys.go
+cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/internal/spx/game.go, cl/internal/spx2/spx2.go, cmd/internal/gopget/get.go, go.mod, go.sum
+cmd\internal\bug\bug.go, parser\fsx\fsys.go
+go.mod, go.sum
+go.mod, go.sum
+ast/ast.go, printer/bugfix_test.go, printer/nodes.go, printer/printer.go
+printer\nodes.go, printer\printer.go
+ast\ast.go, printer\bugfix_test.go
+cl/classfile.go, cl/compile.go
+cl\builtin_test.go
+cl/outline/outline.go, cmd/internal/doc/doc.go
+x\gengo\gengo.go, x\gopmod\godeps.go, x\gopmod\gopdeps.go, x\gopmod\module.go
+cl\outline\outline.go, cmd\internal\doc\doc.go
+x/jsonrpc2/conn.go, x/jsonrpc2/frame.go, x/jsonrpc2/internal/stack/parse.go, x/jsonrpc2/internal/stack/process.go, x/jsonrpc2/internal/stack/stack.go, x/jsonrpc2/internal/stack/stacktest/stacktest.go, x/jsonrpc2/jsonrpc2.go, x/jsonrpc2/jsonrpc2test/cases/testcase.go, x/jsonrpc2/jsonrpc2test/jsonrpc2_test.go, x/jsonrpc2/jsonrpc2test/pipe.go, x/jsonrpc2/jsonrpc2test/pipe_test.go, x/jsonrpc2/messages.go, x/jsonrpc2/serve.go, x/jsonrpc2/stdio/jsonrpc2_test.go, x/jsonrpc2/stdio/stdio.go, x/jsonrpc2/stdio/stdio_test.go, x/jsonrpc2/wire.go, x/typesutil/check.go
+cmd\gop\main.go, cmd\internal\serve\serve.go, x\jsonrpc2\stdio\client.go, x\jsonrpc2\stdio\jsonrpc2_test.go, x\jsonrpc2\stdio\server.go, x\jsonrpc2\stdio\stdio_test.go, x\langserver\client.go, x\langserver\langserver.go
+cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, x/jsonrpc2/conn.go, x/jsonrpc2/frame.go, x/jsonrpc2/internal/stack/parse.go, x/jsonrpc2/internal/stack/process.go, x/jsonrpc2/internal/stack/stack.go, x/jsonrpc2/internal/stack/stacktest/stacktest.go, x/jsonrpc2/jsonrpc2.go, x/jsonrpc2/jsonrpc2test/cases/testcase.go, x/jsonrpc2/jsonrpc2test/jsonrpc2_test.go, x/jsonrpc2/jsonrpc2test/pipe.go, x/jsonrpc2/jsonrpc2test/pipe_test.go, x/jsonrpc2/messages.go, x/jsonrpc2/serve.go, x/jsonrpc2/stdio/jsonrpc2_test.go, x/jsonrpc2/stdio/stdio.go, x/jsonrpc2/stdio/stdio_test.go, x/jsonrpc2/wire.go
+cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cmd/gop/main.go, cmd/internal/serve/serve.go, x/jsonrpc2/stdio/client.go, x/jsonrpc2/stdio/jsonrpc2_test.go, x/jsonrpc2/stdio/server.go, x/jsonrpc2/stdio/stdio_test.go, x/langserver/client.go, x/langserver/langserver.go, x/typesutil/check.go
+x\langserver\client.go, x\langserver\serve_dial.go, x\langserver\server.go
+cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, x/langserver/client.go, x/langserver/serve_dial.go, x/langserver/server.go, x/typesutil/check.go
+x\jsonrpc2\conn.go, x\jsonrpc2\jsonrpc2test\cases\testcase.go, x\jsonrpc2\serve.go, x\jsonrpc2\stdio\client.go, x\jsonrpc2\stdio\jsonrpc2_test.go, x\langserver\client.go, x\langserver\serve_dial.go
+x\langserver\client.go, x\langserver\server.go
+cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, x/jsonrpc2/conn.go, x/jsonrpc2/jsonrpc2test/cases/testcase.go, x/jsonrpc2/serve.go, x/jsonrpc2/stdio/client.go, x/jsonrpc2/stdio/jsonrpc2_test.go, x/langserver/client.go, x/langserver/serve_dial.go, x/langserver/server.go, x/typesutil/check.go
+x\jsonrpc2\conn.go
+cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, x/jsonrpc2/conn.go, x/typesutil/check.go
+x\jsonrpc2\conn.go, x\langserver\serve_dial.go, x\langserver\server.go
+x\langserver\serve_dial.go
+cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, x/jsonrpc2/conn.go, x/langserver/serve_dial.go, x/langserver/server.go, x/typesutil/check.go
+x\typesutil\check.go, x\typesutil\imp.go
+cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, x/typesutil/check.go, x/typesutil/imp.go
+x/typesutil/check.go, x/typesutil/imp.go
+parser\classfile.go, parser\fsx\fsys.go, parser\fsx\memfs\memfs.go, parser\parser_gop.go, parser\parserdir_test.go
+parser\parser_gop.go, parser\parserdir_test.go
+parser\parserdir_test.go
+parser\fsx\memfs\fs.go
+parser\parser_gop.go, parser\parserdir_test.go
+parser/classfile.go, parser/fsx/fsys.go, parser/fsx/memfs/fs.go, parser/fsx/memfs/memfs.go, parser/parser_gop.go, parser/parserdir_test.go
+cl\builtin_test.go, cl\classfile.go, cl\compile.go, parser\parser_test.go
+cl/builtin_test.go, cl/classfile.go, cl/compile.go, parser/classfile.go, parser/parser_test.go
+x\typesutil\api.go, x\typesutil\check.go, x\typesutil\exprstring.go, x\typesutil\imp.go, x\typesutil\internal\typeparams\typeparams.go
+x/typesutil/api.go, x/typesutil/check.go, x/typesutil/exprstring.go, x/typesutil/imp.go, x/typesutil/internal/typeparams/typeparams.go
+cl\expr.go, cl\internal\typesutil\api.go, cl\internal\typesutil\api_test.go, x\typesutil\gopinfo.go
+cl/expr.go, cl/internal/typesutil/api.go, cl/internal/typesutil/api_test.go, x/typesutil/gopinfo.go
+x\jsonrpc2\stdio\jsonrpc2_test.go, x\jsonrpc2\stdio\stdio.go, x\jsonrpc2\stdio\stdio_test.go
+x\jsonrpc2\jsonrpc2test\cases\testcase.go, x\jsonrpc2\jsonrpc2test\jsonrpc2_test.go, x\jsonrpc2\stdio\jsonrpc2_test.go
+x\jsonrpc2\conn.go, x\jsonrpc2\jsonrpc2test\cases\testcase.go, x\jsonrpc2\jsonrpc2test\jsonrpc2_test.go, x\jsonrpc2\serve.go, x\jsonrpc2\stdio\jsonrpc2_test.go
+x/typesutil/check.go
+cl\compile.go
+go.mod, go.sum
+go.mod, go.sum
+cl/compile.go, go.mod, go.sum
+cl\compile.go, cl\expr.go, cl\func_type_and_var.go, cl\stmt.go
+go.mod, go.sum
+.github/workflows/release-build.yml
+.github/workflows/release-build.yml, parser/parser.go, parser/parser_test.go
+parser/_instance/instance5/cmd.gop, parser/_instance/instance5/parser.expect, parser/parser.go, parser/parser_test.go
+cl\stmt.go, go.mod, go.sum
+cl\compile.go
+.github/workflows/release-build.yml, cl/compile.go, cl/expr.go, cl/func_type_and_var.go, cl/outline/cl/_walk/walk.go, cl/outline/cl/builtin.go, cl/outline/cl/builtin_test.go, cl/outline/cl/c.go, cl/outline/cl/classfile.go, cl/outline/cl/compile.go, cl/outline/cl/compile_c2go_test.go, cl/outline/cl/compile_spx_test.go, cl/outline/cl/compile_test.go, cl/outline/cl/error_msg_test.go, cl/outline/cl/expr.go, cl/outline/cl/func_type_and_var.go, cl/outline/cl/stmt.go, cl/outline/cl/typeparams_test.go, cl/outline/cl/types_go117.go, cl/outline/cl/types_go118.go, cl/stmt.go, go.mod, go.sum, parser/_instance/instance5/cmd.gop, parser/_instance/instance5/parser.expect, parser/parser.go, parser/parser_test.go
+go.mod, go.sum, x\typesutil\check.go
+.github/workflows/release-build.yml, go.mod, go.sum, parser/_instance/instance5/cmd.gop, parser/_instance/instance5/parser.expect, parser/parser.go, parser/parser_test.go, x/typesutil/check.go
+x\typesutil\exprstring.go, x\typesutil\typeparams\typeparams.go
+x\typesutil\check.go, x\typesutil\internal\typesutil\types.go
+cmd\internal\gengo\go.go, gengo.go, load.go
+x\typesutil\check.go
+.github/workflows/release-build.yml, parser/_instance/instance5/cmd.gop, parser/_instance/instance5/parser.expect, parser/parser.go, parser/parser_test.go, x/typesutil/check.go
+cmd\internal\build\build.go, cmd\internal\doc\doc.go, cmd\internal\gengo\go.go, cmd\internal\install\install.go, cmd\internal\run\run.go, cmd\internal\test\test.go, gengo.go, load.go, outline.go
+gengo.go, load.go
+cl/compile.go, cl/compile_test.go, cl/stmt.go, x/typesutil/check.go
+go.mod, go.sum
+load.go, token\internal\tokenutil\lines_go118.go, token\internal\tokenutil\lines_go120.go, token\internal\tokenutil\lines_go121.go, token\types.go
+token\internal\tokenutil\lines_test.go
+cl/compile.go, cl/compile_test.go, cl/stmt.go, cmd/internal/build/build.go, cmd/internal/doc/doc.go, cmd/internal/gengo/go.go, cmd/internal/install/install.go, cmd/internal/run/run.go, cmd/internal/test/test.go, gengo.go, go.mod, go.sum, load.go, outline.go, token/internal/tokenutil/lines_go118.go, token/internal/tokenutil/lines_go120.go, token/internal/tokenutil/lines_go121.go, token/internal/tokenutil/lines_test.go, token/types.go, x/typesutil/check.go
+x\jsonrpc2\conn.go, x\jsonrpc2\frame.go, x\jsonrpc2\internal\stack\parse.go, x\jsonrpc2\internal\stack\process.go, x\jsonrpc2\internal\stack\stack.go, x\jsonrpc2\internal\stack\stacktest\stacktest.go, x\jsonrpc2\jsonrpc2.go, x\jsonrpc2\jsonrpc2test\jsonrpc2_test.go, x\jsonrpc2\jsonrpc2test\pipe.go, x\jsonrpc2\jsonrpc2test\pipe_test.go, x\jsonrpc2\messages.go, x\jsonrpc2\serve.go, x\jsonrpc2\wire.go
+x\jsonrpc2\stdio\stdio.go
+x\jsonrpc2\conn.go, x\jsonrpc2\jsonrpc2.go, x\jsonrpc2\jsonrpc2test\cases\testcase.go, x\jsonrpc2\jsonrpc2test\jsonrpc2_test.go, x\jsonrpc2\stdio\jsonrpc2_test.go, x\jsonrpc2\stdio\stdio.go
+x\jsonrpc2\conn.go, x\jsonrpc2\jsonrpc2.go, x\jsonrpc2\stdio\jsonrpc2_test.go
+.github/workflows/release-build.yml, parser/_instance/instance5/cmd.gop, parser/_instance/instance5/parser.expect, parser/parser.go, parser/parser_test.go, x/typesutil/check.go, x/typesutil/internal/typesutil/types.go
+cl\compile.go
+x/typesutil/exprstring.go, x/typesutil/typeparams/typeparams.go
+cl/compile.go, x/typesutil/check.go
+cmd\make\make_test.go
+.github/workflows/go.yml, Makefile, all.bash, all.bat, cmd/internal/help/help.go, cmd/make/make.go, cmd/make/make_test.go, make.bash, make.bat
+.github\workflows\go.yml, Makefile, all.bash, all.bat, cmd\make.go, cmd\make_test.go, make.bash, make.bat
+.github/workflows/go.yml, Makefile, all.bash, all.bat, cmd/make.go, cmd/make_test.go, make.bash, make.bat
+cl/stmt.go, x/typesutil/info_test.go
+cl/expr.go, x/typesutil/info_test.go
+cl/expr.go, cl/stmt.go, go.mod, go.sum, x/typesutil/info_test.go
+cl/expr.go, cl/stmt.go, cmd/make.go, go.mod, go.sum, x/typesutil/info_test.go
+cl/expr.go, cmd/make.go, x/typesutil/info_test.go
+cmd/make.go
+go.mod, go.sum
+cl/compile_spx_test.go, cl/compile_test.go, cl/expr.go, cl/internal/overload/foo/foo.go, cl/internal/spx/sprite.go, cmd/make.go, go.mod, go.sum
+cl/recorder.go, go.mod, go.sum, x/typesutil/info_test.go
+cl/compile.go
+README.md
+README.md, go.mod, go.sum
+.github\dependabot.yml
+.github/workflows/go.yml, .github/workflows/release-build.yml
+.github/workflows/go.yml, .github/workflows/release-build.yml
+cl/compile_test.go, go.mod, go.sum
+go.sum, x\yap\context.go, x\yap\internal\templ\template.go, x\yap\internal\templ\template_test.go, x\yap\template.go, x\yap\yap.go
+x\yap\context.go, x\yap\internal\templ\template.go, x\yap\internal\templ\template_test.go, x\yap\template.go, x\yap\yap.go
+go.sum
+cl/compile_test.go, cl/expr.go, cl/recorder.go, cl/stmt.go, x/typesutil/info_test.go
+cl\builtin_test.go, cl\compile.go, cl\compile_c2go_test.go, cl\compile_spx_test.go, cl\compile_test.go, cl\error_msg_test.go, cl\outline\outline.go, cl\stmt.go, cl\typeparams_test.go, load.go, outline.go, x\build\build.go, x\typesutil\check.go
+cl\compile.go, cl\compile_test.go, cl\expr.go, cl\stmt.go
+cl\compile.go, cl\stmt.go
+cmd\make\make_test.go
+.github\workflows\go.yml, Makefile, all.bash, all.bat, cmd\internal\help\help.go, cmd\make\make.go, cmd\make\make_test.go, make.bash, make.bat
+cl/expr.go, cl/recorder.go, x/typesutil/info_test.go
+go.mod, go.sum
+cmd\internal\install\install.go, go.mod, go.sum
+cmd/internal/install/install.go, go.mod, go.sum
+cmd/internal/install/install.go, go.mod, go.sum
+parser\interface.go, x\typesutil\check.go
+parser/interface.go, x/typesutil/check.go
+go.mod, go.sum
+x/typesutil/check_test.go, x/typesutil/exprstring_test.go, x/typesutil/imp_test.go, x/typesutil/info_test.go
+cl/compile.go, cl/expr.go, cl/func_type_and_var.go, cl/internal/typesutil/api.go, cl/internal/typesutil/api_test.go, x/typesutil/info_test.go
+cl/stmt.go
+cl/compile_spx_test.go, cl/expr.go, cl/internal/spx/pkg/pkg.go, cl/internal/spx/sprite.go
+cmd\internal\clean\clean.go, gengo.go
+cmd/internal/clean/clean.go, gengo.go
+cmd\internal\env\env.go, x\gocmd\gocmd.go
+cmd/internal/env/env.go, x/gocmd/gocmd.go
+cl\compile.go, x\typesutil\check.go
+cl/compile.go, cl/compile_test.go, cl/stmt.go, load.go
+go.mod, go.sum
+cl/compile_test.go, cl/stmt.go
+x\fakenet\conn.go, x\jsonrpc2\jsonrpc2test\jsonrpc2_test.go, x\jsonrpc2\jsonrpc2test\pipe.go, x\jsonrpc2\stdio\server.go, x\jsonrpc2\stdio\stdio.go
+x/fakenet/conn.go, x/jsonrpc2/jsonrpc2test/jsonrpc2_test.go, x/jsonrpc2/jsonrpc2test/pipe.go, x/jsonrpc2/stdio/jsonrpc2_test.go, x/jsonrpc2/stdio/server.go, x/jsonrpc2/stdio/stdio.go, x/jsonrpc2/stdio/stdio_test.go
+cl/compile_test.go, cl/stmt.go, load.go, x/fakenet/conn.go, x/jsonrpc2/jsonrpc2test/jsonrpc2_test.go, x/jsonrpc2/jsonrpc2test/pipe.go, x/jsonrpc2/stdio/jsonrpc2_test.go, x/jsonrpc2/stdio/server.go, x/jsonrpc2/stdio/stdio.go, x/jsonrpc2/stdio/stdio_test.go
+go.mod
+go.mod
+cl/compile.go, cl/compile_test.go
+cl/compile.go, cl/expr.go, cl/func_type_and_var.go, cl/internal/typesutil/api.go, cl/internal/typesutil/api_test.go, cl/recorder.go, x/typesutil/info_test.go
+gengo.go
+README.md
+README.md, cl/internal/typesutil/api.go, cl/internal/typesutil/api_test.go, cl/recorder.go, go.mod, x/typesutil/info_test.go
+cl/stmt.go, x/typesutil/info_test.go
+cl\stmt.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/expr.go, cl/func_type_and_var.go, cl/internal/spx/pkg/pkg.go, cl/internal/spx/sprite.go, cl/internal/typesutil/api.go, cl/internal/typesutil/api_test.go, cl/stmt.go, cmd/internal/clean/clean.go, cmd/internal/env/env.go, gengo.go, go.mod, go.sum, load.go, x/gocmd/gocmd.go, x/typesutil/check_test.go, x/typesutil/exprstring_test.go, x/typesutil/imp_test.go, x/typesutil/info_test.go
+x/typesutil/check.go, x/typesutil/internal/typesutil/types.go
+x\typesutil\check.go
+x\typesutil\check.go, x\typesutil\internal\typesutil\types.go
+cl\outline\cl\compile.go, cl\outline\cl\expr.go, cl\outline\cl\func_type_and_var.go, cl\outline\cl\typeparams_test.go, cl\typeparams_test.go, go.mod, go.sum
+cl\outline\cl\compile_test.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/outline/cl/_walk/walk.go, cl/outline/cl/builtin.go, cl/outline/cl/builtin_test.go, cl/outline/cl/c.go, cl/outline/cl/classfile.go, cl/outline/cl/compile.go, cl/outline/cl/compile_c2go_test.go, cl/outline/cl/compile_spx_test.go, cl/outline/cl/compile_test.go, cl/outline/cl/error_msg_test.go, cl/outline/cl/expr.go, cl/outline/cl/func_type_and_var.go, cl/outline/cl/stmt.go, cl/outline/cl/typeparams_test.go, cl/outline/cl/types_go117.go, cl/outline/cl/types_go118.go, cl/outline/outline.go, cl/stmt.go, cl/typeparams_test.go, cmd/internal/doc/doc.go, go.mod, go.sum, outline.go
+cmd/internal/gengo/go.go, gengo.go, imp.go, tidy.go
+cmd/internal/gengo/go.go, gengo.go, go.mod, go.sum, imp.go, tidy.go
+cmd/internal/gengo/go.go, gengo.go, go.mod, go.sum, tidy.go
+cl/error_msg_test.go, cl/expr.go
+cmd/internal/gengo/go.go, gengo.go, imp.go, tidy.go
+gengo.go, go.mod, go.sum
+cl/classfile.go
+cl/outline/cl/classfile.go
+cmd\internal\gengo\go.go, gengo.go, imp.go
+cmd/internal/gengo/go.go, gengo.go, imp.go
+gengo.go
+cl/compile_spx_test.go, cl/internal/spx/sprite.go, cl/outline/cl/compile_spx_test.go, cmd/internal/gengo/go.go, gengo.go, go.mod, go.sum, imp.go
+go.mod, go.sum
+cl/compile_spx_test.go, cl/internal/spx/sprite.go, cl/outline/cl/compile_spx_test.go, go.mod, go.sum
+go.mod, go.sum
+cl/compile_spx_test.go, cl/internal/spx/game.go, cl/internal/spx/pkg/pkg.go, cl/internal/spx/sprite.go, cl/outline/cl/compile_spx_test.go, go.mod, go.sum
+ast\ast.go, env\version.go, parser\parser.go
+env\build.go, env\path.go, env\path_test.go, env\sys_others.go, env\sys_plan9.go, env\sys_windows.go, env\version.go, env\version_test.go
+env\gop_nonwindows.go, env\sys_others.go, env\sys_plan9.go, env\sys_windows.go, env\version.go
+ast/ast.go, cl/compile_spx_test.go, cl/internal/spx/game.go, cl/internal/spx/pkg/pkg.go, cl/internal/spx/sprite.go, cl/outline/cl/compile_spx_test.go, env/build.go, env/gop_nonwindows.go, env/path.go, env/path_test.go, env/sys_windows.go, env/version.go, env/version_test.go, go.mod, go.sum, parser/parser.go
+x\typesutil\check.go, x\typesutil\eval.go, x\typesutil\typesutil.go
+cl\compile.go, cl\stmt.go, go.mod, load.go, outline.go, x\c2go\c2go.go, x\typesutil\check.go, x\typesutil\typesutil.go
+go.mod, go.sum
+.github\workflows\go.yml, README.md, doc\docs.md
+cl\compile_spx_test.go, cl\compile_test.go, cl\recorder_test.go
+cl\func_type_and_var.go, cl\typeparams.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/outline/cl/_walk/walk.go, cl/outline/cl/builtin.go, cl/outline/cl/builtin_test.go, cl/outline/cl/c.go, cl/outline/cl/classfile.go, cl/outline/cl/compile.go, cl/outline/cl/compile_c2go_test.go, cl/outline/cl/compile_spx_test.go, cl/outline/cl/compile_test.go, cl/outline/cl/error_msg_test.go, cl/outline/cl/expr.go, cl/outline/cl/func_type_and_var.go, cl/outline/cl/stmt.go, cl/outline/cl/typeparams_test.go, cl/outline/cl/types_go117.go, cl/outline/cl/types_go118.go, cl/outline/outline.go, cl/stmt.go, cl/typeparams_test.go, cmd/internal/doc/doc.go, go.mod, go.sum, outline.go
+cl\outline\cl\typeparams_test.go
+cl\outline\cl\compile.go, cl\outline\cl\func_type_and_var.go, cl\outline\cl\typeparams_test.go, cl\outline\cl\types_go117.go, cl\outline\cl\types_go118.go, cl\typeparams_test.go
+cl\outline\cl\compile_test.go
+cl/outline/outline.go, cmd/internal/doc/doc.go
+cl\outline\outline.go, cmd\internal\doc\doc.go
+cl/outline/outline.go, cmd/internal/doc/doc.go
+cl\outline\outline.go
+cl/outline/outline.go
+ast\ast.go, ast\filter.go, cl\compile.go, parser\parser.go, parser\parsertest\parsertest.go, printer\nodes.go, printer\printer.go, x\format\gopstyle.go
+ast/ast.go, ast/filter.go, cl/compile.go, parser/parser.go, parser/parsertest/parsertest.go, printer/nodes.go, printer/printer.go, x/format/gopstyle.go
+cl\outline\cl\_walk\walk.go, cl\outline\cl\builtin.go, cl\outline\cl\c.go, cl\outline\cl\classfile.go, cl\outline\cl\compile.go, cl\outline\cl\expr.go, cl\outline\cl\func_type_and_var.go, cl\outline\cl\stmt.go, cl\outline\cl\types_go118.go, cl\outline\outline.go, cmd\internal\doc\doc.go, outline.go
+cl\outline\cl\builtin_test.go, cl\outline\cl\compile_c2go_test.go, cl\outline\cl\compile_spx_test.go, cl\outline\cl\compile_test.go, cl\outline\cl\error_msg_test.go
+cl\outline\cl\types_go117.go
+cl/outline/cl/_walk/walk.go, cl/outline/cl/builtin.go, cl/outline/cl/builtin_test.go, cl/outline/cl/c.go, cl/outline/cl/classfile.go, cl/outline/cl/compile.go, cl/outline/cl/compile_c2go_test.go, cl/outline/cl/compile_spx_test.go, cl/outline/cl/compile_test.go, cl/outline/cl/error_msg_test.go, cl/outline/cl/expr.go, cl/outline/cl/func_type_and_var.go, cl/outline/cl/stmt.go, cl/outline/cl/types_go117.go, cl/outline/cl/types_go118.go, cl/outline/outline.go, cmd/internal/doc/doc.go, outline.go
+cl\outline\cl\compile.go, cl\outline\cl\compile_spx_test.go, cl\outline\cl\compile_test.go, cl\outline\cl\error_msg_test.go, cl\outline\cl\func_type_and_var.go
+cl\outline\cl\compile.go, cl\outline\cl\stmt.go
+cl\outline\cl\expr.go
+.github/workflows/go.yml, README.md, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/func_type_and_var.go, cl/recorder_test.go, cl/stmt.go, cl/typeparams.go, cl/types_go117.go, doc/docs.md, go.mod, go.sum, load.go, outline.go, x/c2go/c2go.go, x/typesutil/check.go, x/typesutil/eval.go, x/typesutil/typesutil.go
+cl\outline\cl\compile.go, cl\outline\cl\compile_test.go
+cl\outline\cl\compile.go, cl\outline\cl\compile_test.go, cl\outline\cl\func_type_and_var.go
+cl\outline\cl\compile.go, cl\outline\cl\compile_test.go
+cl\outline\cl\compile.go, cl\outline\cl\compile_test.go, cl\outline\cl\func_type_and_var.go
+cl\outline\cl\compile.go, cl\outline\cl\compile_test.go
+cl\outline\cl\compile_spx_test.go
+cl\compile.go, cl\outline\cl\compile.go, cl\outline\cl\compile_test.go, cl\stmt.go
+cl\compile.go, cl\outline\cl\compile.go, cl\outline\cl\compile_test.go, cl\outline\cl\func_type_and_var.go
+cl\outline\cl\compile.go, cl\outline\cl\compile_test.go, cl\outline\cl\error_msg_test.go
+cl\compile_test.go
+cl\compile.go, cl\compile_test.go
+cl\compile_test.go
+cl\compile_spx_test.go
+cl\outline\cl\compile.go, cl\outline\cl\error_msg_test.go, cl\outline\cl\func_type_and_var.go, cl\outline\cl\types_go117.go, cl\outline\cl\types_go118.go
+go.mod, go.sum
+cl\outline\cl\compile.go
+go.mod, x\typesutil\check.go
+go.sum
+load.go
+cl/compile.go, cl/expr.go, cl/func_type_and_var.go, go.mod, go.sum
+cl/compile.go, cl/compile_c2go_test.go, cl/compile_spx_test.go, cl/compile_test.go, cl/expr.go, cl/func_type_and_var.go, cl/outline/cl/compile_spx_test.go, cl/outline/cl/compile_test.go, cl/outline/cl/typeparams_test.go, cl/typeparams_test.go, go.mod, go.sum, x/build/_testdata/hello/hello.expect, x/build/_testdata/multi/multi.expect, x/build/_testdata/pkg/pkg.expect, x/build/build_test.go
+ast\ast.go, ast\walk.go, parser\parser.go
+ast/ast.go, ast/walk.go, cl/compile_c2go_test.go, cl/compile_spx_test.go, cl/compile_test.go, cl/outline/cl/compile_spx_test.go, cl/outline/cl/compile_test.go, cl/outline/cl/typeparams_test.go, cl/typeparams_test.go, go.mod, go.sum, parser/parser.go, x/build/_testdata/hello/hello.expect, x/build/_testdata/multi/multi.expect, x/build/_testdata/pkg/pkg.expect, x/build/build_test.go
+cl\compile.go, cl\stmt.go, go.mod, go.sum
+cl/compile.go, cl/compile_c2go_test.go, cl/compile_spx_test.go, cl/compile_test.go, cl/outline/cl/compile_spx_test.go, cl/outline/cl/compile_test.go, cl/outline/cl/typeparams_test.go, cl/stmt.go, cl/typeparams_test.go, go.mod, go.sum, x/build/_testdata/hello/hello.expect, x/build/_testdata/multi/multi.expect, x/build/_testdata/pkg/pkg.expect, x/build/build_test.go
+cl/compile.go, cl/stmt.go, go.mod, go.sum
+parser/_instance/instance5/cmd.gop, parser/_instance/instance5/parser.expect, parser/parser.go
+cl\expr.go, cl\stmt.go
+cl\stmt.go
+cl\builtin_test.go
+cl/builtin_test.go, cl/expr.go, cl/stmt.go
+cl/typeparams_test.go, go.mod, go.sum
+cl/compile.go, cl/error_msg_test.go, cl/func_type_and_var.go, cl/outline/cl/compile.go, cl/outline/cl/error_msg_test.go, cl/outline/cl/func_type_and_var.go, cl/typeparams_test.go, go.mod, go.sum
+go.mod, go.sum
+cl\compile.go
+cl\expr.go
+go.mod, go.sum
+cl/compile.go, cl/error_msg_test.go, cl/expr.go, cl/func_type_and_var.go, cl/outline/cl/compile.go, cl/outline/cl/error_msg_test.go, cl/outline/cl/func_type_and_var.go, cl/typeparams_test.go, go.mod, go.sum
+cl/expr.go, go.mod, go.sum
+cl\func_type_and_var.go
+cl\compile.go, cl\func_type_and_var.go
+cl/compile.go, cl/func_type_and_var.go
+x\typesutil\check.go, x\typesutil\internal\typesutil\types.go
+cmd\gopdecl\gopdecl.go
+cmd/gopdecl/gopdecl.go, x/types/load.go, x/typesutil/check.go, x/typesutil/internal/typesutil/types.go
+cl\compile.go, cl\outline\cl\compile.go, cl\outline\outline.go, cmd\internal\doc\doc.go, x\typesutil\gopinfo.go
+cl\compile.go, go.mod, go.sum
+cl/compile.go, cl/outline/cl/compile.go, cl/outline/outline.go, cmd/internal/doc/doc.go, go.mod, go.sum, x/typesutil/gopinfo.go
+build_install_run.go
+cl/compile.go, cl/error_msg_test.go, cl/func_type_and_var.go, cl/outline/cl/compile.go, cl/outline/cl/error_msg_test.go, cl/outline/cl/func_type_and_var.go, cl/typeparams_test.go, go.mod, go.sum
+cl\outline\outline.go
+cl\compile.go, cl\expr.go, cl\func_type_and_var.go
+cl\expr.go, x\typesutil\gopinfo.go
+go.mod, go.sum, load.go, x/typesutil/check.go
+cl/error_msg_test.go, cl/outline/cl/error_msg_test.go, go.mod, go.sum
+cl\builtin.go, cl\c.go, cl\compile.go, cl\func_type_and_var.go, cl\stmt.go, x\typesutil\check.go, x\typesutil\gopinfo.go
+x\build\build.go, x\build\build_test.go
+cmd\internal\gopfmt\fmt.go
+cl/builtin.go, cl/c.go, cl/compile.go, cl/func_type_and_var.go, cl/stmt.go, x/build/build.go, x/build/build_test.go, x/typesutil/check.go, x/typesutil/gopinfo.go
+cl/builtin.go, cl/c.go, cl/compile.go, cl/func_type_and_var.go, cl/stmt.go, cmd/internal/gopfmt/fmt.go, x/build/build.go, x/build/build_test.go, x/typesutil/check.go, x/typesutil/gopinfo.go
+cl\compile.go
+cl/builtin.go, cl/c.go, cl/compile.go, cl/func_type_and_var.go, cl/stmt.go, x/build/build.go, x/build/build_test.go, x/typesutil/check.go, x/typesutil/gopinfo.go
+cl/compile.go
+ast\fromgo\gopast.go, cl\builtin_test.go, cl\compile.go, cl\expr.go, cl\func_type_and_var.go, cl\typeparams.go, go.mod, go.sum, x\typesutil\gopinfo.go
+ast\fromgo\gopast_test.go
+ast/fromgo/gopast.go, ast/fromgo/gopast_test.go, cl/builtin_test.go, cl/compile.go, cl/expr.go, cl/func_type_and_var.go, cl/typeparams.go, go.mod, go.sum, x/typesutil/gopinfo.go
+ast/walk.go
+cl/expr.go, parser/interface.go, parser/parser.go, parser/parser_gop.go, parser/parser_test.go, parser/parserdir_test.go, x/typesutil/gopinfo.go
+ast\walk.go, cl\compile.go
+ast/walk.go, cl/compile.go, x/typesutil/gopinfo.go
+cl\compile.go, cl\func_type_and_var.go
+cl\compile.go, cl\compile_test.go
+cl/compile.go, cl/func_type_and_var.go
+cl\compile.go, cl\expr.go, cl\func_type_and_var.go
+cl/compile.go, cl/compile_test.go, cl/expr.go, cl/func_type_and_var.go
+ast\ast.go, cl\func_type_and_var.go, cl\typeparams.go
+ast/ast.go, cl/func_type_and_var.go, cl/typeparams.go
+parser\parser.go
+parser/parser.go
+parser\interface.go, parser\parser.go, parser\parser_gop.go, parser\parser_test.go, parser\parserdir_test.go
+parser\interface.go, parser\parser_gop.go, parser\parserdir_test.go
+parser\interface.go, parser\parser_test.go, parser\parserdir_test.go
+parser\parser_test.go
+x\typesutil\gopinfo.go
+gengo.go
+README.md
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/func_type_and_var.go, parser/_testdata/gopxtest/bar.gopx, parser/_testdata/gopxtest/parser.expect, parser/interface.go, parser/parser.go, parser/parser_gop.go, parser/parser_test.go
+.gitignore, builtin\ng\uint128.go
+.gitignore, builtin/ng/uint128.go
+go.mod, go.sum
+builtin\big\big.go, builtin\ng\uint128.go, cl\builtin.go, cl\compile_test.go, go.mod, go.sum
+builtin/big/big.go, builtin/ng/uint128.go, cl/builtin.go, cl/compile_test.go, go.mod, go.sum
+builtin\ng\int128.go, builtin\ng\uint128.go, cl\builtin.go, cl\compile_test.go
+builtin/ng/int128.go, builtin/ng/uint128.go, cl/builtin.go, cl/compile_test.go
+printer\gop_test.go
+printer\gop_test.go
+printer/gop_test.go
+builtin\ng\uint128.go, cl\run_test.go
+builtin/ng/uint128.go, cl/run_test.go
+builtin\ng\_big.gop, builtin\ng\big.go, builtin\ng\uint128.go, cl\builtin.go, cl\compile_test.go, cl\run_test.go
+builtin/big/big.go, builtin/ng/_big.gop, builtin/ng/big.go, builtin/ng/uint128.go, cl/builtin.go, cl/compile_test.go, cl/run_test.go
+.gitignore, builtin/big/big.go, cl/builtin.go, cl/compile_test.go
+README.md, builtin\ng\uint128.go, cl\run_test.go, go.mod, go.sum
+builtin\ng\big.go, builtin\ng\uint128.go, cl\run_test.go, go.mod, go.sum
+builtin\ng\big.go, builtin\ng\uint128.go, cl\run_test.go
+builtin/ng/big.go, builtin/ng/uint128.go, cl/run_test.go, go.mod, go.sum
+cl\run_test.go
+builtin\ng\int128.go, builtin\ng\uint128.go, cl\run_test.go
+builtin/ng/int128.go, builtin/ng/uint128.go, cl/run_test.go
+.gitignore, README.md, VERSION, ast/ast.go, ast/gopq/gop_query.go, ast/resolve.go, ast/togo/goast.go, builtin/big.go, builtin/ng/_big.gop, builtin/ng/big.go, builtin/ng/int128.go, builtin/ng/uint128.go, builtin/range.go, cl/_packages.go, cl/builtin.go, cl/builtin_test.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/expr.go, cl/func_type_and_var.go, cl/run_test.go, cl/stmt.go, cmd/gopdecl/goenv.go, cmd/gopdecl/gopdecl.go, cmd/internal/build/build.go, cmd/internal/run/run.go, go.mod, go.sum, parser/_testdata/cmdlinestyle4/cmd4.gop, parser/_testdata/cmdlinestyle4/parser.expect, parser/parser.go, parser/parser_gop.go, parser/parsertest/memfs.go, printer/gop_test.go, x/gengo/gengo.go, x/gopmod/module.go, x/gopproj/gopfiles.go, x/gopproj/gopproj.go, x/gopproj/projctx.go
+VERSION
+builtin\ng\big.go, builtin\ng\int128.go, builtin\ng\uint128.go, cl\compile.go, cl\run_test.go
+builtin\ng\big.go, builtin\ng\int128.go, builtin\ng\uint128.go, cl\run_test.go
+builtin\ng\big.go, builtin\ng\int128.go, builtin\ng\uint128.go, cl\run_test.go
+README.md, builtin\ng\big.go, builtin\ng\uint128.go, cl\expr.go, cl\run_test.go
+go.mod, go.sum
+README.md, builtin/ng/big.go, builtin/ng/int128.go, builtin/ng/uint128.go, cl/compile.go, cl/expr.go, cl/run_test.go, go.mod, go.sum
+README.md, builtin/ng/uint128.go, cl/run_test.go, go.mod, go.sum
+README.md, VERSION, builtin/ng/big.go, builtin/ng/int128.go, builtin/ng/uint128.go, cl/compile.go, cl/expr.go, cl/run_test.go, go.mod, go.sum
+.gitignore, builtin\big\big.go, cl\builtin.go, cl\compile_test.go
+builtin\big\_big.gop, builtin\big\big.go, builtin\range.go, cl\builtin.go, cl\compile_test.go
+.gitignore, cl/compile_spx_test.go, cl/compile_test.go, go.mod, go.sum
+cmd\gopdecl\goenv.go, cmd\gopdecl\gopdecl.go
+cmd/gopdecl/goenv.go, cmd/gopdecl/gopdecl.go
+ast\ast.go, ast\gopq\gop_query.go, ast\resolve.go, cmd\gopdecl\gopdecl.go, parser\parser_gop.go, parser\parsertest\memfs.go, printer\gop_test.go, x\gopmod\module.go
+ast/ast.go, ast/gopq/gop_query.go, ast/resolve.go, cmd/gopdecl/gopdecl.go, parser/parser_gop.go, parser/parsertest/memfs.go, printer/gop_test.go, x/gopmod/module.go
+ast\togo\goast.go, cmd\gopdecl\gopdecl.go
+ast\togo\goast.go
+ast/togo/goast.go, cmd/gopdecl/gopdecl.go
+ast\togo\goast.go
+ast/togo/goast.go
+ast\togo\goast.go
+ast\togo\goast.go
+ast\togo\goast.go, cmd\gopdecl\gopdecl.go
+ast/togo/goast.go, cmd/gopdecl/gopdecl.go
+builtin/big/_big.gop, builtin/big/big.go, builtin/range.go, cl/builtin.go, cl/compile_test.go
+ast\togo\goast.go
+ast\togo\goast.go, cmd\gopdecl\gopdecl.go
+ast/togo/goast.go, cmd/gopdecl/gopdecl.go
+ast\togo\goast.go, cmd\gopdecl\goenv.go, cmd\gopdecl\gopdecl.go
+go.mod
+cmd\gopdecl\gopdecl.go
+ast/togo/goast.go, cmd/gopdecl/goenv.go, cmd/gopdecl/gopdecl.go, go.mod
+cl\builtin_test.go, cl\compile_spx_test.go, cl\compile_test.go, go.mod, go.sum, x\gengo\gengo.go, x\gopproj\gopfiles.go
+cl/builtin_test.go, cl/compile_spx_test.go, cl/compile_test.go, go.mod, go.sum, x/gengo/gengo.go, x/gopproj/gopfiles.go
+README.md
+README.md
+README.md
+README.md
+cmd\internal\build\build.go
+cmd/internal/build/build.go
+ast/togo/goast.go
+go.mod, go.sum
+go.mod, go.sum
+cl\compile.go, cl\compile_spx_test.go, cl\compile_test.go, cl\run_test.go, go.mod, go.sum, x\gengo\gengo.go, x\gopproj\gopfiles.go
+cl\builtin.go, cl\builtin_test.go, cl\compile.go, cl\compile_test.go, load.go
+go.mod, go.sum
+go.mod
+cl/builtin.go, cl/builtin_test.go, cl/compile.go, cl/compile_test.go, go.mod, go.sum, load.go
+go.mod, go.sum
+gengo.go, load.go, x\gocmd\gocmd.go, x\gocmd\run.go, x\gopenv\env.go
+gengo.go, load.go, x/gocmd/gocmd.go, x/gocmd/run.go, x/gopenv/env.go
+cmd\internal\gengo\go.go, gengo.go, load.go
+cmd\internal\gengo\go.go, gengo.go, load.go
+load.go
+cmd/internal/gengo/go.go, gengo.go, load.go
+x\gocmd\build_install.go, x\gocmd\gocmd.go, x\gocmd\run.go
+x/gocmd/build_install.go, x/gocmd/gocmd.go, x/gocmd/run.go
+build_install.go, cmd\internal\gengo\go.go, cmd\internal\install\install.go, gengo.go, x\gocmd\build_install.go, x\gocmd\gocmd.go, x\gocmd\run.go
+README.md, cmd/internal/gengo/go.go, gengo.go, load.go, testdata/mixgo/a.go, testdata/mixgo/b.gop
+cmd\internal\build\build.go, x\gocmd\gocmd.go
+build_install.go, cmd\internal\build\build.go, cmd\internal\gengo\go.go, cmd\internal\install\install.go, gengo.go, load.go
+build_install.go, cmd/internal/build/build.go, cmd/internal/gengo/go.go, cmd/internal/install/install.go, gengo.go, load.go
+build_install.go, x\gocmd\build_install.go, x\gocmd\gocmd.go, x\gocmd\run.go
+build_install_run.go, cmd\internal\run\run.go, x\gocmd\run.go
+build_install_run.go, cmd/internal/run/run.go, x/gocmd/build_install.go, x/gocmd/gocmd.go, x/gocmd/run.go
+build_install_run.go, cmd\goptestgo\goptestgo.go, cmd\internal\run\run.go
+cmd\goptestgo\goptestgo.go
+cmd\goptestgo\goptestgo.go
+build_install_run.go, cl\builtin_test.go, cl\compile_spx_test.go, cmd\gop\main.go, cmd\internal\deps\deps.go, cmd\internal\list\list.go, cmd\internal\run\run.go, cmd\internal\test\test.go, x\gocmd\build_install.go
+build_install_run.go
+go.mod, go.sum
+build_install_run.go, cl/builtin_test.go, cl/compile_spx_test.go, cmd/gop/main.go, cmd/goptestgo/goptestgo.go, cmd/internal/deps/deps.go, cmd/internal/list/list.go, cmd/internal/run/run.go, cmd/internal/test/test.go, go.mod, go.sum, x/gengo/gengo.go, x/gocmd/build_install.go, x/gopmod/classfile.go, x/gopmod/godeps.go, x/gopmod/gopdeps.go, x/gopmod/module.go, x/gopproj/gocmd.go, x/gopproj/gofile.go, x/gopproj/gopfiles.go, x/gopproj/gopproj.go, x/gopproj/projctx.go
+build_install_run.go, cl/builtin_test.go, cl/compile_spx_test.go, cmd/gop/main.go, cmd/goptestgo/goptestgo.go, cmd/internal/deps/deps.go, cmd/internal/list/list.go, cmd/internal/run/run.go, cmd/internal/test/test.go, x/gengo/gengo.go, x/gocmd/build_install.go, x/gopmod/classfile.go, x/gopmod/godeps.go, x/gopmod/gopdeps.go, x/gopmod/module.go, x/gopproj/gocmd.go, x/gopproj/gofile.go, x/gopproj/gopfiles.go, x/gopproj/gopproj.go, x/gopproj/projctx.go
+env\goenv.go, env\path_test.go
+build_install.go, cmd/internal/build/build.go, cmd/internal/gengo/go.go, cmd/internal/install/install.go, gengo.go, x/gocmd/build_install.go, x/gocmd/gocmd.go, x/gocmd/run.go
+README.md, cmd\internal\gengo\go.go, gengo.go, load.go, testdata\mixgo\a.go, testdata\mixgo\b.gop
+dummy.go, gengo.go, load.go, x/types/load.go
+gengo.go, load.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/run_test.go, go.mod, go.sum, x/gengo/gengo.go, x/gopproj/gopfiles.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/run_test.go, go.mod, go.sum, x/gengo/gengo.go, x/gopproj/gopfiles.go
+cl\compile.go, cl\compile_spx_test.go, cl\compile_test.go, cl\run_test.go, go.mod, go.sum, x\gengo\gengo.go, x\gopproj\gopfiles.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/run_test.go, go.mod, go.sum, x/gengo/gengo.go, x/gopproj/gopfiles.go
+cl\compile.go, cl\compile_spx_test.go, cl\compile_test.go, cl\run_test.go, go.mod, go.sum, x\gengo\gengo.go, x\gopproj\gopfiles.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/run_test.go, go.mod, go.sum, x/gengo/gengo.go, x/gopproj/gopfiles.go
+cl\compile.go, cmd\internal\gopget\get.go, go.mod, go.sum, x\gengo\gengo.go, x\gopmod\classfile.go, x\gopmod\module.go, x\gopproj\gopproj.go
+cmd\internal\gopget\get.go, cmd\internal\mod\init.go, cmd\internal\mod\tidy.go, x\gopenv\env.go, x\gopmod\classfile.go, x\gopmod\module.go, x\gopproj\gopproj.go
+cl/compile.go, cmd/internal/gopget/get.go, cmd/internal/mod/init.go, cmd/internal/mod/tidy.go, go.mod, go.sum, x/gengo/gengo.go, x/gopenv/env.go, x/gopmod/classfile.go, x/gopmod/module.go, x/gopproj/gopproj.go, x/mod/modfetch/cache.go, x/mod/modfetch/fetch.go, x/mod/modfile/gop_test.go, x/mod/modfile/read.go, x/mod/modfile/read_test.go, x/mod/modfile/rule.go, x/mod/modfile/rule_test.go, x/mod/modload/module.go
+parser\interface.go, parser\parser_gop.go, parser\parserdir_test.go
+parser/interface.go, parser/parser_gop.go, parser/parserdir_test.go
+cmd\gopdecl\gopdecl.go, x\types\load.go
+parser\interface.go, parser\parser_gop.go, parser\parserdir_test.go
+cmd\gopdecl\gopdecl.go
+cmd/gopdecl/goenv.go, cmd/gopdecl/gopdecl.go, parser/interface.go, parser/parser_gop.go, parser/parserdir_test.go, x/types/load.go
+cl\builtin_test.go, cl\compile.go
+cl/builtin_test.go, cl/compile.go
+gengo.go, load.go, x\types\load.go
+cl/builtin_test.go, cl/compile.go, cl/compile_test.go
+cl\builtin_test.go, cl\compile.go, cl\compile_test.go
+cl/compile.go, cl/compile_test.go
+cl\compile.go, cl\compile_test.go
+ast/fromgo/gopast_test.go, cl/builtin_test.go, cl/compile.go, cl/compile_test.go, parser/parsertest/memfs.go
+cl\compile_spx_test.go
+cl\compile_test.go
+cl\compile.go
+ast/fromgo/gopast.go, ast/fromgo/gopast_test.go, ast/togo/goast_test.go
+ast\fromgo\gopast.go, ast\fromgo\gopast_test.go, ast\togo\goast_test.go
+ast/fromgo/gopast.go, ast/fromgo/gopast_test.go, ast/togo/goast.go
+ast\fromgo\gopast.go, ast\fromgo\gopast_test.go, ast\togo\goast.go
+ast\fromgo\gopast.go, ast\togo\goast.go
+ast\fromgo\gopast_test.go, cl\builtin_test.go, cl\compile.go, cl\compile_test.go, parser\parsertest\memfs.go
+cmd\internal\env\env.go
+cl\compile_test.go
+cl\compile_spx_test.go, cl\compile_test.go
+ast/ast.go, ast/filter.go, ast/gopq/gop_query.go, cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/expr.go, cl/internal/gop.mod, cmd/gengo/gen.go, cmd/gop/main.go, cmd/internal/base/gocmd.go, cmd/internal/build/build.go, cmd/internal/deps/deps.go, cmd/internal/gengo/go.go, cmd/internal/install/install.go, cmd/internal/list/list.go, cmd/internal/run/run.go, cmd/internal/test/test.go, env/mod_test.go, env/modtest/gop.mod, go.mod, go.sum, parser/interface.go, parser/parser_gop.go, parser/parserdir_test.go, x/gengo/gengo.go, x/gopmod/classfile.go, x/gopmod/godeps.go, x/gopmod/gopdeps.go, x/gopmod/module.go, x/mod/modfile/gop_test.go, x/mod/modfile/rule.go, x/mod/modload/module.go
+go.mod, go.sum, x\gengo\gengo.go
+go.mod, go.sum, x/gengo/gengo.go
+env\version.go, x\gengo\gengo.go
+cmd\make_test.go
+cmd/make_test.go, env/version.go, go.mod, go.sum, x/gengo/gengo.go
+x\gopproj\gopproj.go, x\gopprojs\proj.go
+cmd\goprun\goprun.go
+cmd\internal\run\run.go
+x\gopprojs\proj_test.go
+cmd/goprun/goprun.go, cmd/internal/run/mod.go, cmd/internal/run/run.go, x/gopproj/gopproj.go, x/gopprojs/proj.go, x/gopprojs/proj_test.go
+cmd/goprun/goprun.go, cmd/internal/run/mod.go, cmd/internal/run/run.go, cmd/make_test.go, env/version.go, go.mod, go.sum, x/gengo/gengo.go, x/gopproj/gopproj.go, x/gopprojs/proj.go, x/gopprojs/proj_test.go
+cmd\internal\build\build.go, cmd\internal\gengo\go.go, cmd\internal\install\install.go, cmd\internal\run\run.go, cmd\internal\test\test.go, x\gengo\gengo.go, x\gopproj\gopproj.go, x\mod\modfetch\fetch.go
+cmd\internal\run\run.go, go.mod, go.sum, x\gengo\gengo.go, x\gopproj\gopproj.go, x\mod\modfetch\cache.go
+env\mod_test.go
+go.mod, go.sum
+cmd/internal/build/build.go, cmd/internal/gengo/go.go, cmd/internal/install/install.go, cmd/internal/run/run.go, cmd/internal/test/test.go, go.mod, go.sum, x/gengo/gengo.go, x/gopproj/gopproj.go, x/mod/modfetch/cache.go, x/mod/modfetch/fetch.go
+cmd\internal\gopget\get.go, x\gopmod\classfile.go, x\gopmod\module.go, x\mod\modfetch\fetch.go
+cmd/internal/gopget/get.go, x/gopmod/classfile.go, x/gopmod/module.go, x/mod/modfetch/fetch.go
+cmd/internal/gopget/get.go, x/gopmod/classfile.go, x/gopmod/module.go, x/mod/modfetch/fetch.go
+cmd\internal\gopget\get.go, go.mod, go.sum, x\mod\modfetch\fetch.go
+go.mod, go.sum, x\mod\modfetch\fetch.go
+cmd/internal/gopget/get.go, go.mod, go.sum, x/mod/modfetch/fetch.go
+cmd/internal/gopget/get.go, go.mod, go.sum, x/mod/modfetch/fetch.go
+VERSION
+VERSION, cmd/internal/gopget/get.go, go.mod, go.sum, x/gopmod/classfile.go, x/gopmod/module.go, x/mod/modfetch/fetch.go
+x\mod\modfetch\fetch.go
+x/mod/modfetch/fetch.go
+VERSION, x/mod/modfetch/fetch.go
+cmd\make.go
+cmd/internal/build/build.go, cmd/internal/gengo/go.go, cmd/internal/install/install.go, cmd/internal/run/run.go, cmd/internal/test/test.go, go.mod, go.sum, x/gengo/gengo.go, x/gopproj/gopproj.go, x/mod/modfetch/cache.go, x/mod/modfetch/fetch.go
+cmd\make.go
+env\mod_test.go, env\modtest\gop.mod
+ast/ast.go, ast/filter.go, ast/gopq/gop_query.go, builtin/_big.gop, cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/expr.go, cl/internal/gop.mod, cmd/gengo/gen.go, cmd/gop/main.go, cmd/internal/base/gocmd.go, cmd/internal/build/build.go, cmd/internal/deps/deps.go, cmd/internal/gengo/go.go, cmd/internal/install/install.go, cmd/internal/list/list.go, cmd/internal/run/run.go, cmd/internal/test/test.go, go.mod, go.sum, parser/interface.go, parser/parser_gop.go, parser/parserdir_test.go, x/gengo/gengo.go, x/gopmod/classfile.go, x/gopmod/godeps.go, x/gopmod/gopdeps.go, x/gopmod/module.go, x/mod/modfile/gop_test.go, x/mod/modfile/rule.go, x/mod/modload/module.go
+x\gengo\gengo.go
+x\gengo\gengo.go, x\gopmod\module.go, x\mod\modfetch\cache.go, x\mod\modfile\rule.go, x\mod\modload\module.go
+cl\compile.go
+cmd\gengo\gen.go
+cmd\internal\run\run.go, x\gopproj\gopfiles.go
+cmd\internal\mod\download.go, cmd\internal\mod\tidy.go, x\gengo\gengo.go, x\mod\modfetch\fetch.go, x\mod\modfile\rule.go, x\mod\modload\module.go
+x\mod\modload\module.go
+cmd\internal\mod\download.go, cmd\internal\mod\init.go, cmd\internal\mod\tidy.go
+cmd\internal\modload\modload.go, x\gopmod\classfile.go
+x\mod\modfile\gop_test.go, x\mod\modfile\rule.go
+cl/_packages.go, cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cmd/gengo/gen.go, cmd/gop/main.go, cmd/goprun/goprun.go, cmd/internal/base/gocmd.go, cmd/internal/build/build.go, cmd/internal/deps/deps.go, cmd/internal/env/env.go, cmd/internal/gengo/go.go, cmd/internal/gopget/get.go, cmd/internal/mod/download.go, cmd/internal/mod/init.go, cmd/internal/mod/mod.go, cmd/internal/mod/tidy.go, cmd/internal/modload/classfile.go, cmd/internal/modload/modload.go, cmd/internal/run/mod.go, cmd/internal/run/run.go, cmd/internal/search/search.go, cmd/internal/test/test.go, cmd/internal/version/ver.go, go.mod, go.sum, parser/parser_gop.go, parser/parserdir_test.go, x/gengo/gengo.go, x/gopmod/classfile.go, x/gopmod/godeps.go, x/gopmod/gopdeps.go, x/gopmod/module.go, x/gopproj/gocmd.go, x/gopproj/gofile.go, x/gopproj/gopfiles.go, x/gopproj/gopproj.go, x/gopproj/projctx.go, x/gopprojs/proj.go, x/gopprojs/proj_test.go, x/mod/internal/lazyregexp/lazyregexp.go, x/mod/modfetch/cache.go, x/mod/modfetch/fetch.go, x/mod/modfetch/file.go, x/mod/modfile/gop_test.go, x/mod/modfile/rule.go, x/mod/modload/module.go
+cl\builtin_test.go, cl\classfile.go, cl\compile.go, cl\compile_spx_test.go, cl\compile_test.go, cl\error_msg_test.go, cl\packages.go, cmd\gengo\gen.go, cmd\gop\main.go, cmd\goprun\goprun.go, cmd\internal\base\gocmd.go, cmd\internal\build\build.go, cmd\internal\env\env.go, cmd\internal\gengo\go.go, cmd\internal\mod\download.go, cmd\internal\mod\init.go, cmd\internal\mod\mod.go, cmd\internal\mod\tidy.go, cmd\internal\modload\classfile.go, cmd\internal\modload\modload.go, cmd\internal\run\mod.go, cmd\internal\run\run.go, cmd\internal\search\search.go, cmd\internal\test\test.go, cmd\internal\version\ver.go, go.mod, go.sum, parser\parser_gop.go, parser\parserdir_test.go, x\gopmod\gocmd.go, x\gopmod\gofile.go, x\gopmod\gopfiles.go, x\gopmod\gopmod.go, x\gopmod\gopproj.go, x\gopproj\proj.go, x\gopproj\proj_test.go, x\mod\internal\lazyregexp\lazyregexp.go, x\mod\modfetch\cache.go, x\mod\modfetch\fetch.go, x\mod\modfetch\file.go, x\mod\modfile\gop_test.go, x\mod\modfile\rule.go
+cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/packages.go, cmd/gengo/gen.go, cmd/gop/main.go, cmd/goprun/goprun.go, cmd/internal/base/gocmd.go, cmd/internal/build/build.go, cmd/internal/deps/deps.go, cmd/internal/env/env.go, cmd/internal/gengo/go.go, cmd/internal/gopget/get.go, cmd/internal/mod/download.go, cmd/internal/mod/init.go, cmd/internal/mod/mod.go, cmd/internal/mod/tidy.go, cmd/internal/modload/classfile.go, cmd/internal/modload/modload.go, cmd/internal/run/mod.go, cmd/internal/run/run.go, cmd/internal/search/search.go, cmd/internal/test/test.go, cmd/internal/version/ver.go, go.mod, go.sum, parser/parser_gop.go, parser/parserdir_test.go, x/gengo/gengo.go, x/gopmod/classfile.go, x/gopmod/gocmd.go, x/gopmod/godeps.go, x/gopmod/gofile.go, x/gopmod/gopdeps.go, x/gopmod/gopfiles.go, x/gopmod/gopmod.go, x/gopmod/gopproj.go, x/gopmod/module.go, x/gopproj/proj.go, x/gopproj/proj_test.go, x/mod/internal/lazyregexp/lazyregexp.go, x/mod/modfetch/cache.go, x/mod/modfetch/fetch.go, x/mod/modfetch/file.go, x/mod/modfile/gop_test.go, x/mod/modfile/rule.go, x/mod/modload/module.go
+ast\ast.go, ast\filter.go, ast\gopq\gop_query.go, parser\interface.go, parser\parser_gop.go, parser\parserdir_test.go, x\gengo\gengo.go, x\gopmod\classfile.go
+ast/ast.go, ast/filter.go, ast/gopq/gop_query.go, builtin/_big.gop, cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/expr.go, cl/internal/gop.mod, cmd/gengo/gen.go, cmd/gop/main.go, cmd/internal/base/gocmd.go, cmd/internal/build/build.go, cmd/internal/deps/deps.go, cmd/internal/gengo/go.go, cmd/internal/install/install.go, cmd/internal/list/list.go, cmd/internal/run/run.go, cmd/internal/test/test.go, go.mod, go.sum, parser/interface.go, parser/parser_gop.go, parser/parserdir_test.go, x/gengo/gengo.go, x/gopmod/classfile.go, x/gopmod/godeps.go, x/gopmod/gopdeps.go, x/gopmod/module.go, x/mod/modfile/gop_test.go, x/mod/modfile/rule.go, x/mod/modload/module.go
+ast\ast.go, ast\filter.go, cl\builtin_test.go, cl\classfile.go, cl\compile.go, cl\compile_spx_test.go, cl\compile_test.go, cl\error_msg_test.go, cl\expr.go, parser\parser_gop.go, x\gopmod\classfile.go
+cmd\internal\base\gocmd.go, cmd\internal\build\build.go, cmd\internal\gengo\go.go, cmd\internal\install\install.go, cmd\internal\run\run.go, cmd\internal\test\test.go, x\gengo\gengo.go
+cmd\gop\main.go, cmd\internal\deps\deps.go, cmd\internal\list\list.go, go.mod, go.sum, x\gengo\gengo.go, x\gopmod\module.go, x\mod\modfile\gop_test.go, x\mod\modfile\rule.go, x\mod\modload\module.go
+cmd\internal\build\build.go, cmd\internal\deps\deps.go, cmd\internal\gengo\go.go, cmd\internal\install\install.go, cmd\internal\list\list.go, cmd\internal\test\test.go, x\gengo\gengo.go, x\gopmod\module.go
+x\gopmod\module.go
+x\gengo\gengo.go
+builtin\_big.gop, x\gengo\gengo.go, x\gopmod\module.go, x\mod\modfile\gop_test.go, x\mod\modfile\rule.go
+go.mod, go.sum, x\gengo\gengo.go
+x\gengo\gengo.go
+x\gengo\gengo.go, x\gopmod\godeps.go, x\gopmod\gopdeps.go, x\gopmod\module.go
+x\gengo\gengo.go, x\gopmod\classfile.go, x\gopmod\module.go
+builtin\_big.gop
+x\gengo\gengo.go
+cl\_packages.go, cl\builtin_test.go, cl\classfile.go, cl\compile.go, cl\compile_spx_test.go, cl\compile_test.go, cl\error_msg_test.go, cmd\gengo\gen.go, cmd\gop\main.go, cmd\goprun\goprun.go, cmd\internal\base\gocmd.go, cmd\internal\build\build.go, cmd\internal\deps\deps.go, cmd\internal\env\env.go, cmd\internal\gengo\go.go, cmd\internal\gopget\get.go, cmd\internal\mod\download.go, cmd\internal\mod\init.go, cmd\internal\mod\mod.go, cmd\internal\mod\tidy.go, cmd\internal\modload\modload.go, cmd\internal\run\mod.go, cmd\internal\run\run.go, cmd\internal\test\test.go, cmd\internal\version\ver.go, go.mod, go.sum, parser\parser_gop.go, parser\parserdir_test.go, x\gengo\gengo.go, x\gopmod\classfile.go, x\gopmod\godeps.go, x\gopmod\gopdeps.go, x\gopmod\module.go, x\gopproj\gocmd.go, x\gopproj\gofile.go, x\gopproj\gopfiles.go, x\gopproj\gopproj.go, x\gopproj\projctx.go, x\gopprojs\proj.go, x\gopprojs\proj_test.go, x\mod\modfetch\cache.go, x\mod\modfetch\fetch.go, x\mod\modfile\gop_test.go, x\mod\modfile\rule.go, x\mod\modload\module.go
+cl/_packages.go, cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cmd/gengo/gen.go, cmd/gop/main.go, cmd/goprun/goprun.go, cmd/internal/base/gocmd.go, cmd/internal/build/build.go, cmd/internal/deps/deps.go, cmd/internal/env/env.go, cmd/internal/gengo/go.go, cmd/internal/gopget/get.go, cmd/internal/mod/download.go, cmd/internal/mod/init.go, cmd/internal/mod/mod.go, cmd/internal/mod/tidy.go, cmd/internal/modload/classfile.go, cmd/internal/modload/modload.go, cmd/internal/run/mod.go, cmd/internal/run/run.go, cmd/internal/search/search.go, cmd/internal/test/test.go, cmd/internal/version/ver.go, go.mod, go.sum, parser/parser_gop.go, parser/parserdir_test.go, x/gengo/gengo.go, x/gopmod/classfile.go, x/gopmod/godeps.go, x/gopmod/gopdeps.go, x/gopmod/module.go, x/gopproj/gocmd.go, x/gopproj/gofile.go, x/gopproj/gopfiles.go, x/gopproj/gopproj.go, x/gopproj/projctx.go, x/gopprojs/proj.go, x/gopprojs/proj_test.go, x/mod/internal/lazyregexp/lazyregexp.go, x/mod/modfetch/cache.go, x/mod/modfetch/fetch.go, x/mod/modfetch/file.go, x/mod/modfile/gop_test.go, x/mod/modfile/rule.go, x/mod/modload/module.go
+cmd\internal\build\build.go, cmd\internal\gengo\go.go, cmd\internal\run\run.go, x\gengo\gengo.go
+cmd\make.go
+cmd\make.go
+VERSION
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+README.md, README_zh.md
+.github/workflows/go.yml, README.md, README_zh.md, cmd/make.go, cmd/make_test.go
+.github/workflows/go.yml, README.md, README_zh.md, VERSION, cmd/make.go, cmd/make_test.go
+x/gopproj/gopfiles.go
+cl/builtin.go, cl/compile_test.go
+cl/builtin.go, cl/compile_test.go, x/gopproj/gopfiles.go
+cl/builtin.go, cl/compile_test.go, cmd/internal/run/run.go, x/gopproj/gopfiles.go, x/gopproj/gopproj.go
+cmd/internal/run/run.go
+cl\expr.go
+cmd\make_test.go
+cl/expr.go
+cl\_packages.go
+cl\expr.go, cl\stmt.go, go.mod, go.sum
+cl/expr.go, cl/stmt.go, go.mod, go.sum
+cl/error_msg_test.go, cl/func_type_and_var.go
+parser/_testdata/cmdlinestyle4/cmd4.gop, parser/_testdata/cmdlinestyle4/parser.expect, parser/parser.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go
+x\gopproj\projctx.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/error_msg_test.go, cl/func_type_and_var.go, parser/_testdata/cmdlinestyle4/cmd4.gop, parser/_testdata/cmdlinestyle4/parser.expect, parser/parser.go, x/gopproj/projctx.go
+cl/compile.go
+go.mod, go.sum
+go.mod, go.sum
+go.mod, go.sum
+go.mod, go.sum
+.gitignore, cl\compile_spx_test.go, go.mod, go.sum
+cl/expr.go, cmd/internal/run/run.go, x/gopproj/gopproj.go
+cmd\make_test.go
+cmd\make_test.go
+.github\workflows\go.yml
+cmd\make.go
+cmd\make_test.go
+cmd\make.go
+cmd\make.go
+cmd\make_test.go
+cmd\make.go
+cmd\make.go
+cmd\make.go
+cmd\make.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make.go
+VERSION
+cmd\make.go, cmd\make_test.go
+VERSION
+cmd\make_test.go
+cmd\make_test.go
+cmd\make.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cl\compile_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd\make_test.go
+cmd/gopfmt/gopfmt.go, cmd/internal/gopfmt/fmt.go, format/format.go, format/internal.go, load.go, printer/gop_test.go
+go.mod
+cmd\gop\main.go, cmd\internal\run\run.go, go.mod, go.sum, parser\parser.go, parser\parserdir_test.go
+README.md
+README.md, go.mod, go.sum
+cl\classfile.go, cl\internal\spx2\spx2.go
+cl/classfile.go, cl/internal/spx2/spx2.go
+README.md
+README.md
+go.mod, go.sum
+go.mod, go.sum
+go.mod, go.sum
+cl\builtin_test.go, cl\classfile.go, cl\compile.go, cmd\internal\mod\tidy.go, gengo.go, go.mod, go.sum, tidy.go
+cl\compile.go
+cl\builtin_test.go
+cl/builtin_test.go, cl/classfile.go, cl/compile.go, cmd/internal/mod/tidy.go, gengo.go, go.mod, go.sum, tidy.go
+cl\builtin_test.go, cl\compile.go, cl\compile_test.go, cl\expr.go, cl\stmt.go
+doc/docs.md
+cl\compile_test.go
+cl\builtin_test.go
+cl/builtin_test.go
+parser\_testdata\errwrap3\errwrap3.gop, parser\_testdata\errwrap3\parser.expect, parser\_testdata\fncall\fncall.gop, parser\_testdata\fncall\parser.expect, parser\parser.go
+parser/_testdata/errwrap3/errwrap3.gop, parser/_testdata/errwrap3/parser.expect, parser/_testdata/fncall/fncall.gop, parser/_testdata/fncall/parser.expect, parser/parser.go
+cl\builtin_test.go, cl\compile_test.go, cl\expr.go
+ast\ast.go, cl\compile_test.go, cl\expr.go
+ast/ast.go, cl/builtin_test.go, cl/compile_test.go, cl/expr.go
+go.mod, go.sum
+cl\expr.go
+cl/expr.go
+go.mod, go.sum
+gendeps.go
+gendeps.go, go.mod, go.sum
+cl\classfile.go, cl\compile.go, gengo.go, imp.go, load.go, tidy.go
+cl/builtin_test.go, cl/compile.go, cl/compile_test.go, cl/expr.go, cl/stmt.go
+cl/classfile.go, cl/compile.go, gengo.go, go.mod, go.sum, imp.go, load.go, tidy.go
+doc\docs.md
+cl/compile.go, cl/error_msg_test.go, go.mod, go.sum
+README.md, doc/contributing.md, doc/docs.md, doc/goplus-vs-go.md
+README.md
+README.md
+Makefile, README.md, doc/contributing.md, doc/docs.md, doc/goplus-vs-go.md
+README.md
+README.md
+README.md
+README.md
+README.md
+doc\docs.md
+doc/docs.md
+doc\docs.md
+doc\docs.md
+doc/docs.md
+cl/compile.go, cl/compile_test.go, cl/error_msg_test.go, go.mod, go.sum
+README.md
+doc\docs.md
+doc\docs.md
+README.md
+README.md
+README.md
+README.md
+ast/ast_gop.go, cl/stmt.go, parser/parser.go
+cl\builtin.go, cl\compile.go, go.mod, go.sum
+README.md, ast/ast_gop.go, cl/builtin.go, cl/compile.go, cl/stmt.go, go.mod, go.sum, parser/parser.go
+cl/builtin.go, cl/compile.go, go.mod, go.sum
+README.md
+README.md
+README.md
+README.md
+doc\docs.md
+cl/classfile.go, cl/compile.go, cl/expr.go, gengo.go, imp.go, load.go, tidy.go
+Makefile, README.md, VERSION, ast/ast.go, ast/ast_gop.go, cl/builtin.go, cl/builtin_test.go, cl/classfile.go, cl/compile.go, cl/compile_test.go, cl/error_msg_test.go, cl/expr.go, cl/internal/spx2/spx2.go, cl/stmt.go, cmd/internal/mod/tidy.go, cmd/make.go, doc/contributing.md, doc/docs.md, doc/goplus-vs-go.md, gendeps.go, gengo.go, go.mod, go.sum, imp.go, load.go, parser/_testdata/errwrap3/errwrap3.gop, parser/_testdata/errwrap3/parser.expect, parser/_testdata/fncall/fncall.gop, parser/_testdata/fncall/parser.expect, parser/parser.go, tidy.go
+VERSION
+builtin/iox/enum.go, cl/builtin.go
+go.mod, go.sum
+go.mod, go.sum
+VERSION, builtin/iox/enum.go, cl/builtin.go, go.mod, go.sum
+VERSION
+go.mod, go.sum
+go.mod, go.sum
+go.mod, go.sum
+.github\workflows\go.yml
+go.mod, go.sum
+go.mod, go.sum
+.github/workflows/go.yml, VERSION, go.mod, go.sum
+go.mod, go.sum
+README.md
+builtin\iox\enum.go, cl\builtin.go
+testdata\helloc2go\README.md
+doc\goplus-vs-go.md
+go.mod, go.sum
+README.md, VERSION, cl/compile_test.go, cl/expr.go, doc/goplus-vs-go.md, go.mod, go.sum, testdata/helloc2go/README.md, testdata/mixgo/README.md
+VERSION
+cl\expr.go
+go.mod, go.sum
+go.mod, go.sum
+go.mod, go.sum
+.github/workflows/go.yml, ast/ast.go, ast/fromgo/gopast.go, ast/fromgo/typeparams/typeparams_go117.go, ast/fromgo/typeparams/typeparams_go118.go, ast/fromgo/typeparams_test.go, cl/compile.go, cl/expr.go, cl/func_type_and_var.go, cl/typeparams_test.go, cl/types_go117.go, cl/types_go118.go, cmd/gopfmt/gopfmt.go, cmd/internal/gopfmt/fmt.go, parser/_instance/instance1/cmd.gop, parser/_instance/instance1/parser.expect, parser/_instance/instance2/cmd.gop, parser/_instance/instance2/parser.expect, parser/_instance/instance3/cmd.gop, parser/_instance/instance3/parser.expect, parser/_instance/instance4/cmd.gop, parser/_instance/instance4/parser.expect, parser/parser.go, parser/parserdir_go118_test.go, printer/nodes.go
+cl/typeparams_test.go
+cl/compile_test.go, parser/_testdata/cmdlinestyle3/cmd3.gop, parser/_testdata/cmdlinestyle3/parser.expect, parser/parser.go
+cl/compile_test.go, cl/expr.go, parser/_testdata/cmdlinestyle3/cmd3.gop, parser/_testdata/cmdlinestyle3/parser.expect, parser/parser.go
+ast/ast_gop.go, cl/compile_test.go, cl/expr.go, printer/printer.go
+cl/compile.go, cl/error_msg_test.go
+testdata\mixgo\README.md
+VERSION, builtin/iox/enum.go, cl/builtin.go, cl/compile_test.go
+builtin/iox/enum.go, cl/builtin.go, cl/compile_test.go
+builtin\iox\enum.go, cl\builtin.go, cl\compile_test.go
+README.md, doc\dsl-vs-sdf.md
+README.md, README_zh.md, cl/expr.go, doc/dsl-vs-sdf.md, go.mod, go.sum
+README.md, doc\dsl-vs-sdf.md
+README.md, cl/expr.go, doc/dsl-vs-sdf.md, go.mod, go.sum
+README.md, README_zh.md, VERSION, doc/dsl-vs-sdf.md
+README.md
+README.md
+build_install_run.go, cmd\internal\gopget\get.go, cmd\internal\mod\tidy.go, gengo.go, load.go
+build_install_run.go, cmd/internal/gopget/get.go, cmd/internal/mod/tidy.go, gengo.go, load.go
+VERSION
+README.md, VERSION, build_install_run.go, cmd/internal/gopget/get.go, cmd/internal/mod/tidy.go, gengo.go, load.go
+README.md
+README.md
+README.md
+doc\docs.md
+cmd/internal/base/pass.go, cmd/internal/build/build.go, cmd/internal/install/install.go, cmd/internal/run/run.go, cmd/internal/test/test.go
+cmd/internal/base/pass.go, cmd/internal/build/build.go, cmd/internal/install/install.go, cmd/internal/run/run.go, cmd/internal/test/test.go
+README.md, VERSION, builtin/iox/enum.go, cl/builtin.go, cl/compile.go, cl/compile_test.go, cmd/internal/base/pass.go, cmd/internal/build/build.go, cmd/internal/install/install.go, cmd/internal/run/run.go, cmd/internal/test/test.go, cmd/internal/test/testflag.go, doc/docs.md, go.mod, go.sum, parser/_nofmt/cmdlinestyle1/cmd.gop, parser/_nofmt/cmdlinestyle1/parser.expect, parser/_nofmt/cmdlinestyle2/cmd2.gop, parser/_nofmt/cmdlinestyle2/parser.expect, parser/_nofmt/cmdlinestyle3/cmd.gop, parser/_nofmt/cmdlinestyle3/parser.expect, parser/_testdata/cmdlinestyle1/cmd.gop, parser/_testdata/cmdlinestyle1/parser.expect, parser/parser.go, parser/parser_test.go, parser/parserdir_test.go, printer/gop_test.go
+builtin/iox/enum.go, cl/builtin.go, cl/compile.go, cl/compile_test.go, go.mod, go.sum
+builtin\iox\enum.go, cl\builtin.go, cl\compile.go, cl\compile_test.go, go.mod, go.sum
+parser/_nofmt/cmdlinestyle1/cmd.gop, parser/_nofmt/cmdlinestyle1/parser.expect, parser/_nofmt/cmdlinestyle2/cmd2.gop, parser/_nofmt/cmdlinestyle2/parser.expect, parser/_nofmt/cmdlinestyle3/cmd.gop, parser/_nofmt/cmdlinestyle3/parser.expect, parser/_testdata/cmdlinestyle1/cmd.gop, parser/_testdata/cmdlinestyle1/parser.expect, parser/_testdata/cmdlinestyle5/cmd5.gop, parser/_testdata/cmdlinestyle5/parser.expect, parser/_testdata/cmdlinestyle6/cmd.gop, parser/parser.go, parser/parser_test.go, printer/gop_test.go
+parser\_nofmt\cmdlinestyle1\cmd.gop, parser\_nofmt\cmdlinestyle1\parser.expect, parser\_nofmt\cmdlinestyle2\cmd2.gop, parser\_nofmt\cmdlinestyle2\parser.expect, parser\_nofmt\cmdlinestyle3\cmd.gop, parser\_nofmt\cmdlinestyle3\parser.expect, parser\_testdata\cmdlinestyle1\cmd.gop, parser\_testdata\cmdlinestyle1\parser.expect, parser\parser.go, parser\parser_test.go, printer\gop_test.go
+parser/parser.go, parser/parser_test.go
+README.md, doc\contributing.md, doc\docs.md, doc\goplus-vs-go.md
+parser/_nofmt/cmdlinestyle1/cmd1.gop, parser/_nofmt/cmdlinestyle1/parser.expect, parser/parser.go, parser/parserdir_test.go
+parser/parser.go
+parser\parser.go
+parser/_testdata/cmdlinestyle6/cmd.gop, parser/_testdata/cmdlinestyle6/parser.expect, parser/parser.go
+parser/_testdata/cmdlinestyle5/cmd5.gop, parser/_testdata/cmdlinestyle5/parser.expect, parser/parser.go
+parser\_testdata\cmdlinestyle5\cmd5.gop, parser\_testdata\cmdlinestyle5\parser.expect, parser\parser.go
+cmd/internal/test/test.go, cmd/internal/test/testflag.go
+parser\_nofmt\cmdlinestyle1\cmd1.gop, parser\_nofmt\cmdlinestyle1\parser.expect, parser\parser.go, parser\parserdir_test.go
+cmd\gop\main.go, cmd\internal\clean\clean.go, cmd\internal\gopfmt\fmt.go, cmd\internal\help\help.go, go.mod, go.sum, parser\parser.go, parser\parserdir_test.go
+cl/stmt.go, cmd/make.go
+README.md, VERSION, testdata/helloc2go/README.md, testdata/mixgo/README.md
+go.mod, go.sum
+all.bat, cl/builtin_test.go, cl/c.go, cl/compile.go, cl/internal/dummy/dummy.go, go.mod, go.sum, load.go, testdata/helloc2go/hello.gop
+load.go
+all.bat, load.go
+testdata\helloc2go\hello.gop
+all.bat, testdata/helloc2go/hello.gop
+VERSION, all.bat, ast/ast.go, build_install_run.go, cl/builtin_test.go, cl/c.go, cl/compile.go, cl/compile_c2go_test.go, cl/compile_spx_test.go, cl/compile_test.go, cl/expr.go, cl/func_type_and_var.go, cl/internal/dummy/dummy.go, cl/internal/libc/c2go.a.pub, cl/internal/libc/libc.go, cmd/gop/main.go, cmd/internal/base/base.go, cmd/internal/bug/bug.go, cmd/internal/c2go/c2go.go, cmd/internal/gengo/go.go, env/modtest/gop.mod, gengo.go, go.mod, go.sum, load.go, parser/_testdata/c2gohello/hello.gop, parser/_testdata/c2gohello/parser.expect, parser/parser.go, printer/printer.go, scanner/scanner.go, testdata/helloc2go/hello.gop, token/token.go
+VERSION
+README.md
+cmd\internal\c2go\c2go.go
+cl\expr.go, cmd\internal\build\build.go, cmd\internal\gengo\go.go, cmd\internal\install\install.go, cmd\internal\run\run.go, cmd\internal\test\test.go
+cl/expr.go, cmd/internal/build/build.go, cmd/internal/c2go/c2go.go, cmd/internal/gengo/go.go, cmd/internal/install/install.go, cmd/internal/run/run.go, cmd/internal/test/test.go
+load.go
+load.go
+go.mod, go.sum
+testdata\helloc2go\README.md
+testdata\helloc2go\README.md
+testdata\helloc2go\README.md
+testdata\helloc2go\README.md, testdata\mixgo\README.md
+testdata/helloc2go/README.md, testdata/mixgo/README.md
+ast\mod\deps.go
+ast/mod/deps.go
+ast\mod\deps.go, cmd\internal\gopget\get.go, cmd\internal\mod\init.go, cmd\internal\mod\mod.go, cmd\internal\mod\tidy.go, gendeps.go, gengo.go, load.go
+cl\builtin.go, cl\builtin_test.go, cl\compile.go, cl\compile_test.go, cmd\internal\mod\tidy.go, go.mod, go.sum, imp.go, load.go
+go.mod, go.sum
+ast/mod/deps.go, cl/builtin.go, cl/builtin_test.go, cl/compile.go, cl/compile_test.go, cmd/internal/gopget/get.go, cmd/internal/mod/init.go, cmd/internal/mod/mod.go, cmd/internal/mod/tidy.go, gendeps.go, gengo.go, go.mod, go.sum, imp.go, load.go
+README.md, VERSION, ast/mod/deps.go, cl/builtin.go, cl/builtin_test.go, cl/compile.go, cl/compile_test.go, cl/expr.go, cmd/internal/build/build.go, cmd/internal/c2go/c2go.go, cmd/internal/gengo/go.go, cmd/internal/gopget/get.go, cmd/internal/install/install.go, cmd/internal/mod/init.go, cmd/internal/mod/mod.go, cmd/internal/mod/tidy.go, cmd/internal/run/run.go, cmd/internal/test/test.go, gendeps.go, gengo.go, go.mod, go.sum, imp.go, load.go, testdata/helloc2go/README.md, testdata/mixgo/README.md
+VERSION
+build_install_run.go, cl\compile_test.go, cmd\internal\gengo\go.go, cmd\internal\mod\tidy.go, gengo.go, imp.go, load.go
+build_install_run.go, cl/compile_test.go, cmd/internal/gengo/go.go, cmd/internal/mod/tidy.go, gengo.go, imp.go, load.go
+testdata\helloc2go\README.md
+imp.go
+go.mod, go.sum
+all.bat, cmd/gop/main.go, cmd/internal/bug/bug.go, cmd/internal/c2go/c2go.go, go.mod, go.sum
+cmd/internal/clean/clean.go, cmd/internal/env/env.go, cmd/internal/gopfmt/fmt.go, cmd/internal/help/help.go, cmd/internal/run/run.go, env/goenv.go, env/mod.go, env/mod_test.go, env/path_test.go, go.mod, parser/parserdir_test.go
+cl\compile_test.go, cmd\goptestgo\goptestgo.go, load.go
+cl\compile.go, cl\compile_spx_test.go, load.go
+cl\compile_test.go
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cmd/goptestgo/goptestgo.go, load.go
+cl\compile_test.go
+cl\compile_test.go, cl\func_type_and_var.go
+cl\compile_test.go, cl\stmt.go, cmd\goptestgo\goptestgo.go
+cl\compile_test.go, cl\func_type_and_var.go, cmd\goptestgo\goptestgo.go
+go.mod, go.sum
+cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/func_type_and_var.go, cl/stmt.go, cmd/goptestgo/goptestgo.go, go.mod, go.sum, load.go
+testdata\mixgo\a.go, testdata\mixgo\b.gop
+testdata/mixgo/a.go, testdata/mixgo/b.gop
+README.md, VERSION, ast/fromgo/gopast.go, ast/fromgo/gopast_test.go, ast/togo/goast.go, ast/togo/goast_test.go, build_install_run.go, cl/builtin.go, cl/builtin_test.go, cl/compile.go, cl/compile_spx_test.go, cl/compile_test.go, cl/func_type_and_var.go, cl/run_test.go, cl/stmt.go, cmd/gop/main.go, cmd/gopdecl/goenv.go, cmd/gopdecl/gopdecl.go, cmd/goptestgo/goptestgo.go, cmd/internal/build/build.go, cmd/internal/clean/clean.go, cmd/internal/deps/deps.go, cmd/internal/env/env.go, cmd/internal/gengo/go.go, cmd/internal/gopfmt/fmt.go, cmd/internal/gopget/get.go, cmd/internal/help/help.go, cmd/internal/install/install.go, cmd/internal/list/list.go, cmd/internal/mod/init.go, cmd/internal/mod/tidy.go, cmd/internal/run/run.go, cmd/internal/test/test.go, dummy.go, env/goenv.go, env/mod.go, env/mod_test.go, env/path_test.go, gengo.go, go.mod, go.sum, load.go, parser/interface.go, parser/parser_gop.go, parser/parserdir_test.go, parser/parsertest/memfs.go, testdata/mixgo/a.go, testdata/mixgo/b.gop, x/gengo/gengo.go, x/gocmd/build_install.go, x/gocmd/gocmd.go, x/gocmd/run.go, x/gopenv/env.go, x/gopmod/classfile.go, x/gopmod/godeps.go, x/gopmod/gopdeps.go, x/gopmod/module.go, x/gopproj/gocmd.go, x/gopproj/gopfiles.go, x/gopproj/gopproj.go, x/gopproj/projctx.go, x/mod/modfetch/cache.go, x/mod/modfetch/fetch.go, x/mod/modfile/gop_test.go, x/mod/modfile/read.go, x/mod/modfile/read_test.go, x/mod/modfile/rule.go, x/mod/modfile/rule_test.go, x/mod/modload/module.go, x/types/load.go
+cl\builtin_test.go, cl\c.go, cl\compile.go, cl\internal\dummy\dummy.go, go.mod, go.sum, load.go, testdata\helloc2go\hello.gop
+VERSION
+build_install_run.go, cmd/internal/gengo/go.go, env/modtest/gop.mod, gengo.go
+cl\compile_spx_test.go
+cl/compile_spx_test.go
+cl\compile_c2go_test.go, parser\_testdata\c2gohello\hello.gop, parser\_testdata\c2gohello\parser.expect, parser\parser.go, parser\parserdir_test.go, scanner\scanner.go, token\token.go
+cl\compile.go
+ast\ast.go, printer\printer.go
+cl\c.go, cl\compile.go, cl\compile_c2go_test.go, cl\compile_test.go, cl\expr.go, cl\internal\libc\c2go.a.pub, cl\internal\libc\libc.go
+cl\builtin_test.go, cl\compile_c2go_test.go, cl\expr.go, cl\func_type_and_var.go, go.mod, go.sum
+cl\builtin_test.go, parser\parserdir_test.go
+ast/ast.go, cl/builtin_test.go, cl/c.go, cl/compile.go, cl/compile_c2go_test.go, cl/compile_test.go, cl/expr.go, cl/func_type_and_var.go, cl/internal/libc/c2go.a.pub, cl/internal/libc/libc.go, go.mod, go.sum, parser/_testdata/c2gohello/hello.gop, parser/_testdata/c2gohello/parser.expect, parser/parser.go, printer/printer.go, scanner/scanner.go, token/token.go
+cmd\gop\main.go, cmd\internal\base\base.go
+cmd/gop/main.go, cmd/internal/base/base.go, cmd/internal/base/gocmd.go
+all.bat
+cmd\gop\main.go, cmd\internal\bug\bug.go, cmd\internal\c2go\c2go.go, go.mod, go.sum
+build_install_run.go, cmd\internal\gengo\go.go, gengo.go
+go.mod, go.sum
+go.mod, go.sum
+go.mod, go.sum, imp.go
+cl/compile_test.go, cl/stmt.go
+README.md
+README.md, cl/compile_test.go, cl/stmt.go, parser/_testdata/exists/exists.gop, parser/_testdata/forloop/forloop.gop, parser/_testdata/listcompr/listcompr.gop, parser/_testdata/selectdata/select.gop, parser/parser.go, printer/_testdata/10-List-comprehension/list_comprehens.gop, printer/_testdata/11-Map-comprehension/map_comprehens.gop, printer/_testdata/12-Select-comprehension/select.gop, printer/_testdata/12-Select-comprehension2/findscore.gop, printer/_testdata/13-Exists-comprehension/exists.gop, printer/_testdata/22-For-loop/for.gop, printer/nodes.go
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+cl\compile_test.go, cl\stmt.go
+README.md
+README.md
+README.md, VERSION, cl/compile_test.go, cl/expr.go, cl/stmt.go, parser/_testdata/exists/exists.gop, parser/_testdata/forloop/forloop.gop, parser/_testdata/listcompr/listcompr.gop, parser/_testdata/selectdata/select.gop, parser/parser.go, printer/_testdata/10-List-comprehension/list_comprehens.gop, printer/_testdata/11-Map-comprehension/map_comprehens.gop, printer/_testdata/12-Select-comprehension/select.gop, printer/_testdata/12-Select-comprehension2/findscore.gop, printer/_testdata/13-Exists-comprehension/exists.gop, printer/_testdata/22-For-loop/for.gop, printer/nodes.go
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md
+README.md, testdata\helloc2go\README.md, testdata\mixgo\README.md
+README.md, testdata/helloc2go/README.md, testdata/mixgo/README.md
+README.md
+README.md, cl\compile_test.go, parser\_testdata\exists\exists.gop, parser\_testdata\forloop\forloop.gop, parser\_testdata\listcompr\listcompr.gop, parser\_testdata\selectdata\select.gop, parser\parser.go, printer\_testdata\10-List-comprehension\list_comprehens.gop, printer\_testdata\11-Map-comprehension\map_comprehens.gop, printer\_testdata\12-Select-comprehension\select.gop, printer\_testdata\12-Select-comprehension2\findscore.gop, printer\_testdata\13-Exists-comprehension\exists.gop, printer\_testdata\22-For-loop\for.gop, printer\nodes.go
+README.md, cl/compile_test.go, cl/expr.go
+cl/compile_test.go, cl/expr.go
+cmd\internal\mod\tidy.go
+cmd/internal/mod/tidy.go, imp.go
+imp.go
+cmd\internal\mod\tidy.go, tidy.go
+tidy.go
+cmd/internal/mod/tidy.go, imp.go, tidy.go
+gendeps.go, imp.go
+go.mod, go.sum
+gendeps.go, go.mod, go.sum, imp.go
+VERSION, build_install_run.go, cl/compile_test.go, cmd/internal/gengo/go.go, cmd/internal/mod/tidy.go, gendeps.go, gengo.go, go.mod, go.sum, imp.go, load.go, tidy.go
+VERSION
+cl\compile_test.go
+cl/compile_test.go
+cl/compile_test.go, cl/error_msg_test.go, cl/stmt.go
+VERSION, cl/compile_test.go, cl/error_msg_test.go, cl/stmt.go
+cl/compile.go, go.mod, go.sum
+VERSION, cl/compile.go, go.mod, go.sum
+cl\compile_test.go, cl\expr.go
+README.md
+README.md
+README.md
+VERSION
+VERSION
+cmd/make.go
+README.md, VERSION, go.mod, go.sum
+go.mod, go.sum
+go.mod, go.sum
+README.md
+README.md
+VERSION, cl/compile.go, cl/compile_test.go, cl/expr.go
+cl/compile.go, cl/compile_test.go, cl/expr.go
+go.mod, go.sum

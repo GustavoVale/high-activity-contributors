@@ -1,0 +1,489 @@
+metaflow\plugins\aws\aws_utils.py, test\unit\test_compute_resource_attributes.py
+metaflow\plugins\aws\batch\batch_client.py
+metaflow\cli.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\runtime.py, metaflow\util.py
+setup.py
+metaflow\plugins\argo\argo_client.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\main_cli.py
+metaflow\plugins\aws\batch\batch_client.py
+metaflow\plugins\aws\batch\batch_cli.py, setup.py
+setup.py
+metaflow\includefile.py, metaflow\parameters.py
+setup.py
+metaflow\plugins\aws\eks\kubernetes.py
+.github\workflows\test.yml, .pre-commit-config.yaml
+setup.py
+setup.py
+setup.py
+metaflow\datatools\s3op.py, metaflow\datatools\s3tail.py, metaflow\mflog\__init__.py
+test\unit\test_compute_resource_attributes.py
+metaflow\metaflow_config.py, metaflow\plugins\aws\eks\kubernetes_client.py, metaflow\plugins\aws\eks\kubernetes_decorator.py
+setup.py
+.github\workflows\s3_test.yml
+metaflow\plugins\aws\aws_utils.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\eks\kubernetes_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\metaflow_config.py, metaflow\plugins\aws\eks\kubernetes_decorator.py
+README.md
+metaflow\plugins\aws\batch\batch_client.py
+setup.py
+test\core\metaflow_test\formatter.py, test\core\tests\constants.py
+metaflow\plugins\aws\batch\batch_client.py
+test\core\tests\catch_retry.py
+setup.py
+.github\workflows\test.yml
+setup.py
+setup.py
+metaflow\runtime.py, test\core\metaflow_test\__init__.py
+test\core\metaflow_test\formatter.py, test\core\run_tests.py
+metaflow\plugins\aws\step_functions\step_functions_cli.py
+metaflow\metaflow_config.py
+test\core\tests\large_mflog.py
+metaflow\runtime.py, test\core\metaflow_test\formatter.py, test\core\tests\tag_catch.py
+metaflow\metaflow_environment.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py
+setup.py
+metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py
+setup.py
+setup.py
+.github\workflows\s3_test.yml, metaflow\datatools\s3util.py, test\data\s3\s3_data.py, test\data\s3\test_s3.py
+test\core\contexts.json
+metaflow\plugins\aws\batch\batch_client.py
+metaflow\plugins\aws\eks\kubernetes.py
+metaflow\py.typed, setup.py
+setup.py
+metaflow\plugins\aws\secrets_manager\aws_secrets_manager_secrets_provider.py
+metaflow\plugins\aws\secrets_manager\aws_secrets_manager_secrets_provider.py
+metaflow\__init__.py, test\core\metaflow_custom\toplevel\__init__.py, test\core\metaflow_custom\toplevel\toplevel.py
+metaflow\exception.py, metaflow\flowspec.py, test\core\tests\merge_artifacts.py, test\core\tests\merge_artifacts_include.py
+metaflow\datastore\s3.py, metaflow\datatools\s3.py, test\core\tests\s3_failure.py
+metaflow\debug.py
+metaflow\datastore\util\s3tail.py, metaflow\includefile.py, metaflow\package.py, metaflow\runtime.py, metaflow\util.py
+metaflow\plugins\conda\conda_environment.py
+metaflow\extension_support\__init__.py, metaflow\extension_support\integrations.py, metaflow\integrations.py
+metaflow\datatools\s3.py, metaflow\datatools\s3op.py, test\data\__init__.py, test\data\s3\s3_data.py, test\data\s3\test_s3.py
+metaflow\client\core.py, metaflow\task.py, test\core\metaflow_test\__init__.py, test\core\metaflow_test\formatter.py, test\core\tests\resume_end_step.py, test\core\tests\resume_start_step.py
+metaflow\metaflow_config.py
+metaflow\datatools\s3.py, metaflow\datatools\s3op.py, metaflow\datatools\s3util.py, metaflow\plugins\aws\aws_client.py
+metaflow\datastore\datastore_set.py, metaflow\datastore\flow_datastore.py
+metaflow\_vendor\v3_5\__init__.py, metaflow\_vendor\v3_5\importlib_metadata.LICENSE, metaflow\_vendor\v3_5\importlib_metadata\__init__.py, metaflow\_vendor\v3_5\importlib_metadata\_compat.py, metaflow\_vendor\v3_5\zipp.LICENSE, metaflow\_vendor\v3_5\zipp.py, metaflow\_vendor\v3_6\__init__.py, metaflow\_vendor\v3_6\importlib_metadata.LICENSE, metaflow\_vendor\v3_6\importlib_metadata\__init__.py, metaflow\_vendor\v3_6\importlib_metadata\_adapters.py, metaflow\_vendor\v3_6\importlib_metadata\_collections.py, metaflow\_vendor\v3_6\importlib_metadata\_compat.py, metaflow\_vendor\v3_6\importlib_metadata\_functools.py, metaflow\_vendor\v3_6\importlib_metadata\_itertools.py, metaflow\_vendor\v3_6\importlib_metadata\_meta.py, metaflow\_vendor\v3_6\importlib_metadata\_text.py, metaflow\_vendor\v3_6\importlib_metadata\py.typed, metaflow\_vendor\v3_6\typing_extensions.LICENSE, metaflow\_vendor\v3_6\typing_extensions.py, metaflow\_vendor\v3_6\zipp.LICENSE, metaflow\_vendor\v3_6\zipp.py, metaflow\_vendor\vendor_any.txt, metaflow\_vendor\vendor_v3_5.txt, metaflow\_vendor\vendor_v3_6.txt, metaflow\extension_support.py, metaflow\vendor.py
+metaflow\extension_support.py, metaflow\metaflow_config.py, metaflow\package.py, metaflow\plugins\__init__.py, metaflow\plugins\cards\card_decorator.py, metaflow\plugins\cards\card_modules\__init__.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\pylint_wrapper.py, test\core\contexts.json, test\core\tests\card_extension_test.py, test\extensions\README.md, test\extensions\install_packages.sh, test\extensions\packages\card_via_extinit\README.md, test\extensions\packages\card_via_extinit\metaflow_extensions\card_via_extinit\plugins\cards\card_a\__init__.py, test\extensions\packages\card_via_extinit\metaflow_extensions\card_via_extinit\plugins\cards\card_b\__init__.py, test\extensions\packages\card_via_extinit\metaflow_extensions\card_via_extinit\plugins\cards\mfextinit_X.py, test\extensions\packages\card_via_extinit\setup.py, test\extensions\packages\card_via_init\README.md, test\extensions\packages\card_via_init\metaflow_extensions\card_via_init\plugins\cards\__init__.py, test\extensions\packages\card_via_init\setup.py, test\extensions\packages\card_via_ns_subpackage\README.md, test\extensions\packages\card_via_ns_subpackage\metaflow_extensions\card_via_ns_subpackage\plugins\cards\nssubpackage\__init__.py, test\extensions\packages\card_via_ns_subpackage\setup.py, test_runner
+metaflow\metaflow_environment.py, metaflow\package.py, metaflow\plugins\airflow\airflow.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\conda\conda_environment.py, metaflow\plugins\conda\conda_step_decorator.py
+metaflow\extension_support.py, metaflow\plugins\env_escape\__init__.py, metaflow\plugins\env_escape\client.py, metaflow\plugins\env_escape\client_modules.py
+metaflow\extension_support.py, metaflow\plugins\cards\card_datastore.py, metaflow\plugins\cards\card_modules\__init__.py, metaflow\plugins\cards\card_modules\renderer_tools.py, metaflow\plugins\cards\component_serializer.py
+metaflow\plugins\test_unbounded_foreach_decorator.py
+metaflow\__init__.py
+README.md, metaflow\cli.py, metaflow\client\core.py, metaflow\current.py, metaflow\exception.py, metaflow\metadata\metadata.py, metaflow\plugins\__init__.py, metaflow\plugins\argo\argo_workflows_cli.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\metadata\local.py, metaflow\plugins\metadata\service.py, metaflow\plugins\tag_cli.py, metaflow\tagging_util.py, metaflow\task.py, test\core\metaflow_test\__init__.py, test\core\metaflow_test\cli_check.py, test\core\metaflow_test\formatter.py, test\core\metaflow_test\metadata_check.py, test\core\tests\tag_mutation.py
+metaflow\cli.py, metaflow\metadata\metadata.py, metaflow\plugins\metadata\local.py, metaflow\plugins\metadata\service.py, metaflow\runtime.py, metaflow\task.py
+metaflow\cli.py, metaflow\cli_args.py, metaflow\client\core.py, metaflow\decorators.py, metaflow\flowspec.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py, metaflow\plugins\catch_decorator.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\environment_decorator.py, metaflow\plugins\test_unbounded_foreach_decorator.py, metaflow\plugins\timeout_decorator.py, metaflow\runtime.py, metaflow\task.py, metaflow\unbounded_foreach.py, test\core\run_tests.py, test\core\tests\basic_unbounded_foreach.py, test\core\tests\nested_unbounded_foreach.py
+metaflow\mflog\mflog.py
+metaflow\datatools\s3.py, metaflow\datatools\s3op.py, metaflow\datatools\s3util.py, metaflow\metaflow_config.py, metaflow\plugins\aws\aws_client.py
+metaflow\plugins\env_escape\client.py, metaflow\plugins\env_escape\server.py
+metaflow\plugins\conda\conda_environment.py
+setup.py
+metaflow\plugins\env_escape\client.py, metaflow\plugins\env_escape\data_transferer.py, metaflow\plugins\env_escape\server.py
+metaflow\__init__.py
+metaflow\package.py
+metaflow\decorators.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\timeout_decorator.py, metaflow\task.py
+metaflow\plugins\env_escape\__init__.py
+metaflow\metaflow_config.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\aws_client.py
+test\README.md, test\data\__init__.py, test\data\s3\__init__.py, test\data\s3\s3_data.py, test\data\s3\test_s3.py
+metaflow\client\core.py, metaflow\includefile.py, test\core\metaflow_test\cli_check.py, test\core\metaflow_test\metadata_check.py, test\core\tests\basic_include.py
+metaflow\__init__.py, metaflow\cli.py, metaflow\cmd\__init__.py, metaflow\cmd\main_cli.py, metaflow\extension_support\__init__.py, metaflow\extension_support\cmd.py, metaflow\extension_support\plugins.py, metaflow\metaflow_config.py, metaflow\plugins\__init__.py, test\core\metaflow_extensions\test_org\plugins\mfextinit_test_org.py
+metaflow\__init__.py, metaflow\cli.py, metaflow\event_logger.py, metaflow\metadata\heartbeat.py, metaflow\mflog\save_logs_periodically.py, metaflow\monitor.py, metaflow\plugins\__init__.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\debug_logger.py, metaflow\plugins\debug_monitor.py, metaflow\plugins\kubernetes\kubernetes_decorator.py, metaflow\plugins\metadata\service.py, metaflow\runtime.py, metaflow\sidecar\__init__.py, metaflow\sidecar\sidecar.py, metaflow\sidecar\sidecar_messages.py, metaflow\sidecar\sidecar_subprocess.py, metaflow\sidecar\sidecar_worker.py, metaflow\task.py
+metaflow\plugins\env_escape\client.py
+metaflow\client\core.py
+metaflow\cmd\main_cli.py, metaflow\metaflow_config.py
+metaflow\datatools\s3.py, metaflow\datatools\s3util.py, metaflow\metaflow_config.py
+metaflow\datastore\local.py, metaflow\datastore\s3.py, metaflow\metadata\metadata.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\metadata\local.py, metaflow\plugins\metadata\service.py, metaflow\runtime.py, metaflow\task.py
+metaflow\plugins\env_escape\client.py
+metaflow\client\core.py
+metaflow\plugins\catch_decorator.py, test\core\tests\catch_retry.py
+setup.py
+metaflow\metaflow_config.py, metaflow\metaflow_config_funcs.py
+metaflow\metaflow_version.py
+setup.py
+metaflow\plugins\events_decorator.py
+metaflow\extension_support\__init__.py
+metaflow\plugins\env_escape\client.py, metaflow\plugins\env_escape\client_modules.py
+metaflow\datastore\content_addressed_store.py, metaflow\datastore\datastore_storage.py, metaflow\datastore\task_datastore.py
+metaflow\plugins\env_escape\exception_transferer.py
+docs\lifecycle.dot, metaflow\cli.py, metaflow\datastore\task_datastore.py, metaflow\flowspec.py, metaflow\includefile.py, metaflow\parameters.py, metaflow\runtime.py, metaflow\task.py, test\core\metaflow_test\__init__.py, test\core\metaflow_test\formatter.py, test\core\tests\constants.py
+metaflow\plugins\conda\conda_step_decorator.py
+metaflow\datastore\content_addressed_store.py, metaflow\datastore\datastore_storage.py, metaflow\datastore\task_datastore.py
+metaflow\plugins\conda\batch_bootstrap.py
+metaflow\datastore\task_datastore.py
+metaflow\datastore\content_addressed_store.py, metaflow\datastore\datastore_storage.py, metaflow\datastore\task_datastore.py
+test\core\metaflow_test\__init__.py, test\core\metaflow_test\formatter.py, test\core\metaflow_test\metadata_check.py, test\core\tests\card_timeout.py
+metaflow\metaflow_environment.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\conda\conda_environment.py, metaflow\plugins\kubernetes\kubernetes_cli.py
+docs\datastore.md, metaflow\cli.py, metaflow\client\core.py, metaflow\client\filecache.py, metaflow\datastore\__init__.py, metaflow\datastore\content_addressed_store.py, metaflow\datastore\datastore_set.py, metaflow\datastore\datastore_storage.py, metaflow\datastore\exceptions.py, metaflow\datastore\flow_datastore.py, metaflow\datastore\inputs.py, metaflow\datastore\local_storage.py, metaflow\datastore\s3_storage.py, metaflow\datastore\task_datastore.py, metaflow\datastore\util\__init__.py, metaflow\datatools\__init__.py, metaflow\decorators.py, metaflow\includefile.py, metaflow\main_cli.py, metaflow\metadata\metadata.py, metaflow\metadata\util.py, metaflow\mflog\__init__.py, metaflow\mflog\save_logs.py, metaflow\package.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\schedule_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py, metaflow\plugins\catch_decorator.py, metaflow\plugins\conda\conda_environment.py, metaflow\plugins\conda\conda_flow_decorator.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\metadata\local.py, metaflow\plugins\package_cli.py, metaflow\plugins\project_decorator.py, metaflow\plugins\retry_decorator.py, metaflow\plugins\timeout_decorator.py, metaflow\runtime.py, metaflow\task.py, metaflow\util.py
+metaflow\datastore\task_datastore.py
+metaflow\plugins\aws\aws_utils.py, test\unit\test_compute_resource_attributes.py
+metaflow\datatools\__init__.py, metaflow\plugins\env_escape\__init__.py
+metaflow\current.py, test\core\tests\current_singleton.py
+metaflow\__init__.py, metaflow\datatools\__init__.py, metaflow\exception.py, metaflow\extension_support.py, metaflow\metaflow_config.py, metaflow\metaflow_environment.py, metaflow\metaflow_version.py, metaflow\package.py, metaflow\plugins\__init__.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\env_escape\__init__.py, setup.py, test\core\metaflow_extensions\__init__.py, test\core\metaflow_extensions\config\__init__.py, test\core\metaflow_extensions\test_org\config\mfextinit_test_org.py, test\core\metaflow_extensions\test_org\exceptions\mfextinit_test_org.py, test\core\metaflow_extensions\test_org\plugins\flow_options.py, test\core\metaflow_extensions\test_org\plugins\mfextinit_test_org.py, test\core\metaflow_extensions\test_org\plugins\nondecoplugin\__init__.py, test\core\metaflow_extensions\test_org\plugins\test_step_decorator.py, test\core\metaflow_extensions\test_org\toplevel\mfextinit_test_org.py, test\core\metaflow_extensions\test_org\toplevel\test_org_toplevel.py, test\core\metaflow_extensions\toplevel\__init__.py
+setup.py
+metaflow\cli.py
+metaflow\plugins\conda\conda_step_decorator.py
+test\data\__init__.py, test\data\s3\test_s3.py
+metaflow\plugins\env_escape\client.py, metaflow\plugins\env_escape\client_modules.py
+metaflow\client\core.py, test\core\tests\current_singleton.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\runtime.py
+metaflow\datastore\task_datastore.py, metaflow\metadata\util.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\eks\kubernetes_decorator.py
+metaflow\cli.py, metaflow\current.py, metaflow\datastore\inputs.py, metaflow\flowspec.py, metaflow\graph.py, metaflow\lint.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\catch_decorator.py, metaflow\runtime.py, metaflow\task.py, test\data\s3\test_s3.py
+metaflow\metadata\metadata.py, metaflow\plugins\metadata\local.py, metaflow\plugins\metadata\service.py
+metaflow\client\core.py, metaflow\client\filecache.py, metaflow\datastore\datastore_storage.py, metaflow\datastore\local_storage.py, metaflow\datastore\s3_storage.py, metaflow\datastore\task_datastore.py, metaflow\metadata\metadata.py, metaflow\metaflow_config.py, metaflow\plugins\metadata\local.py, metaflow\plugins\metadata\service.py
+metaflow\plugins\env_escape\server.py
+setup.py
+metaflow\event_logger.py
+metaflow\plugins\cards\card_decorator.py
+metaflow\__init__.py, metaflow\metaflow_config.py
+metaflow\client\core.py, metaflow\datastore\task_datastore.py, metaflow\datatools\__init__.py, metaflow\datatools\local.py, metaflow\flowspec.py, metaflow\includefile.py, metaflow\parameters.py, metaflow\plugins\airflow\airflow.py, metaflow\plugins\airflow\airflow_cli.py, metaflow\plugins\argo\argo_workflows_cli.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\azure\includefile_support.py, test\core\metaflow_test\cli_check.py, test\core\metaflow_test\metadata_check.py, test\core\tests\basic_include.py
+metaflow\cli.py, metaflow\debug.py, metaflow\decorators.py, metaflow\plugins\cards\card_decorator.py, metaflow\plugins\conda\conda_step_decorator.py
+metaflow\util.py
+metaflow\decorators.py, metaflow\util.py
+metaflow\plugins\env_escape\client.py, metaflow\plugins\env_escape\client_modules.py, metaflow\plugins\env_escape\communication\socket_bytestream.py, metaflow\plugins\env_escape\data_transferer.py, metaflow\plugins\env_escape\server.py
+metaflow\plugins\conda\conda_environment.py
+metaflow\plugins\conda\conda_environment.py
+metaflow\__init__.py, metaflow\exception.py, metaflow\metaflow_config.py, metaflow\plugins\__init__.py
+metaflow\runtime.py
+metaflow\cli.py, metaflow\metaflow_environment.py, metaflow\plugins\conda\conda_environment.py, metaflow\task.py
+metaflow\runtime.py
+metaflow\__init__.py, metaflow\metaflow_version.py
+metaflow\extension_support.py, metaflow\main_cli.py, setup.py
+setup.py
+.github\workflows\s3_test.yml, .github\workflows\test.yml
+metaflow\extension_support\__init__.py
+metaflow\client\core.py, metaflow\metadata\util.py, metaflow\util.py
+metaflow\plugins\env_escape\__init__.py
+setup.py, tox.ini
+metaflow\client\core.py, metaflow\current.py, metaflow\flowspec.py, metaflow\includefile.py, metaflow\parameters.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\schedule_decorator.py, metaflow\plugins\cards\card_client.py, metaflow\plugins\cards\card_decorator.py, metaflow\plugins\cards\card_modules\card.py, metaflow\plugins\cards\card_modules\components.py, metaflow\plugins\catch_decorator.py, metaflow\plugins\conda\conda_flow_decorator.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\datatools\s3\s3.py, metaflow\plugins\environment_decorator.py, metaflow\plugins\kubernetes\kubernetes_decorator.py, metaflow\plugins\resources_decorator.py, metaflow\plugins\retry_decorator.py, metaflow\plugins\secrets\secrets_decorator.py, metaflow\plugins\timeout_decorator.py, metaflow\util.py
+metaflow\includefile.py, test\core\tests\basic_include.py
+metaflow\__init__.py, metaflow\cli.py, metaflow\client\filecache.py, metaflow\cmd\__init__.py, metaflow\cmd\configure_cmd.py, metaflow\cmd\main_cli.py, metaflow\cmd\tutorials_cmd.py, metaflow\cmd\util.py, metaflow\datastore\__init__.py, metaflow\extension_support.py, metaflow\includefile.py, metaflow\metadata\util.py, metaflow\mflog\__init__.py, metaflow\mflog\save_logs.py, metaflow\plugins\__init__.py, metaflow\plugins\airflow\airflow_cli.py, metaflow\plugins\argo\argo_workflows_cli.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\azure\includefile_support.py, metaflow\plugins\cards\card_client.py, metaflow\plugins\cards\card_datastore.py, metaflow\plugins\conda\batch_bootstrap.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\datastores\__init__.py, metaflow\plugins\datastores\azure_storage.py, metaflow\plugins\datastores\gs_storage.py, metaflow\plugins\datastores\local_storage.py, metaflow\plugins\datastores\s3_storage.py, metaflow\plugins\datatools\__init__.py, metaflow\plugins\datatools\local.py, metaflow\plugins\datatools\s3\__init__.py, metaflow\plugins\datatools\s3\s3.py, metaflow\plugins\datatools\s3\s3op.py, metaflow\plugins\datatools\s3\s3tail.py, metaflow\plugins\datatools\s3\s3util.py, metaflow\plugins\gcp\includefile_support.py, metaflow\plugins\kubernetes\kubernetes_decorator.py, metaflow\plugins\metadata\local.py, metaflow\task.py, metaflow\util.py, test\data\__init__.py, test\data\s3\s3_data.py, test\data\s3\test_s3.py
+metaflow\datatools\s3.py, metaflow\datatools\s3op.py, metaflow\datatools\s3util.py, metaflow\metaflow_config.py, metaflow\plugins\aws\aws_client.py, test\data\s3\test_s3.py
+.github\workflows\test.yml, setup.py
+metaflow\datatools\s3util.py, metaflow\debug.py, metaflow\extension_support.py, metaflow\metadata\heartbeat.py, metaflow\metaflow_config.py, metaflow\metaflow_config_funcs.py, metaflow\plugins\airflow\airflow.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\argo\argo_workflows_cli.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\cards\card_client.py, metaflow\plugins\cards\card_datastore.py, metaflow\plugins\kubernetes\kubernetes.py, metaflow\plugins\metadata\service.py
+metaflow\extension_support\__init__.py, metaflow\extension_support\_empty_file.py, metaflow\package.py
+metaflow\includefile.py, test\core\metaflow_test\__init__.py, test\core\metaflow_test\cli_check.py, test\core\metaflow_test\formatter.py, test\core\metaflow_test\mli_check.py, test\core\tests\basic_include.py
+metaflow\extension_support.py, test\core\metaflow_extensions\test_org\plugins\frameworks\__init__.py, test\core\metaflow_extensions\test_org\plugins\frameworks\pytorch.py, test\core\metaflow_extensions\test_org\plugins\mfextinit_test_org.py, test\core\tests\extensions.py
+metaflow\cli.py
+setup.py
+metaflow\plugins\cards\card_client.py
+metaflow\task.py
+metaflow\datatools\s3op.py
+metaflow\parameters.py
+setup.py
+metaflow\client\core.py, metaflow\package.py, metaflow\plugins\conda\conda_step_decorator.py
+metaflow\plugins\env_escape\__init__.py
+metaflow\datatools\s3op.py
+metaflow\plugins\env_escape\client.py
+setup.py
+metaflow\datatools\__init__.py, metaflow\datatools\s3.py, metaflow\datatools\s3op.py, metaflow\util.py
+setup.py
+docs\Environment escape.md, metaflow\plugins\conda\batch_bootstrap.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\env_escape\__init__.py, metaflow\plugins\env_escape\client_modules.py, test\env_escape\example.py
+docs\Escape Hatch.md
+metaflow\tutorials\02-statistics\README.md
+setup.py
+metaflow\cli.py, metaflow\metaflow_config.py, metaflow\package.py, metaflow\plugins\__init__.py, test\core\metaflow_custom\plugins\__init__.py
+setup.py
+metaflow\datastore\util\s3util.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\step_functions\dynamo_db_client.py, metaflow\plugins\aws\step_functions\event_bridge_client.py, metaflow\plugins\aws\step_functions\step_functions_client.py
+metaflow\cli.py, metaflow\client\core.py, metaflow\datastore\s3.py, metaflow\metadata\__init__.py, metaflow\metadata\metadata.py, metaflow\metaflow_config.py, metaflow\package.py, metaflow\plugins\__init__.py, metaflow\plugins\metadata\__init__.py, metaflow\plugins\metadata\local.py, metaflow\plugins\metadata\service.py
+metaflow\datastore\util\s3util.py
+metaflow\plugins\env_escape\__init__.py, metaflow\plugins\env_escape\client.py, metaflow\plugins\env_escape\client_modules.py, metaflow\plugins\env_escape\data_transferer.py, metaflow\plugins\env_escape\server.py
+metaflow\__init__.py, metaflow\exception.py, metaflow\metaflow_config.py, metaflow\plugins\__init__.py
+metaflow\plugins\env_escape\__init__.py
+metaflow\__init__.py, metaflow\datatools\__init__.py, metaflow\exception.py, metaflow\metaflow_config.py, metaflow\plugins\__init__.py
+setup.py
+setup.py
+metaflow\__init__.py, metaflow\datatools\__init__.py, metaflow\exception.py, metaflow\metaflow_config.py, metaflow\plugins\__init__.py
+metaflow\current.py, metaflow\pylint_wrapper.py, metaflow\task.py
+metaflow\plugins\__init__.py
+metaflow\plugins\__init__.py, test\core\metaflow_custom\exceptions\__init__.py, test\core\metaflow_custom\plugins\__init__.py, test\core\metaflow_custom\plugins\nondecoplugin\__init__.py, test\core\metaflow_custom\toplevel\__init__.py, test\core\tests\customization.py
+metaflow\cli.py, metaflow\metaflow_config.py, metaflow\package.py, metaflow\plugins\__init__.py, metaflow\sidecar_worker.py
+.github\workflows\test.yml
+metaflow\graph.py
+docs\Escape Hatch.md, metaflow\plugins\conda\batch_bootstrap.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\env_escape\__init__.py, metaflow\plugins\env_escape\client.py, metaflow\plugins\env_escape\client_modules.py, metaflow\plugins\env_escape\communication\__init__.py, metaflow\plugins\env_escape\communication\bytestream.py, metaflow\plugins\env_escape\communication\channel.py, metaflow\plugins\env_escape\communication\socket_bytestream.py, metaflow\plugins\env_escape\communication\utils.py, metaflow\plugins\env_escape\configurations\__init__.py, metaflow\plugins\env_escape\configurations\emulate_test_lib\__init__.py, metaflow\plugins\env_escape\configurations\emulate_test_lib\overrides.py, metaflow\plugins\env_escape\configurations\emulate_test_lib\server_mappings.py, metaflow\plugins\env_escape\configurations\test_lib_impl\__init__.py, metaflow\plugins\env_escape\configurations\test_lib_impl\test_lib.py, metaflow\plugins\env_escape\consts.py, metaflow\plugins\env_escape\data_transferer.py, metaflow\plugins\env_escape\exception_transferer.py, metaflow\plugins\env_escape\override_decorators.py, metaflow\plugins\env_escape\server.py, metaflow\plugins\env_escape\stub.py, metaflow\plugins\env_escape\utils.py, test\env_escape\example.py
+metaflow\current.py, metaflow\flowspec.py, metaflow\task.py
+metaflow\datastore\util\s3util.py, metaflow\metaflow_config.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\aws_client.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\step_functions\dynamo_db_client.py, metaflow\plugins\aws\step_functions\event_bridge_client.py, metaflow\plugins\aws\step_functions\step_functions_client.py
+test\core\metaflow_custom\__init__.py, test\core\metaflow_custom\config\__init__.py, test\core\metaflow_custom\config\metaflow_config.py, test\core\metaflow_custom\plugins\__init__.py, test\core\metaflow_custom\plugins\test_step_decorator.py, test\core\tests\customization.py
+metaflow\tutorials\02-statistics\README.md
+metaflow\plugins\conda\conda_step_decorator.py
+metaflow\plugins\aws\step_functions\schedule_decorator.py, test\core\metaflow_custom\plugins\__init__.py, test\core\metaflow_custom\plugins\flow_options.py, test\core\tests\flow_options.py
+setup.py
+metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\conda_escape\__init__.py
+setup.py
+metaflow\graph.py
+.github\workflows\test.yml
+setup.py
+setup.py
+setup.py
+metaflow\datatools\s3.py, metaflow\datatools\s3op.py
+metaflow\flowspec.py, metaflow\task.py
+metaflow\plugins\conda\conda_step_decorator.py
+metaflow\plugins\conda_escape\__init__.py
+metaflow\plugins\conda_escape\__init__.py
+setup.py
+metaflow\plugins\conda_escape\__init__.py
+metaflow\plugins\conda\batch_bootstrap.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\conda_escape\__init__.py, metaflow\plugins\conda_escape\client.py, metaflow\plugins\conda_escape\client_modules.py, metaflow\plugins\conda_escape\communication\__init__.py, metaflow\plugins\conda_escape\communication\bytestream.py, metaflow\plugins\conda_escape\communication\channel.py, metaflow\plugins\conda_escape\communication\socket_bytestream.py, metaflow\plugins\conda_escape\communication\utils.py, metaflow\plugins\conda_escape\configurations\__init__.py, metaflow\plugins\conda_escape\configurations\emulate_test_lib\__init__.py, metaflow\plugins\conda_escape\configurations\emulate_test_lib\overrides.py, metaflow\plugins\conda_escape\configurations\emulate_test_lib\server_mappings.py, metaflow\plugins\conda_escape\configurations\emulate_test_lib\test_lib.py, metaflow\plugins\conda_escape\consts.py, metaflow\plugins\conda_escape\data_transferer.py, metaflow\plugins\conda_escape\exception_transferer.py, metaflow\plugins\conda_escape\override_decorators.py, metaflow\plugins\conda_escape\server.py, metaflow\plugins\conda_escape\stub.py, metaflow\plugins\conda_escape\utils.py
+metaflow\cli.py, metaflow\decorators.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\conda\conda_flow_decorator.py, metaflow\pylint_wrapper.py, metaflow\runtime.py
+setup.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_client.py
+metaflow\plugins\datatools\s3\s3.py, metaflow\plugins\datatools\s3\s3op.py
+setup.py
+metaflow\plugins\aws\batch\batch_decorator.py
+metaflow\client\core.py
+metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\argo\argo_workflows_cli.py
+setup.py
+metaflow\plugins\aws\aws_utils.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\kubernetes\kubernetes_decorator.py
+metaflow\metaflow_config.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\aws\aws_utils.py, metaflow\plugins\kubernetes\kubernetes.py, metaflow\plugins\kubernetes\kubernetes_decorator.py
+setup.py
+metaflow\mflog\__init__.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\kubernetes\kubernetes_cli.py
+metaflow\plugins\kubernetes\kubernetes_decorator.py
+metaflow\_vendor\v3_5\packaging.LICENSE, metaflow\_vendor\v3_5\packaging\__about__.py, metaflow\_vendor\v3_5\packaging\__init__.py, metaflow\_vendor\v3_5\packaging\_compat.py, metaflow\_vendor\v3_5\packaging\_structures.py, metaflow\_vendor\v3_5\packaging\_typing.py, metaflow\_vendor\v3_5\packaging\markers.py, metaflow\_vendor\v3_5\packaging\py.typed, metaflow\_vendor\v3_5\packaging\requirements.py, metaflow\_vendor\v3_5\packaging\specifiers.py, metaflow\_vendor\v3_5\packaging\tags.py, metaflow\_vendor\v3_5\packaging\utils.py, metaflow\_vendor\v3_5\packaging\version.py, metaflow\_vendor\v3_5\pyparsing.LICENSE, metaflow\_vendor\v3_5\pyparsing\__init__.py, metaflow\_vendor\v3_5\pyparsing\actions.py, metaflow\_vendor\v3_5\pyparsing\common.py, metaflow\_vendor\v3_5\pyparsing\core.py, metaflow\_vendor\v3_5\pyparsing\diagram\__init__.py, metaflow\_vendor\v3_5\pyparsing\exceptions.py, metaflow\_vendor\v3_5\pyparsing\helpers.py, metaflow\_vendor\v3_5\pyparsing\py.typed, metaflow\_vendor\v3_5\pyparsing\results.py, metaflow\_vendor\v3_5\pyparsing\testing.py, metaflow\_vendor\v3_5\pyparsing\unicode.py, metaflow\_vendor\v3_5\pyparsing\util.py, metaflow\_vendor\vendor_v3_5.txt
+.github\workflows\metaflow.s3_tests.yml, .github\workflows\publish.yml, .github\workflows\test.yml
+metaflow\plugins\cards\card_modules\bundle.css, metaflow\plugins\cards\card_modules\main.js, metaflow\plugins\cards\ui\yarn.lock
+setup.py
+metaflow\plugins\airflow\airflow.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes.py, metaflow\plugins\kubernetes\kubernetes_cli.py, metaflow\plugins\kubernetes\kubernetes_decorator.py, metaflow\plugins\kubernetes\kubernetes_job.py
+setup.py
+metaflow\plugins\argo\argo_workflows.py
+metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\events_decorator.py
+metaflow\plugins\argo\argo_workflows_cli.py
+metaflow\metaflow_config.py, metaflow\plugins\airflow\airflow.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes.py, metaflow\plugins\kubernetes\kubernetes_cli.py, metaflow\plugins\kubernetes\kubernetes_decorator.py, metaflow\plugins\kubernetes\kubernetes_job.py
+metaflow\cmd\configure_cmd.py
+metaflow\plugins\aws\step_functions\event_bridge_client.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\aws\step_functions\step_functions_client.py
+setup.py
+metaflow\metaflow_config.py, metaflow\plugins\airflow\airflow.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes.py, metaflow\plugins\kubernetes\kubernetes_cli.py, metaflow\plugins\kubernetes\kubernetes_decorator.py, metaflow\plugins\kubernetes\kubernetes_job.py
+setup.py
+metaflow\R.py
+metaflow\plugins\argo\argo_client.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\argo\argo_workflows_cli.py
+metaflow\plugins\argo\argo_client.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\argo\argo_workflows_cli.py
+metaflow\plugins\aws\aws_utils.py, metaflow\plugins\aws\batch\batch.py
+metaflow\plugins\argo\argo_workflows.py
+setup.py
+metaflow\plugins\aws\batch\batch_decorator.py
+metaflow\plugins\cards\card_modules\bundle.css, metaflow\plugins\cards\card_modules\main.js, metaflow\plugins\cards\ui\package.json, metaflow\plugins\cards\ui\yarn.lock
+metaflow\cmd\configure_cmd.py
+metaflow\plugins\argo\argo_workflows_cli.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\runtime.py
+setup.py
+metaflow\metaflow_config.py
+metaflow\client\filecache.py
+setup.py
+metaflow\plugins\aws\step_functions\dynamo_db_client.py
+setup.py
+metaflow\cli.py, metaflow\environment.py, metaflow\includefile.py, metaflow\package.py, metaflow\parameters.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\conda\conda_environment.py, metaflow\plugins\package_cli.py, metaflow\task.py
+metaflow\plugins\aws\step_functions\step_functions_cli.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_client.py
+metaflow\plugins\conda\batch_bootstrap.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\metaflow_config.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\cli.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\plugins\conda\conda.py, metaflow\plugins\conda\conda_step_decorator.py
+setup.py
+metaflow\cli.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\cli.py, metaflow\plugins\aws\step_functions\step_functions.py
+setup.py
+metaflow\plugins\conda\conda.py, metaflow\plugins\conda\conda_step_decorator.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_client.py
+metaflow\metaflow_version.py
+.github\workflows\metaflow.s3_tests.yml
+.github\workflows\metaflow.s3_tests.yml
+metaflow\metadata\metadata.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\metadata\local.py, metaflow\plugins\metadata\service.py
+metaflow\plugins\airflow\airflow_utils.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes_decorator.py, metaflow\plugins\kubernetes\kubernetes_job.py
+metaflow\plugins\argo\argo_workflows.py
+metaflow\plugins\conda\conda_step_decorator.py
+metaflow\plugins\aws\batch\batch_client.py
+.github\workflows\test.yml
+setup.py
+metaflow\plugins\conda\batch_bootstrap.py
+setup.py
+metaflow\metadata\heartbeat.py, metaflow\sidecar_worker.py
+metaflow\plugins\argo\argo_workflows_cli.py
+metaflow\plugins\airflow\plumbing\__init__.py
+setup.py
+metaflow\plugins\aws\batch\batch.py
+metaflow\metadata\heartbeat.py
+metaflow\client\core.py
+metaflow\environment.py
+setup.py
+metaflow\plugins\metadata\service.py
+metaflow\cli.py, metaflow\client\core.py, metaflow\client\filecache.py, metaflow\datastore\datastore.py, metaflow\datastore\local.py, metaflow\datastore\s3.py, metaflow\datastore\util\s3tail.py, metaflow\metaflow_environment.py, metaflow\mflog\__init__.py, metaflow\mflog\mflog.py, metaflow\mflog\save_logs.py, metaflow\mflog\save_logs_periodically.py, metaflow\mflog\tee.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\conda\conda_environment.py, metaflow\runtime.py, metaflow\task.py, test\core\metaflow_test\cli_check.py, test\core\metaflow_test\formatter.py, test\core\metaflow_test\mli_check.py, test\core\run_tests.py, test\core\tests\detect_segfault.py, test\core\tests\large_mflog.py
+metaflow\plugins\aws\batch\batch_decorator.py
+metaflow\pylint_wrapper.py, setup.py
+metaflow\plugins\metadata\service.py
+setup.py
+metaflow\metadata\metadata.py, metaflow\plugins\environment_decorator.py
+.github\workflows\test.yml
+metaflow\cli.py, metaflow\client\core.py, metaflow\metaflow_environment.py, metaflow\plugins\conda\conda.py, metaflow\plugins\conda\conda_environment.py, metaflow\plugins\conda\conda_flow_decorator.py, metaflow\plugins\conda\conda_step_decorator.py
+metaflow\datastore\datastore.py, metaflow\metaflow_config.py, metaflow\runtime.py, metaflow\task.py, metaflow\util.py
+metaflow\datastore\datastore.py, metaflow\event_logger.py, metaflow\monitor.py
+.pre-commit-config.yaml, metaflow\client\filecache.py, metaflow\datatools\s3.py, metaflow\datatools\s3op.py, metaflow\datatools\s3util.py, metaflow\metadata\heartbeat.py, metaflow\mflog\mflog.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\metadata\service.py, metaflow\plugins\test_unbounded_foreach_decorator.py, test\core\tests\basic_include.py, test\core\tests\basic_log.py, test\core\tests\basic_tags.py, test\core\tests\large_artifact.py, test\data\s3\s3_data.py, test\unit\test_compute_resource_attributes.py
+metaflow\tutorials\08-autopilot\README.md
+metaflow\plugins\aws\step_functions\step_functions_cli.py
+metaflow\plugins\aws\batch\batch_client.py
+metaflow\cli.py, metaflow\current.py, metaflow\task.py
+metaflow\plugins\kubernetes\kubernetes_decorator.py
+.github\workflows\publish.yml
+metaflow\tutorials\04-playlist-plus\README.md, metaflow\tutorials\05-helloaws\README.md, metaflow\tutorials\06-statistics-redux\README.md, metaflow\tutorials\07-worldview\README.md
+metaflow\runtime.py
+metaflow\metaflow_config.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes.py, metaflow\plugins\kubernetes\kubernetes_cli.py, metaflow\plugins\kubernetes\kubernetes_decorator.py
+metaflow\environment.py
+setup.py
+metaflow\client\core.py, metaflow\events.py, metaflow\integrations.py, metaflow\metaflow_config.py, metaflow\plugins\__init__.py, metaflow\plugins\airflow\airflow.py, metaflow\plugins\airflow\airflow_cli.py, metaflow\plugins\argo\argo_client.py, metaflow\plugins\argo\argo_events.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\argo\argo_workflows_cli.py, metaflow\plugins\argo\argo_workflows_decorator.py, metaflow\plugins\argo\process_input_paths.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\events_decorator.py, metaflow\plugins\kubernetes\kubernetes.py
+metaflow\tutorials\05-helloaws\helloaws.ipynb, metaflow\tutorials\06-statistics-redux\stats.ipynb, metaflow\tutorials\07-worldview\worldview.ipynb
+test\core\contexts.json, test\core\tests\large_artifact.py
+test\core\tests\large_artifact.py
+metaflow\plugins\argo\argo_workflows.py
+metaflow\plugins\argo\argo_workflows_cli.py
+metaflow\plugins\aws\batch\batch_client.py
+setup.py
+setup.py
+metaflow\includefile.py
+README.md
+metaflow\plugins\argo\argo_workflows.py
+metaflow\cmd\configure_cmd.py, metaflow\metaflow_config.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes.py
+setup.py
+setup.py
+metaflow\plugins\argo\argo_events.py, metaflow\plugins\argo\argo_workflows_decorator.py
+metaflow\plugins\argo\argo_workflows.py
+metaflow\plugins\argo\argo_workflows.py
+metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes.py
+metaflow\metaflow_config.py, metaflow\plugins\argo\argo_workflows_cli.py
+setup.py
+metaflow\cli.py, metaflow\datastore\datastore.py, metaflow\environment.py, metaflow\graph.py, metaflow\main_cli.py, metaflow\metaflow_config.py, metaflow\parameters.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\__init__.py, metaflow\util.py
+metaflow\plugins\conda\batch_bootstrap.py
+metaflow\cli.py, metaflow\datastore\datastore.py, metaflow\datatools\s3.py, metaflow\decorators.py, metaflow\environment.py, metaflow\graph.py, metaflow\includefile.py, metaflow\main_cli.py, metaflow\metadata\local.py, metaflow\metadata\metadata.py, metaflow\metadata\service.py, metaflow\metaflow_config.py, metaflow\parameters.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\__init__.py, metaflow\plugins\aws\step_functions\dynamo_db_client.py, metaflow\plugins\aws\step_functions\event_bridge_client.py, metaflow\plugins\aws\step_functions\production_token.py, metaflow\plugins\aws\step_functions\schedule_decorator.py, metaflow\plugins\aws\step_functions\set_batch_environment.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\aws\step_functions\step_functions_client.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py, metaflow\task.py, metaflow\tutorials\08-autopilot\README.md, metaflow\tutorials\08-autopilot\autopilot.ipynb, metaflow\util.py
+setup.py
+setup.py
+metaflow\current.py
+setup.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_client.py
+metaflow\graph.py
+metaflow\plugins\aws\batch\batch_client.py
+setup.py
+setup.py
+metaflow\metadata\service.py
+metaflow\cli.py, metaflow\datatools\s3.py
+README.md
+metaflow\plugins\aws\batch\batch_client.py
+README.md
+.github\workflows\publish.yml
+R\README.md
+metaflow\datastore\datastore_set.py, metaflow\main_cli.py
+setup.py
+metaflow\main_cli.py
+setup.py
+.github\workflows\codeql.yml
+metaflow\package.py
+metaflow\plugins\aws\batch\batch_client.py
+metaflow\metadata\service.py
+setup.py
+metaflow\current.py, metaflow\metaflow_config.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\datatools\s3\s3.py
+metaflow\metadata\service.py
+setup.py
+metaflow\datastore\util\s3util.py, metaflow\metadata\metadata.py, metaflow\runtime.py, test\core\contexts.json, test\core\metaflow_test\__init__.py, test\core\metaflow_test\cli_check.py, test\core\metaflow_test\metadata_check.py, test\core\run_tests.py, test\core\tests\basic_tags.py, test\core\tests\detect_segfault.py, test\core\tests\dynamic_parameters.py, test\core\tests\large_artifact.py, test\core\tests\large_mflog.py, test\core\tests\timeout_decorator.py
+metaflow\plugins\metadata\local.py
+metaflow\cli.py, metaflow\datastore\datastore.py
+metaflow\client\core.py
+metaflow\datastore\s3.py, metaflow\datatools\s3.py
+.github\workflows\test.yml, setup.py
+metaflow\datatools\s3.py, metaflow\datatools\s3op.py, metaflow\datatools\s3tail.py, metaflow\datatools\s3util.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_decorator.py
+metaflow\cli.py, metaflow\decorators.py, metaflow\metadata\metadata.py, metaflow\plugins\aws\step_functions\schedule_decorator.py, metaflow\plugins\conda\conda_flow_decorator.py, metaflow\plugins\project_decorator.py, test\core\metaflow_extensions\plugins\flow_options.py
+setup.py
+metaflow\metaflow_config.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes.py, metaflow\plugins\kubernetes\kubernetes_cli.py, metaflow\plugins\kubernetes\kubernetes_decorator.py, test\unit\test_kubernetes.py
+metaflow\plugins\aws\batch\batch.py
+metaflow\task.py
+test\core\tests\extensions.py
+metaflow\__init__.py, metaflow\datatools\__init__.py, metaflow\exception.py, metaflow\metaflow_config.py, metaflow\package.py, metaflow\plugins\__init__.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\env_escape\__init__.py, test\core\metaflow_extensions\__init__.py, test\core\metaflow_extensions\config\__init__.py, test\core\metaflow_extensions\config\metaflow_config.py, test\core\metaflow_extensions\exceptions\__init__.py, test\core\metaflow_extensions\plugins\__init__.py, test\core\metaflow_extensions\plugins\flow_options.py, test\core\metaflow_extensions\plugins\nondecoplugin\__init__.py, test\core\metaflow_extensions\plugins\test_step_decorator.py, test\core\metaflow_extensions\toplevel\__init__.py, test\core\metaflow_extensions\toplevel\toplevel.py, test\core\metaflow_test\formatter.py, test\core\tests\extensions.py, test\core\tests\flow_options.py
+metaflow\mflog\__init__.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\eks\kubernetes.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\plugins\metadata\service.py
+docs\concurrency.md, docs\lifecycle.dot, docs\lifecycle.png, docs\metaflow_sidecar_arch.png, docs\sidecars.md, docs\update_lifecycle_png
+metaflow\task.py
+setup.py
+metaflow\task.py
+metaflow\main_cli.py, metaflow\metaflow_config.py, metaflow\metaflow_environment.py, metaflow\plugins\__init__.py, metaflow\plugins\argo\__init__.py, metaflow\plugins\argo\argo_client.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\argo\argo_workflows_cli.py, metaflow\plugins\argo\argo_workflows_decorator.py, metaflow\plugins\argo\process_input_paths.py, metaflow\plugins\aws\step_functions\schedule_decorator.py, metaflow\plugins\kubernetes\__init__.py, metaflow\plugins\kubernetes\kubernetes.py, metaflow\plugins\kubernetes\kubernetes_cli.py, metaflow\plugins\kubernetes\kubernetes_client.py, metaflow\plugins\kubernetes\kubernetes_decorator.py, metaflow\util.py
+setup.py
+setup.py
+metaflow\plugins\aws\batch\batch_decorator.py
+metaflow\decorators.py, metaflow\plugins\conda\conda_step_decorator.py
+metaflow\datatools\s3tail.py, metaflow\metaflow_environment.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\kubernetes\kubernetes.py
+metaflow\_vendor\__init__.py, metaflow\_vendor\click.LICENSE, metaflow\_vendor\click\__init__.py, metaflow\_vendor\click\_bashcomplete.py, metaflow\_vendor\click\_compat.py, metaflow\_vendor\click\_termui_impl.py, metaflow\_vendor\click\_textwrap.py, metaflow\_vendor\click\_unicodefun.py, metaflow\_vendor\click\_winconsole.py, metaflow\_vendor\click\core.py, metaflow\_vendor\click\decorators.py, metaflow\_vendor\click\exceptions.py, metaflow\_vendor\click\formatting.py, metaflow\_vendor\click\globals.py, metaflow\_vendor\click\parser.py, metaflow\_vendor\click\termui.py, metaflow\_vendor\click\testing.py, metaflow\_vendor\click\types.py, metaflow\_vendor\click\utils.py, metaflow\_vendor\importlib_metadata.LICENSE, metaflow\_vendor\importlib_metadata\__init__.py, metaflow\_vendor\importlib_metadata\_compat.py, metaflow\_vendor\importlib_metadata\py.typed, metaflow\_vendor\pip.LICENSE, metaflow\_vendor\vendor.txt, metaflow\_vendor\zipp.LICENSE, metaflow\cli.py, metaflow\datatools\s3op.py, metaflow\decorators.py, metaflow\includefile.py, metaflow\main_cli.py, metaflow\metaflow_config.py, metaflow\metaflow_environment.py, metaflow\parameters.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\eks\kubernetes_cli.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\cards\card_cli.py, metaflow\plugins\package_cli.py, metaflow\runtime.py, metaflow\sidecar_worker.py, metaflow\vendor.py, setup.py, test\README.md, test\core\metaflow_test\formatter.py, test\core\run_tests.py, test_runner
+metaflow\main_cli.py, metaflow\metaflow_config.py, metaflow\plugins\aws\batch\batch.py
+metaflow\metaflow_config.py, metaflow\plugins\conda\conda.py
+.pre-commit-config.yaml, metaflow\_vendor\__init__.py, metaflow\_vendor\importlib_metadata\__init__.py, metaflow\_vendor\importlib_metadata\_adapters.py, metaflow\_vendor\importlib_metadata\_collections.py, metaflow\_vendor\importlib_metadata\_compat.py, metaflow\_vendor\importlib_metadata\_functools.py, metaflow\_vendor\importlib_metadata\_itertools.py, metaflow\_vendor\importlib_metadata\_meta.py, metaflow\_vendor\importlib_metadata\_text.py, metaflow\_vendor\importlib_metadata\py.typed, metaflow\_vendor\typing_extensions.py, metaflow\_vendor\vendor.txt, metaflow\_vendor\zipp.py, metaflow\extension_support.py, metaflow\vendor.py, setup.py
+metaflow\mflog\__init__.py, metaflow\mflog\redirect_streams.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\eks\kubernetes.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\eks\kubernetes.py
+metaflow\plugins\kubernetes\kubernetes_decorator.py
+.github\workflows\test.yml
+.github\workflows\test.yml
+.github\workflows\publish.yml, .github\workflows\test.yml, metaflow\R.py, metaflow\__init__.py, metaflow\cli.py, metaflow\cli_args.py, metaflow\client\__init__.py, metaflow\client\core.py, metaflow\client\filecache.py, metaflow\cmd_with_io.py, metaflow\current.py, metaflow\datastore\__init__.py, metaflow\datastore\content_addressed_store.py, metaflow\datastore\datastore_set.py, metaflow\datastore\datastore_storage.py, metaflow\datastore\exceptions.py, metaflow\datastore\flow_datastore.py, metaflow\datastore\inputs.py, metaflow\datastore\local_storage.py, metaflow\datastore\s3_storage.py, metaflow\datastore\task_datastore.py, metaflow\datatools\__init__.py, metaflow\datatools\s3.py, metaflow\datatools\s3op.py, metaflow\datatools\s3tail.py, metaflow\datatools\s3util.py, metaflow\debug.py, metaflow\decorators.py, metaflow\event_logger.py, metaflow\exception.py, metaflow\flowspec.py, metaflow\graph.py, metaflow\includefile.py, metaflow\lint.py, metaflow\main_cli.py, metaflow\metadata\__init__.py, metaflow\metadata\heartbeat.py, metaflow\metadata\metadata.py, metaflow\metadata\util.py, metaflow\metaflow_config.py, metaflow\metaflow_environment.py, metaflow\metaflow_profile.py, metaflow\metaflow_version.py, metaflow\mflog\__init__.py, metaflow\mflog\mflog.py, metaflow\mflog\save_logs.py, metaflow\mflog\save_logs_periodically.py, metaflow\mflog\tee.py, metaflow\monitor.py, metaflow\multicore_utils.py, metaflow\package.py, metaflow\parameters.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\aws_client.py, metaflow\plugins\aws\aws_utils.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\eks\kubernetes.py, metaflow\plugins\aws\eks\kubernetes_cli.py, metaflow\plugins\aws\eks\kubernetes_client.py, metaflow\plugins\aws\eks\kubernetes_decorator.py, metaflow\plugins\aws\step_functions\dynamo_db_client.py, metaflow\plugins\aws\step_functions\event_bridge_client.py, metaflow\plugins\aws\step_functions\production_token.py, metaflow\plugins\aws\step_functions\schedule_decorator.py, metaflow\plugins\aws\step_functions\set_batch_environment.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\aws\step_functions\step_functions_client.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py, metaflow\plugins\catch_decorator.py, metaflow\plugins\conda\__init__.py, metaflow\plugins\conda\batch_bootstrap.py, metaflow\plugins\conda\conda.py, metaflow\plugins\conda\conda_environment.py, metaflow\plugins\conda\conda_flow_decorator.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\debug_logger.py, metaflow\plugins\debug_monitor.py, metaflow\plugins\env_escape\__init__.py, metaflow\plugins\env_escape\client.py, metaflow\plugins\env_escape\client_modules.py, metaflow\plugins\env_escape\configurations\emulate_test_lib\overrides.py, metaflow\plugins\env_escape\configurations\emulate_test_lib\server_mappings.py, metaflow\plugins\env_escape\configurations\test_lib_impl\__init__.py, metaflow\plugins\env_escape\data_transferer.py, metaflow\plugins\env_escape\server.py, metaflow\plugins\env_escape\stub.py, metaflow\plugins\environment_decorator.py, metaflow\plugins\metadata\__init__.py, metaflow\plugins\metadata\local.py, metaflow\plugins\metadata\service.py, metaflow\plugins\package_cli.py, metaflow\plugins\project_decorator.py, metaflow\plugins\resources_decorator.py, metaflow\plugins\retry_decorator.py, metaflow\plugins\test_unbounded_foreach_decorator.py, metaflow\plugins\timeout_decorator.py, metaflow\procpoll.py, metaflow\pylint_wrapper.py, metaflow\runtime.py, metaflow\sidecar.py, metaflow\sidecar_messages.py, metaflow\sidecar_worker.py, metaflow\task.py, metaflow\tutorials\00-helloworld\helloworld.py, metaflow\tutorials\01-playlist\playlist.py, metaflow\tutorials\02-statistics\stats.py, metaflow\tutorials\03-playlist-redux\playlist.py, metaflow\tutorials\04-playlist-plus\playlist.py, metaflow\tutorials\05-helloaws\helloaws.py, metaflow\unbounded_foreach.py, metaflow\util.py, setup.py, test\core\metaflow_extensions\exceptions\__init__.py, test\core\metaflow_extensions\plugins\__init__.py, test\core\metaflow_extensions\plugins\flow_options.py, test\core\metaflow_extensions\plugins\nondecoplugin\__init__.py, test\core\metaflow_extensions\plugins\test_step_decorator.py, test\core\metaflow_extensions\toplevel\toplevel.py, test\core\metaflow_test\__init__.py, test\core\metaflow_test\cli_check.py, test\core\metaflow_test\formatter.py, test\core\metaflow_test\metadata_check.py, test\core\run_tests.py, test\core\tests\basic_artifact.py, test\core\tests\basic_foreach.py, test\core\tests\basic_include.py, test\core\tests\basic_log.py, test\core\tests\basic_parameters.py, test\core\tests\basic_tags.py, test\core\tests\basic_unbounded_foreach.py, test\core\tests\catch_retry.py, test\core\tests\current_singleton.py, test\core\tests\detect_segfault.py, test\core\tests\dynamic_parameters.py, test\core\tests\extensions.py, test\core\tests\flow_options.py, test\core\tests\large_artifact.py, test\core\tests\large_mflog.py, test\core\tests\lineage.py, test\core\tests\merge_artifacts.py, test\core\tests\merge_artifacts_include.py, test\core\tests\merge_artifacts_propagation.py, test\core\tests\nested_foreach.py, test\core\tests\nested_unbounded_foreach.py, test\core\tests\param_names.py, test\core\tests\project_branch.py, test\core\tests\project_production.py, test\core\tests\resume_end_step.py, test\core\tests\resume_foreach_inner.py, test\core\tests\resume_foreach_join.py, test\core\tests\resume_foreach_split.py, test\core\tests\resume_start_step.py, test\core\tests\s3_failure.py, test\core\tests\tag_catch.py, test\core\tests\task_exception.py, test\core\tests\timeout_decorator.py, test\core\tests\wide_foreach.py, test\data\__init__.py, test\data\s3\__init__.py, test\data\s3\s3_data.py, test\data\s3\test_s3.py, test\env_escape\example.py, test\unit\test_k8s_job_name_sanitizer.py, test\unit\test_k8s_label_sanitizer.py
+setup.py
+metaflow\task.py
+setup.py
+metaflow\plugins\aws\eks\kubernetes.py
+.github\workflows\publish.yml, .github\workflows\test.yml
+metaflow\main_cli.py, metaflow\metaflow_config.py
+metaflow\plugins\__init__.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\eks\__init__.py, metaflow\plugins\aws\eks\kubernetes.py, metaflow\plugins\aws\eks\kubernetes_cli.py, metaflow\plugins\aws\eks\kubernetes_client.py, metaflow\plugins\aws\eks\kubernetes_decorator.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\task.py, test\core\contexts.json, test\unit\test_k8s_job_name_sanitizer.py, test\unit\test_k8s_label_sanitizer.py
+metaflow\plugins\aws\aws_utils.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py
+metaflow\task.py
+metaflow\task.py
+metaflow\plugins\conda\conda_step_decorator.py
+R\README.md
+.github\workflows\publish.yml, .github\workflows\test.yml
+.github\workflows\publish.yml, .github\workflows\test.yml
+metaflow\plugins\aws\step_functions\step_functions.py, metaflow\util.py
+metaflow\task.py, test\core\tests\param_names.py
+metaflow\_vendor\packaging.LICENSE, metaflow\_vendor\packaging\__init__.py, metaflow\_vendor\packaging\_elffile.py, metaflow\_vendor\packaging\_manylinux.py, metaflow\_vendor\packaging\_musllinux.py, metaflow\_vendor\packaging\_parser.py, metaflow\_vendor\packaging\_structures.py, metaflow\_vendor\packaging\_tokenizer.py, metaflow\_vendor\packaging\markers.py, metaflow\_vendor\packaging\py.typed, metaflow\_vendor\packaging\requirements.py, metaflow\_vendor\packaging\specifiers.py, metaflow\_vendor\packaging\tags.py, metaflow\_vendor\packaging\utils.py, metaflow\_vendor\packaging\version.py, metaflow\_vendor\v3_7\__init__.py, metaflow\_vendor\v3_7\zipp.LICENSE, metaflow\_vendor\v3_7\zipp.py, metaflow\_vendor\vendor_any.txt, metaflow\_vendor\vendor_v3_5.txt, metaflow\_vendor\vendor_v3_6.txt, metaflow\_vendor\vendor_v3_7.txt, metaflow\vendor.py
+metaflow\plugins\aws\batch\batch_decorator.py
+metaflow\task.py
+docs\concurrency.md
+metaflow\datatools\s3.py, metaflow\datatools\s3op.py
+metaflow\plugins\conda\conda_step_decorator.py
+metaflow\metaflow_config.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes.py, metaflow\plugins\kubernetes\kubernetes_client.py, metaflow\plugins\kubernetes\kubernetes_job.py
+metaflow\mflog\save_logs_periodically.py, metaflow\mflog\tee.py, metaflow\sidecar.py, metaflow\sidecar_messages.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\conda\conda_environment.py
+setup.py
+setup.py
+metaflow\flowspec.py
+setup.py
+metaflow\plugins\conda\conda_step_decorator.py
+setup.py
+metaflow\metadata\metadata.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\step_functions\event_bridge_client.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\project_decorator.py, test\core\metaflow_test\formatter.py, test\core\tests\basic_tags.py, test\core\tests\current_singleton.py, test\core\tests\dynamic_parameters.py, test\core\tests\project_branch.py, test\core\tests\project_production.py
+metaflow\parameters.py, metaflow\plugins\aws\step_functions\set_batch_environment.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py
+metaflow\plugins\conda\batch_bootstrap.py
+metaflow\plugins\aws\step_functions\step_functions_cli.py
+metaflow\metaflow_config.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\aws\step_functions\step_functions_client.py
+setup.py
+setup.py
+metaflow\plugins\aws\batch\batch.py
+setup.py
+metaflow\plugins\aws\step_functions\step_functions_cli.py
+docs\lifecycle.dot, docs\lifecycle.png
+metaflow\plugins\aws\batch\batch_client.py
+setup.py
+metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\argo\argo_workflows_cli.py
+metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\datastore\util\s3tail.py
+setup.py
+metaflow\plugins\__init__.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\resources_decorator.py
+CONTRIBUTING.md
+setup.py
+metaflow\plugins\aws\step_functions\dynamo_db_client.py
+metaflow\flowspec.py
+setup.py
+CONTRIBUTING.md
+metaflow\metaflow_config.py, metaflow\plugins\argo\argo_workflows.py, metaflow\plugins\kubernetes\kubernetes_client.py, metaflow\plugins\kubernetes\kubernetes_decorator.py
+metaflow\metaflow_config.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\client\core.py, metaflow\includefile.py, test\core\metaflow_test\cli_check.py, test\core\metaflow_test\metadata_check.py, test\core\tests\basic_include.py
+metaflow\main_cli.py, metaflow\metaflow_config.py, metaflow\plugins\aws\step_functions\dynamo_db_client.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py
+.github\workflows\publish.yml, .github\workflows\test.yml, .gitignore, CONTRIBUTING.md, LICENSE, README.md, metaflow-complete.sh, metaflow\__init__.py, metaflow\cli.py, metaflow\client\__init__.py, metaflow\client\core.py, metaflow\client\filecache.py, metaflow\cmd_with_io.py, metaflow\current.py, metaflow\datastore\__init__.py, metaflow\datastore\datastore.py, metaflow\datastore\datastore_set.py, metaflow\datastore\local.py, metaflow\datastore\s3.py, metaflow\datastore\util\__init__.py, metaflow\datastore\util\s3tail.py, metaflow\datastore\util\s3util.py, metaflow\datatools\__init__.py, metaflow\datatools\s3.py, metaflow\datatools\s3op.py, metaflow\debug.py, metaflow\decorators.py, metaflow\environment.py, metaflow\event_logger.py, metaflow\exception.py, metaflow\flowspec.py, metaflow\graph.py, metaflow\includefile.py, metaflow\lint.py, metaflow\main_cli.py, metaflow\metadata\__init__.py, metaflow\metadata\local.py, metaflow\metadata\metadata.py, metaflow\metadata\service.py, metaflow\metaflow_config.py, metaflow\metaflow_profile.py, metaflow\metaflow_version.py, metaflow\monitor.py, metaflow\multicore_utils.py, metaflow\package.py, metaflow\parameters.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\__init__.py, metaflow\plugins\aws\batch\__init__.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\catch_decorator.py, metaflow\plugins\conda\__init__.py, metaflow\plugins\conda\batch_bootstrap.py, metaflow\plugins\conda\conda.py, metaflow\plugins\conda\conda_environment.py, metaflow\plugins\conda\conda_flow_decorator.py, metaflow\plugins\conda\conda_step_decorator.py, metaflow\plugins\debug_logger.py, metaflow\plugins\debug_monitor.py, metaflow\plugins\environment_decorator.py, metaflow\plugins\package_cli.py, metaflow\plugins\retry_decorator.py, metaflow\plugins\timeout_decorator.py, metaflow\procpoll.py, metaflow\pylint_wrapper.py, metaflow\runtime.py, metaflow\sidecar.py, metaflow\sidecar_messages.py, metaflow\sidecar_worker.py, metaflow\task.py, metaflow\tutorials\00-helloworld\README.md, metaflow\tutorials\00-helloworld\helloworld.py, metaflow\tutorials\01-playlist\README.md, metaflow\tutorials\01-playlist\movies.csv, metaflow\tutorials\01-playlist\playlist.ipynb, metaflow\tutorials\01-playlist\playlist.py, metaflow\tutorials\02-statistics\README.md, metaflow\tutorials\02-statistics\movies.csv, metaflow\tutorials\02-statistics\stats.ipynb, metaflow\tutorials\02-statistics\stats.py, metaflow\tutorials\03-playlist-redux\README.md, metaflow\tutorials\03-playlist-redux\playlist.py, metaflow\tutorials\04-playlist-plus\README.md, metaflow\tutorials\04-playlist-plus\playlist.py, metaflow\tutorials\05-helloaws\README.md, metaflow\tutorials\05-helloaws\helloaws.ipynb, metaflow\tutorials\05-helloaws\helloaws.py, metaflow\tutorials\06-statistics-redux\README.md, metaflow\tutorials\06-statistics-redux\stats.ipynb, metaflow\tutorials\07-worldview\README.md, metaflow\tutorials\07-worldview\worldview.ipynb, metaflow\util.py, setup.py, test\README.md, test\core\code.py, test\core\contexts.json, test\core\graphs\branch.json, test\core\graphs\foreach.json, test\core\graphs\linear.json, test\core\graphs\nested_branches.json, test\core\graphs\nested_foreach.json, test\core\graphs\small_foreach.json, test\core\metaflow_test\__init__.py, test\core\metaflow_test\cli_check.py, test\core\metaflow_test\formatter.py, test\core\metaflow_test\mli_check.py, test\core\run_tests.py, test\core\tests\basic_artifact.py, test\core\tests\basic_foreach.py, test\core\tests\basic_log.py, test\core\tests\basic_parameters.py, test\core\tests\basic_tags.py, test\core\tests\current_singleton.py, test\core\tests\dynamic_parameters.py, test\core\tests\large_artifact.py, test\core\tests\lineage.py, test\core\tests\merge_artifacts.py, test\core\tests\merge_artifacts_propagation.py, test\core\tests\nested_foreach.py, test\core\tests\resume_end_step.py, test\core\tests\resume_foreach_inner.py, test\core\tests\resume_foreach_join.py, test\core\tests\resume_foreach_split.py, test\core\tests\resume_start_step.py, test\core\tests\tag_catch.py, test\core\tests\timeout_decorator.py, test\core\tests\wide_foreach.py, test_runner, tox.ini
+setup.py
+metaflow\main_cli.py, metaflow\plugins\aws\step_functions\dynamo_db_client.py, metaflow\plugins\aws\step_functions\set_batch_environment.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py
+metaflow\plugins\aws\step_functions\event_bridge_client.py, metaflow\plugins\aws\step_functions\set_batch_environment.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\step_functions\step_functions.py
+metaflow\cli.py, metaflow\datastore\datastore.py, metaflow\environment.py, metaflow\graph.py, metaflow\main_cli.py, metaflow\metaflow_config.py, metaflow\parameters.py, metaflow\plugins\__init__.py, metaflow\plugins\aws\batch\batch.py, metaflow\plugins\aws\batch\batch_cli.py, metaflow\plugins\aws\batch\batch_client.py, metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\__init__.py, metaflow\plugins\aws\step_functions\dynamo_db_client.py, metaflow\plugins\aws\step_functions\event_bridge_client.py, metaflow\plugins\aws\step_functions\production_token.py, metaflow\plugins\aws\step_functions\set_batch_environment.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py, metaflow\plugins\aws\step_functions\step_functions_client.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py, metaflow\plugins\schedule_decorator.py, metaflow\util.py
+metaflow\cli.py
+metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_client.py
+metaflow\plugins\aws\batch\batch_decorator.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_cli.py
+metaflow\plugins\aws\step_functions\dynamo_db_client.py, metaflow\plugins\aws\step_functions\step_functions.py, metaflow\plugins\aws\step_functions\step_functions_decorator.py
+metaflow\cli.py

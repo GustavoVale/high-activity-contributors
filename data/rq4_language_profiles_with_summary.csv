@@ -1,0 +1,66 @@
+Project,Collaborator,PC1,PC2,Cluster,Total_Files_All,Total_Files_Code,Num_Languages_All,Num_Languages_Code,Primary_Code_Language,Code_Language_Profile,Code_Language_Bundle
+Aliro,Dev1,0.6912576513846248,0.9704816954905312,0,4829.0,2171.0,28,7,JavaScript,multi-language,CSS + Docker + HTML + JavaScript + Python + Shell + TypeScript
+Aliro,Dev2,0.3682287595903534,0.788592433888832,0,4192.0,2197.0,30,8,JavaScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + TypeScript
+BastionLab,Dev1,-0.06621731900864102,0.9047919527133593,0,457.0,277.0,15,7,Python,multi-language,CSS + HTML + JavaScript + Jupyter + Python + Rust + Shell
+BastionLab,Dev2,0.10066060569495935,-0.6213023614669321,0,905.0,549.0,16,7,Jupyter,multi-language,CSS + HTML + JavaScript + Jupyter + Python + Rust + Shell
+BastionLab,Dev3,0.9632544830859598,-1.2283840837199689,0,1596.0,1089.0,20,8,Python,multi-language,CSS + Docker + HTML + Jupyter + Make + Python + Rust + Shell
+BastionLab,Dev4,0.28959152171406743,-0.4814155551596594,0,2157.0,1514.0,19,8,Python,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Rust + Shell
+Colour,Dev1,-0.8669474927954447,-0.2819037369832323,0,1029.0,2.0,16,2,CSS,multi-language,CSS + Python
+Deepvariant,Dev1,-0.9685900534736624,0.6372048290386042,0,146.0,142.0,4,2,Python,multi-language,Python + Shell
+Deepvariant,Dev2,-1.218054212580419,7.097159501708257,2,217.0,138.0,13,5,Python,multi-language,C++ + CHeader + HTML + Python + Shell
+Deepvariant,Dev3,-0.9588760419607545,6.0746622874447045,2,1122.0,608.0,17,5,Python,multi-language,C++ + CHeader + Jupyter + Python + Shell
+Deepvariant,Dev4,-0.25627971113943004,1.0767359972459145,0,263.0,92.0,15,3,Python,multi-language,Jupyter + Python + Shell
+Gop,Dev1,0.38932730215760253,0.1988706344367556,0,709.0,558.0,7,1,Go,mono-language,Go
+Gop,Dev2,0.3786735272297403,0.27833675899650473,0,830.0,22.0,7,2,Shell,multi-language,Go + Shell
+Kedro,Dev1,-0.49900835517646,-0.15797699046231148,0,1269.0,789.0,15,2,Python,multi-language,Jupyter + Python
+Kedro,Dev2,-0.49758091979677704,-0.13289601403586757,0,923.0,589.0,16,4,Python,multi-language,CSS + HTML + Jupyter + Python
+Kedro,Dev3,-0.26012145821510685,0.025192178021477038,0,1058.0,480.0,21,5,Python,multi-language,CSS + HTML + Jupyter + Python + Shell
+Kedro,Dev4,-0.3347785203713949,0.208795586405435,0,472.0,222.0,18,5,Python,multi-language,CSS + Docker + HTML + Python + Shell
+Kedro,Dev5,-0.49392508934270457,-0.07549849020877106,0,1270.0,39.0,25,6,Shell,multi-language,CSS + Docker + HTML + Jupyter + Python + Shell
+Kedro,Dev6,-0.42091609846920175,-0.12810608121391745,0,918.0,506.0,19,6,Python,multi-language,CSS + Docker + HTML + Jupyter + Python + Shell
+Lale,Dev1,-0.8700268938033016,-0.3206411413329254,0,738.0,681.0,7,2,Python,multi-language,Jupyter + Python
+Lale,Dev2,-0.9537662008090537,-0.5131820411185329,0,515.0,478.0,9,2,Python,multi-language,Jupyter + Python
+Lale,Dev3,-0.9909331149318974,-0.6778707013194634,0,237.0,213.0,5,2,Python,multi-language,Jupyter + Python
+Lineapy,Dev1,-0.5380402275653744,-0.6321844164069079,0,1041.0,493.0,17,4,Python,multi-language,HTML + JavaScript + Jupyter + Python
+Lineapy,Dev2,-0.6805663760812193,-0.24866850808365204,0,583.0,63.0,15,3,Jupyter,multi-language,Jupyter + Python + Shell
+Lineapy,Dev3,-0.5815993152151172,-0.4139447722668568,0,1694.0,366.0,19,4,Jupyter,multi-language,JavaScript + Jupyter + Python + Shell
+Lineapy,Dev4,-0.5486515007680545,-0.2970421547834434,0,1077.0,125.0,15,2,Jupyter,multi-language,Jupyter + Python
+MLOS,Dev1,0.5471627201688705,0.4114427811107921,0,2015.0,1025.0,14,4,Python,multi-language,Jupyter + Python + SQL + Shell
+MLOS,Dev2,-0.566981650708976,-0.1025672360328328,0,879.0,596.0,10,3,Python,multi-language,Jupyter + Python + Shell
+Metaflow,Dev1,-0.8315328672495693,-0.2707992157548868,0,84.0,76.0,5,1,Python,mono-language,Python
+Metaflow,Dev2,-0.8996210495174856,-0.2551962571254843,0,736.0,707.0,10,2,Python,multi-language,Python + Shell
+Metaflow,Dev3,-0.6189724140197888,0.05235301159996957,0,112.0,101.0,9,3,Python,multi-language,CSS + JavaScript + Python
+Metaflow,Dev4,-0.8543619891615627,-0.2735620988761944,0,972.0,888.0,14,3,Python,multi-language,Jupyter + Python + Shell
+Nannyml,Dev1,-0.33396192936693936,-0.4461827970868445,0,714.0,245.0,12,2,Python,multi-language,Jupyter + Python
+Nannyml,Dev2,-0.4254386204034814,-0.3268561027808407,0,1635.0,459.0,18,4,Jupyter,multi-language,HTML + JavaScript + Jupyter + Python
+Nannyml,Dev3,-0.33758674944060507,-0.46706041295964423,0,1318.0,446.0,13,2,Python,multi-language,Jupyter + Python
+Nebari,Dev1,-0.066756904969723,0.3298058187103941,0,903.0,215.0,16,5,Python,multi-language,JavaScript + Jupyter + Nix + Python + Shell
+Nebari,Dev2,-0.20932963551388103,0.2400722924743705,0,94.0,34.0,10,2,Python,multi-language,Python + Shell
+Nebari,Dev3,-0.18274067506551353,-0.004280120920993706,0,1121.0,387.0,16,5,Python,multi-language,JavaScript + Jupyter + Nix + Python + Shell
+Pysyft,Dev1,-0.3099624467814039,-0.15875228624360707,0,1515.0,501.0,23,6,Python,multi-language,CSS + Docker + Jupyter + Python + Shell + TypeScript
+Pysyft,Dev10,-1.1764414376430679,-1.4421684173191807,0,5605.0,1433.0,33,9,Svelte,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev2,-1.5967848646818046,-2.599088158658504,0,4586.0,1465.0,30,9,TypeScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev3,-1.0618370839669675,-1.2876557329550624,0,1851.0,623.0,31,9,JavaScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev4,-1.5693184863353815,-2.34284954187984,0,2114.0,746.0,29,9,Jupyter,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev5,-1.4061168051992534,-1.4632591342572676,0,1280.0,567.0,20,8,Jupyter,multi-language,CSS + Docker + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev6,-1.6462456715975102,-1.9487293657156228,0,1563.0,361.0,25,9,Svelte,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev7,-1.128841352179004,-1.672561447646623,0,6545.0,2607.0,35,9,TypeScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev8,-0.9622353142676701,-1.330331886806665,0,4499.0,1210.0,32,9,TypeScript,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Pysyft,Dev9,-0.7116306068393439,-1.0924035098414089,0,6185.0,1158.0,34,9,Shell,multi-language,CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript
+Python-aiplatform,Dev1,-0.9208463110811574,-0.3016295180538146,0,306.0,303.0,3,1,Python,mono-language,Python
+Python-aiplatform,Dev2,-0.8949242033727807,-0.29268140920716007,0,266.0,255.0,5,1,Python,mono-language,Python
+Python-aiplatform,Dev3,-0.7241563326640571,0.02856559908922177,0,374.0,24.0,15,5,Shell,multi-language,CSS + Docker + HTML + Python + Shell
+Quadratic,Dev1,4.0267639545507246,-0.8584638827466238,1,1331.0,748.0,24,8,Rust,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + TypeScript
+Quadratic,Dev2,4.324980652180386,-0.7536806920104758,1,2794.0,429.0,32,9,JavaScript,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + Shell + TypeScript
+Quadratic,Dev3,3.025043110849551,-0.41168102115436,1,5459.0,1165.0,30,9,Rust,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + Shell + TypeScript
+Quadratic,Dev4,6.776288777783386,-1.3687416287072662,1,1118.0,1016.0,20,9,Rust,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + Shell + TypeScript
+Quadratic,Dev5,6.109985335293206,-0.9773753759179884,1,2448.0,921.0,30,9,Rust,multi-language,CSS + Docker + HTML + JavaScript + Python + Rust + SQL + Shell + TypeScript
+Systemds,Dev1,0.4645313327740522,0.35987326789926527,0,518.0,464.0,5,1,Java,mono-language,Java
+Systemds,Dev2,0.5847756802236043,0.7585266328416312,0,65.0,20.0,14,6,Python,multi-language,Docker + HTML + Java + JavaScript + Python + Shell
+Systemds,Dev3,0.44390772729496364,0.33828889494949016,0,955.0,790.0,12,2,Java,multi-language,Java + Python
+Systemds,Dev4,0.6279313383605,1.170823507217928,0,1297.0,736.0,27,9,Python,multi-language,CSS + Docker + HTML + Java + JavaScript + Python + R + Shell + TypeScript
+VerticaPy,Dev1,-0.8426086769067852,-0.27462249862573007,0,431.0,394.0,5,1,Python,mono-language,Python
+VerticaPy,Dev2,-0.6191336748607009,-0.34958080697521776,0,295.0,61.0,17,5,Jupyter,multi-language,CSS + HTML + Jupyter + Python + SQL
+VerticaPy,Dev3,-0.45778111746954026,-0.06669734183446474,0,1028.0,647.0,14,4,Python,multi-language,CSS + Jupyter + Python + Shell
+Visualpython,Dev1,2.0506970357987266,3.860494071795938,3,3795.0,2443.0,21,5,CSS,multi-language,CSS + HTML + JavaScript + Python + Shell
+Visualpython,Dev2,1.1979662566326963,3.5394052135776795,3,1389.0,879.0,18,5,JavaScript,multi-language,CSS + HTML + JavaScript + Python + Shell

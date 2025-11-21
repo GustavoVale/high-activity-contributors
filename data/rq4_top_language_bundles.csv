@@ -1,0 +1,33 @@
+Bundle,Num_Contributors,Num_Projects
+CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript,8,1
+Jupyter + Python,7,4
+Jupyter + Python + Shell,4,4
+CSS + Docker + HTML + JavaScript + Python + Rust + SQL + Shell + TypeScript,4,1
+Python + Shell,3,3
+CSS + HTML + JavaScript + Python + Shell,2,1
+CSS + Docker + HTML + Jupyter + Python + Shell,2,1
+CSS + Docker + HTML + Python + Shell,2,2
+HTML + JavaScript + Jupyter + Python,2,2
+CSS + HTML + JavaScript + Jupyter + Python + Rust + Shell,2,1
+JavaScript + Jupyter + Nix + Python + Shell,2,1
+CSS + Docker + HTML + Java + JavaScript + Python + R + Shell + TypeScript,1,1
+CSS + Docker + HTML + JavaScript + Python + Rust + SQL + TypeScript,1,1
+CSS + Docker + HTML + JavaScript + Jupyter + Python + Shell + TypeScript,1,1
+C++ + CHeader + HTML + Python + Shell,1,1
+C++ + CHeader + Jupyter + Python + Shell,1,1
+CSS + Docker + JavaScript + Jupyter + Python + Shell + Svelte + TypeScript,1,1
+CSS + Docker + Jupyter + Python + Shell + TypeScript,1,1
+CSS + Docker + HTML + Jupyter + Make + Python + Rust + Shell,1,1
+CSS + Docker + HTML + JavaScript + Python + Shell + TypeScript,1,1
+CSS + Docker + HTML + JavaScript + Jupyter + Python + Rust + Shell,1,1
+CSS + HTML + Jupyter + Python,1,1
+CSS + HTML + Jupyter + Python + Shell,1,1
+CSS + HTML + Jupyter + Python + SQL,1,1
+Go + Shell,1,1
+Docker + HTML + Java + JavaScript + Python + Shell,1,1
+CSS + Python,1,1
+CSS + Jupyter + Python + Shell,1,1
+CSS + JavaScript + Python,1,1
+Java + Python,1,1
+JavaScript + Jupyter + Python + Shell,1,1
+Jupyter + Python + SQL + Shell,1,1
